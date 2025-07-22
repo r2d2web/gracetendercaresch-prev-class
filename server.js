@@ -2,7 +2,7 @@ const express = require('express');
 const bodyParser = require('body-parser');
 const session = require('express-session');
 const app = express();
-const PORT = 3000;
+const PORT = 5000;
 
 // Dummy user data
 const users = {
