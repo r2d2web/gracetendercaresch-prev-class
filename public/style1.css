@@ -1,10 +1,11 @@
 body {
     background-color: rgb(231, 231, 231);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    background-image: url("images/wallpaper.png");
+    background-image: url("images/wallpapergrey.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
+    filter: grayscale(70%);
 }
 .container {
     height: 370px;
@@ -80,4 +81,26 @@ body {
     .backlight {
         width: 300px;
     }
+}
+.class {
+    /* background-color: green; */
+    width: auto;
+    position: relative;
+    top: 75px;
+    width: 165px;
+    left: 50%;
+    transform: translate(-50%);
+}
+.pc {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bolder;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #4d4d4d;
+    backdrop-filter: blur(15px) saturate(180%);
+    box-shadow: inset 0 0px 14px 0px rgb(122 67 67 / 75%);
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
 }
