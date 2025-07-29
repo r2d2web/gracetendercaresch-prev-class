@@ -1,10 +1,11 @@
+// server.js
 const express = require('express');
 const bodyParser = require('body-parser');
 const session = require('express-session');
 const app = express();
 const PORT = 5000;
 
-// Dummy user data
+// User data
 const users = require('./users');
 
 // Middleware
@@ -20,9 +21,14 @@ app.post('/login', (req, res) => {
 
   if (user && user.password === password) {
     req.session.user = username;
+
+    // Log successful login to console
+    console.log(`[LOGIN] ${username} logged in successfully at ${new Date().toLocaleString()}`);
+
     res.redirect('/dashboard');
   } else {
     res.send('Invalid username or password');
+    console.log(`[LOGIN] ${username} couldn't log in at ${new Date().toLocaleString()}`);
   }
 });
 
@@ -34,7 +40,7 @@ app.get('/dashboard', (req, res) => {
   }
 
   const user = users[username];
-  const term = req.query.term || 'term2';
+  const term = req.query.term || 'term3'; // Current term
   const termGallery = user.gallery[term] || [];
   const customHTML = user.customHTML && user.customHTML[term] ? user.customHTML[term] : '';
 
@@ -74,7 +80,7 @@ app.get('/dashboard', (req, res) => {
         ${
           termGallery.length > 0
             ? termGallery.map(img => `<img src="${img}" alt="Gallery Image">`).join('')
-            : '<p>No images available for this term.</p>'
+            : '<p style="font-size:30pt;">No records available for this term.</p>'
         }
       </div>
 
