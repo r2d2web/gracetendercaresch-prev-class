@@ -6,7 +6,22 @@ const app = express();
 const PORT = 5000;
 
 // User data
-const users = require('./users');
+const users = {
+  ...require('./users/1_little_daisy'),
+  ...require('./users/2_rose'),
+  ...require('./users/3_lily'),
+  ...require('./users/4_tulip_kg1'),
+  ...require('./users/5_sunflower_kg2'),
+  ...require('./users/6_cactus_cl1'),
+  ...require('./users/7_marigold_cl2'),
+  ...require('./users/8_rosemary_cl3'),
+  ...require('./users/9_daffodils_cl4'),
+  ...require('./users/10_jasmine_cl5'),
+  ...require('./users/11_carnaation_cl6'),
+  ...require('./users/12_morning-glory_jhs1'),
+  ...require('./users/13_camellia_jhs2'),
+  ...require('./users/14_orchid_jhs3'),
+};
 
 // Middleware
 app.use(bodyParser.urlencoded({ extended: true }));
@@ -80,7 +95,7 @@ app.get('/dashboard', (req, res) => {
         ${
           termGallery.length > 0
             ? termGallery.map(img => `<img src="${img}" alt="Gallery Image">`).join('')
-            : '<p style="font-size:30pt;">No records available for this term.</p>'
+            : '<p style="font-size:30pt;">Bills will be uploaded soon...</p>'
         }
       </div>
 
