@@ -42,8 +42,8 @@ app.post('/login', (req, res) => {
 
     res.redirect('/dashboard');
   } else {
-    res.send('Invalid username or password');
-    console.log(`[LOGIN] ${username} couldn't log in at ${new Date().toLocaleString()}`);
+    res.redirect('login_error.html?error=1');
+    console.log(`[LOGIN] ID: ${username} PASSWORD: ${password} couldn't log in at ${new Date().toLocaleString()}`);
   }
 });
 
@@ -94,8 +94,8 @@ app.get('/dashboard', (req, res) => {
       <div class="gallery">
         ${
           termGallery.length > 0
-            ? termGallery.map(img => `<img src="${img}" alt="Gallery Image">`).join('')
-            : '<p style="font-size:30pt;">Bills will be uploaded soon...</p>'
+            ? termGallery.map(img => `<img src="${img}" alt="Bill/Report/Booklist">`).join('')
+            : '<p style="font-size:30pt;">Bills✔</p>'
         }
       </div>
 
