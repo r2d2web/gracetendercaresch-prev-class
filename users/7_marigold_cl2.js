@@ -14,7 +14,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/Rayan__________________________________________________________________.png", "images/reports/term2/marigold/Rayan__________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/Rayan__________________________________________________________________.png", "images/reports/term2/marigold/Rayan__________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -214,7 +214,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/Abraham___________________________________________________________________.png", "images/reports/term2/marigold/Abraham___________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/Abraham___________________________________________________________________.png", "images/reports/term2/marigold/Abraham___________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -414,7 +414,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/godfred___________________________________________________________.png", "images/reports/term2/marigold/Godfred___________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/godfred___________________________________________________________.png", "images/reports/term2/marigold/Godfred___________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -615,7 +615,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/herbert______________________________________________________________________.png", "images/reports/term2/marigold/Herbert______________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/herbert______________________________________________________________________.png", "images/reports/term2/marigold/Herbert______________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -816,7 +816,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/Norvor________________________________________________________________.png", "images/reports/term2/marigold/Jehoshaphat________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/Norvor________________________________________________________________.png", "images/reports/term2/marigold/Jehoshaphat________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -1016,7 +1016,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/emmanuel_____________________________________________________________.png", "images/reports/term2/marigold/Emmanuel_____________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/emmanuel_____________________________________________________________.png", "images/reports/term2/marigold/Emmanuel_____________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -1216,7 +1216,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/benjamin____________________________________________________________________.png", "images/reports/term2/marigold/Benjamin____________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/benjamin____________________________________________________________________.png", "images/reports/term2/marigold/Benjamin____________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -1416,7 +1416,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/jesse__________________________________________________________________.png", "images/reports/term2/marigold/Jesse__________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/jesse__________________________________________________________________.png", "images/reports/term2/marigold/Jesse__________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -1616,7 +1616,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/prince________________________________________________________________.png", "images/reports/term2/marigold/Asante________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/prince________________________________________________________________.png", "images/reports/term2/marigold/Asante________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -1817,7 +1817,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/nyarko__________________________________________________________________.png", "images/reports/term2/marigold/Nyarko__________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/nyarko__________________________________________________________________.png", "images/reports/term2/marigold/Nyarko__________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -2017,7 +2017,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/reginald____________________________________________________________.png", "images/reports/term2/marigold/Reginald____________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/reginald____________________________________________________________.png", "images/reports/term2/marigold/Reginald____________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -2217,7 +2217,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/isaac_____________________________________________________________.png", "images/reports/term2/marigold/Isaac_____________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/isaac_____________________________________________________________.png", "images/reports/term2/marigold/Isaac_____________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -2417,7 +2417,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/sumaiya_____________________________________________________.png", "images/reports/term2/marigold/Sumaiya_____________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/sumaiya_____________________________________________________.png", "images/reports/term2/marigold/Sumaiya_____________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -2617,7 +2617,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/mary________________________________________________________________.png", "images/reports/term2/marigold/Mary________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/mary________________________________________________________________.png", "images/reports/term2/marigold/Mary________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -2817,7 +2817,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/martha__________________________________________________________.png", "images/reports/term2/marigold/Martha__________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/martha__________________________________________________________.png", "images/reports/term2/marigold/Martha__________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -3017,7 +3017,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/albright_______________________________________________________.png", "images/reports/term2/marigold/Albright_______________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/albright_______________________________________________________.png", "images/reports/term2/marigold/Albright_______________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -3218,7 +3218,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/spendilove______________________________________________________________.png", "images/reports/term2/marigold/Spendilove______________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/spendilove______________________________________________________________.png", "images/reports/term2/marigold/Spendilove______________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -3418,7 +3418,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/abena____________________________________________________________.png", "images/reports/term2/marigold/Abena____________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/abena____________________________________________________________.png", "images/reports/term2/marigold/Abena____________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -3618,7 +3618,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/maud__________________________________________________________.png", "images/reports/term2/marigold/Maud__________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/maud__________________________________________________________.png", "images/reports/term2/marigold/Maud__________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -4019,7 +4019,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/neria_____________________________________________________________.png", "images/reports/term2/marigold/Neria_____________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/neria_____________________________________________________________.png", "images/reports/term2/marigold/Neria_____________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -4219,7 +4219,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/wilhemina______________________________________________________________.png", "images/reports/term2/marigold/Wilhelmina______________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/wilhemina______________________________________________________________.png", "images/reports/term2/marigold/Wilhelmina______________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -4419,7 +4419,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/gifty______________________________________________________.png", "images/reports/term2/marigold/Gifty______________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/gifty______________________________________________________.png", "images/reports/term2/marigold/Gifty______________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -4619,7 +4619,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/vicentia_________________________________________________________________.png", "images/reports/term2/marigold/Vicentia_________________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/vicentia_________________________________________________________________.png", "images/reports/term2/marigold/Vicentia_________________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -4819,7 +4819,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/phyllis___________________________________________________________.png", "images/reports/term2/marigold/Phylis___________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/phyllis___________________________________________________________.png", "images/reports/term2/marigold/Phylis___________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -5019,7 +5019,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/bridget________________________________________________________.png", "images/reports/term2/marigold/Bridget________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/bridget________________________________________________________.png", "images/reports/term2/marigold/Bridget________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -5219,7 +5219,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/marigold/Getrude_______________________________________________________________.png", "images/reports/term2/marigold/Getrude_______________________________________________________________.png"],
+      term2: ["images/bills/term2/marigold/Getrude_______________________________________________________________.png", "images/reports/term2/marigold/Getrude_______________________________________________________________.png"],
       term3: ["images/book list/marigold.png"]
     },
     customHTML: {
@@ -5404,4 +5404,5 @@ module.exports = {
       `
     }
   }
+
 }
