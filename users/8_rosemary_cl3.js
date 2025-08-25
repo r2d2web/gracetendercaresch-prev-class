@@ -15,7 +15,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/agbodzi__________________________________________________________.png", "images/reports/term2/rosemary/Agbodzi__________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/agbodzi__________________________________________________________.png", "images/reports/term2/rosemary/Agbodzi__________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -215,7 +215,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/angabey___________________________________________________________.png", "images/reports/term2/rosemary/Angabey___________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/angabey___________________________________________________________.png", "images/reports/term2/rosemary/Angabey___________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -407,7 +407,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/asomani___________________________________________________.png", "images/reports/term2/rosemary/Asomani___________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/asomani___________________________________________________.png", "images/reports/term2/rosemary/Asomani___________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -599,7 +599,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/appau______________________________________________________________.png", "images/reports/term2/rosemary/Appau______________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/appau______________________________________________________________.png", "images/reports/term2/rosemary/Appau______________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -791,7 +791,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/boateng________________________________________________________.png", "images/reports/term2/rosemary/Boateng________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/boateng________________________________________________________.png", "images/reports/term2/rosemary/Boateng________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -993,7 +993,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/klutse_____________________________________________________.png", "images/reports/term2/rosemary/Klutse_____________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/klutse_____________________________________________________.png", "images/reports/term2/rosemary/Klutse_____________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -1018,7 +1018,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/mohammed____________________________________________________________.png", "images/reports/term2/rosemary/Mohammed____________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/mohammed____________________________________________________________.png", "images/reports/term2/rosemary/Mohammed____________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -1180,7 +1180,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/obeng__________________________________________________________.png", "images/reports/term2/rosemary/Obeng__________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/obeng__________________________________________________________.png", "images/reports/term2/rosemary/Obeng__________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -1372,7 +1372,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/obiri________________________________________________________.png", "images/reports/term2/rosemary/Obiri________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/obiri________________________________________________________.png", "images/reports/term2/rosemary/Obiri________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -1564,7 +1564,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/sapak__________________________________________________________.png", "images/reports/term2/rosemary/Sapak__________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/sapak__________________________________________________________.png", "images/reports/term2/rosemary/Sapak__________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -1726,7 +1726,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/sackey____________________________________________________.png", "images/reports/term2/rosemary/Sackey____________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/sackey____________________________________________________.png", "images/reports/term2/rosemary/Sackey____________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -1918,7 +1918,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/yusif_____________________________________________________.png", "images/reports/term2/rosemary/Yusif_____________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/yusif_____________________________________________________.png", "images/reports/term2/rosemary/Yusif_____________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -2110,7 +2110,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/aidoo_____________________________________________.png", "images/reports/term2/rosemary/Aidoo_____________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/aidoo_____________________________________________.png", "images/reports/term2/rosemary/Aidoo_____________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -2302,7 +2302,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/joyce________________________________________________________.png", "images/reports/term2/rosemary/Joyce________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/joyce________________________________________________________.png", "images/reports/term2/rosemary/Joyce________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -2494,7 +2494,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/joycelyn__________________________________________________.png", "images/reports/term2/rosemary/Joycelyn__________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/joycelyn__________________________________________________.png", "images/reports/term2/rosemary/Joycelyn__________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -2686,7 +2686,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/awine_______________________________________________.png", "images/reports/term2/rosemary/Awine_______________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/awine_______________________________________________.png", "images/reports/term2/rosemary/Awine_______________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -2879,7 +2879,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/ayitey______________________________________________________.png", "images/reports/term2/rosemary/Ayitey______________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/ayitey______________________________________________________.png", "images/reports/term2/rosemary/Ayitey______________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -3071,7 +3071,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/kposu____________________________________________________.png", "images/reports/term2/rosemary/Kposu____________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/kposu____________________________________________________.png", "images/reports/term2/rosemary/Kposu____________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -3233,7 +3233,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/ntiamoah__________________________________________________.png", "images/reports/term2/rosemary/Ntiamoah__________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/ntiamoah__________________________________________________.png", "images/reports/term2/rosemary/Ntiamoah__________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -3425,7 +3425,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/okyere___________________________________________________________.png", "images/reports/term2/rosemary/Okyere___________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/okyere___________________________________________________________.png", "images/reports/term2/rosemary/Okyere___________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -3617,7 +3617,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/osei_____________________________________________________.png", "images/reports/term2/rosemary/Osei_____________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/osei_____________________________________________________.png", "images/reports/term2/rosemary/Osei_____________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -3809,7 +3809,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/sadik______________________________________________________.png", "images/reports/term2/rosemary/Sadik______________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/sadik______________________________________________________.png", "images/reports/term2/rosemary/Sadik______________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -4001,7 +4001,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/tawiah______________________________________________.png", "images/reports/term2/rosemary/Tawiah______________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/tawiah______________________________________________.png", "images/reports/term2/rosemary/Tawiah______________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -4193,7 +4193,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/yahaya_________________________________________________________.png", "images/reports/term2/rosemary/Yahaya_________________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/yahaya_________________________________________________________.png", "images/reports/term2/rosemary/Yahaya_________________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -4385,7 +4385,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/zakaria___________________________________________________.png", "images/Unpublished_results.png"],
+      term2: ["images/bills/term2/rosemary/zakaria___________________________________________________.png", "images/Unpublished_results.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -4577,7 +4577,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rosemary/joseph________________________________________________.png", "images/reports/term2/rosemary/Joseph________________________________________________.png"],
+      term2: ["images/bills/term2/rosemary/joseph________________________________________________.png", "images/reports/term2/rosemary/Joseph________________________________________________.png"],
       term3: ["images/book list/rosemary.png"]
     },
     customHTML: {
@@ -4753,4 +4753,5 @@ module.exports = {
       `
     }
   }
+
 }
