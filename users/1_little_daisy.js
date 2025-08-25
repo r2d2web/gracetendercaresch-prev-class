@@ -25,7 +25,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/little_daisy/Prince_________________________________.png"],
+      term2: ["images/bills/term2/little_daisy/Prince_________________________________.png"],
       term3: ["images/book list/little daisy.png","images/reports/term3/little_daisy/LD01_UBWDAS3.png"]
     },
     customHTML: {
@@ -91,7 +91,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/little_daisy/Adu__________________________________.png", "images/reports/term2/little_daisy/Patrick__________________________________.png"],
+      term2: ["images/bills/term2/little_daisy/Adu__________________________________.png", "images/reports/term2/little_daisy/Patrick__________________________________.png"],
       term3: ["images/book list/little daisy.png","images/reports/term3/little_daisy/LD02_UE83BDA.png"]
     },
     customHTML: {
@@ -157,7 +157,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/little_daisy/Jephthah__________________________.png", "images/reports/term2/little_daisy/Jephthah__________________________.png"],
+      term2: ["images/bills/term2/little_daisy/Jephthah__________________________.png", "images/reports/term2/little_daisy/Jephthah__________________________.png"],
       term3: ["images/book list/little daisy.png","images/reports/term3/little_daisy/LD03_UEB2SBW.png"]
     },
     customHTML: {
@@ -223,7 +223,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/little_daisy/Yaw____________________________.png", "images/reports/term2/little_daisy/Yaw____________________________.png"],
+      term2: ["images/bills/term2/little_daisy/Yaw____________________________.png", "images/reports/term2/little_daisy/Yaw____________________________.png"],
       term3: ["images/book list/little daisy.png","images/reports/term3/little_daisy/LD06_YUEAWDB.png"]
     },
     customHTML: {
@@ -488,7 +488,7 @@ module.exports = {
     gallery: {
       term1: [],
       term2: [],
-      term3: ["images/book list/little daisy.png","images/Bills/term3/little_daisy/LD10_HI8YUV.png","images/reports/term3/little_daisy/LD10_GGEADCUAW.png"]
+      term3: ["images/book list/little daisy.png","images/bills/term3/little_daisy/LD10_HI8YUV.png","images/reports/term3/little_daisy/LD10_GGEADCUAW.png"]
     },
     customHTML: {
       term1: ``,
@@ -654,7 +654,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rose/Ida_____________________________.png", "images/reports/term2/rose/Ida_____________________________.png"],
+      term2: ["images/bills/term2/rose/Ida_____________________________.png", "images/reports/term2/rose/Ida_____________________________.png"],
       term3: ["images/book list/little daisy.png","images/reports/term3/little_daisy/R22_B3I34D.png"]
     },
     customHTML: {
@@ -694,4 +694,5 @@ module.exports = {
       `
     }
   }
+
 }
