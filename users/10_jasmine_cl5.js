@@ -15,7 +15,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Doh_______________________________________________________________.png", "images/reports/term2/jasmine/Doh_______________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Doh_______________________________________________________________.png", "images/reports/term2/jasmine/Doh_______________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -207,7 +207,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Okyere________________________________________________________________.png", "images/reports/term2/jasmine/Okyere________________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Okyere________________________________________________________________.png", "images/reports/term2/jasmine/Okyere________________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -399,7 +399,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Clifford________________________________________________________.png", "images/reports/term2/jasmine/Clifford________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Clifford________________________________________________________.png", "images/reports/term2/jasmine/Clifford________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -591,7 +591,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Awine___________________________________________________________________.png", "images/reports/term2/jasmine/Awine___________________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Awine___________________________________________________________________.png", "images/reports/term2/jasmine/Awine___________________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -783,7 +783,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Mohammed_____________________________________________________________.png", "images/reports/term2/jasmine/Mohammed_____________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Mohammed_____________________________________________________________.png", "images/reports/term2/jasmine/Mohammed_____________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -975,7 +975,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Obiri__________________________________________________________.png", "images/reports/term2/jasmine/Obiri__________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Obiri__________________________________________________________.png", "images/reports/term2/jasmine/Obiri__________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -1167,7 +1167,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Kpogo_________________________________________________________________.png", "images/reports/term2/jasmine/Kpogo_________________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Kpogo_________________________________________________________________.png", "images/reports/term2/jasmine/Kpogo_________________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -1359,7 +1359,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/David_______________________________________________________________.png", "images/reports/term2/jasmine/David_______________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/David_______________________________________________________________.png", "images/reports/term2/jasmine/David_______________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -1551,7 +1551,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Obeng_____________________________________________________________.png", "images/reports/term2/jasmine/Obeng_____________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Obeng_____________________________________________________________.png", "images/reports/term2/jasmine/Obeng_____________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -1743,7 +1743,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Amankwah_______________________________________________________________.png", "images/reports/term2/jasmine/Amankwah_______________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Amankwah_______________________________________________________________.png", "images/reports/term2/jasmine/Amankwah_______________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -1935,7 +1935,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Shaibu_________________________________________________________.png", "images/reports/term2/jasmine/Shaibu_________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Shaibu_________________________________________________________.png", "images/reports/term2/jasmine/Shaibu_________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -2097,7 +2097,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Fuseini__________________________________________________________.png", "images/reports/term2/jasmine/Fuseini__________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Fuseini__________________________________________________________.png", "images/reports/term2/jasmine/Fuseini__________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -2289,7 +2289,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Godfred__________________________________________________.png", "images/reports/term2/jasmine/Godfred__________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Godfred__________________________________________________.png", "images/reports/term2/jasmine/Godfred__________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -2481,7 +2481,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Appau_____________________________________________________________.png", "images/reports/term2/jasmine/Appau_____________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Appau_____________________________________________________________.png", "images/reports/term2/jasmine/Appau_____________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -2673,7 +2673,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Opoku_______________________________________________________.png", "images/reports/term2/jasmine/Opoku_______________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Opoku_______________________________________________________.png", "images/reports/term2/jasmine/Opoku_______________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -2865,7 +2865,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Battonbie____________________________________________________.png", "images/reports/term2/jasmine/Battonbie____________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Battonbie____________________________________________________.png", "images/reports/term2/jasmine/Battonbie____________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -3057,7 +3057,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Jacqueline___________________________________________________________.png", "images/reports/term2/jasmine/Jacqueline___________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Jacqueline___________________________________________________________.png", "images/reports/term2/jasmine/Jacqueline___________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -3249,7 +3249,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Oti_________________________________________________________.png", "images/reports/term2/jasmine/Oti_________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Oti_________________________________________________________.png", "images/reports/term2/jasmine/Oti_________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -3441,7 +3441,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Tahiru_______________________________________________________.png", "images/reports/term2/jasmine/Tahiru_______________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Tahiru_______________________________________________________.png", "images/reports/term2/jasmine/Tahiru_______________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -3633,7 +3633,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Boamah________________________________________________________________.png", "images/reports/term2/jasmine/Boamah________________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Boamah________________________________________________________________.png", "images/reports/term2/jasmine/Boamah________________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -3826,7 +3826,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/jasmine/Kekeli__________________________________________________________.png", "images/reports/term2/jasmine/Kekeli__________________________________________________________.png"],
+      term2: ["images/bills/term2/jasmine/Kekeli__________________________________________________________.png", "images/reports/term2/jasmine/Kekeli__________________________________________________________.png"],
       term3: ["images/book list/jasmine.png"]
     },
     customHTML: {
@@ -4002,4 +4002,5 @@ module.exports = {
       `
     }
   }
+
 }
