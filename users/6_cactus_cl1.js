@@ -14,7 +14,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/yaw_________________________________________________________________.png", "images/reports/term2/cactus/Agyakum_________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/yaw_________________________________________________________________.png", "images/reports/term2/cactus/Agyakum_________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -215,7 +215,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/michael__________________________________________________________________.png", "images/reports/term2/cactus/Asante__________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/michael__________________________________________________________________.png", "images/reports/term2/cactus/Asante__________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -416,7 +416,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/samuel__________________________________________________________.png", "images/reports/term2/cactus/Debrah__________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/samuel__________________________________________________________.png", "images/reports/term2/cactus/Debrah__________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -617,7 +617,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/kobina_____________________________________________________________________.png", "images/reports/term2/cactus/Jason_____________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/kobina_____________________________________________________________________.png", "images/reports/term2/cactus/Jason_____________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -818,7 +818,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/justice_______________________________________________________________.png", "images/reports/term2/cactus/Eklu_______________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/justice_______________________________________________________________.png", "images/reports/term2/cactus/Eklu_______________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -1019,7 +1019,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/obed____________________________________________________________.png", "images/reports/term2/cactus/Oti____________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/obed____________________________________________________________.png", "images/reports/term2/cactus/Oti____________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -1220,7 +1220,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/ebenezar___________________________________________________________________.png", "images/reports/term2/cactus/Osei___________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/ebenezar___________________________________________________________________.png", "images/reports/term2/cactus/Osei___________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -1391,7 +1391,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/jerome_________________________________________________________________.png", "images/reports/term2/cactus/Sackey_________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/jerome_________________________________________________________________.png", "images/reports/term2/cactus/Sackey_________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -1592,7 +1592,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/sakiru_______________________________________________________________.png", "images/reports/term2/cactus/Tahiru_______________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/sakiru_______________________________________________________________.png", "images/reports/term2/cactus/Tahiru_______________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -1793,7 +1793,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/dean_________________________________________________________________.png", "images/reports/term2/cactus/Vorsah_________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/dean_________________________________________________________________.png", "images/reports/term2/cactus/Vorsah_________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -1994,7 +1994,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/xorlali___________________________________________________________.png", "images/reports/term2/cactus/Xorlali___________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/xorlali___________________________________________________________.png", "images/reports/term2/cactus/Xorlali___________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -2019,7 +2019,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/patience____________________________________________________________.png", "images/reports/term2/cactus/Abodzi____________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/patience____________________________________________________________.png", "images/reports/term2/cactus/Abodzi____________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -2220,7 +2220,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/gloria____________________________________________________.png", "images/reports/term2/cactus/Acquaye____________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/gloria____________________________________________________.png", "images/reports/term2/cactus/Acquaye____________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -2421,7 +2421,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/adofoa_______________________________________________________________.png", "images/reports/term2/cactus/Adofoa_______________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/adofoa_______________________________________________________________.png", "images/reports/term2/cactus/Adofoa_______________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -2622,7 +2622,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/havilla_________________________________________________________.png", "images/reports/term2/cactus/Adzah_________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/havilla_________________________________________________________.png", "images/reports/term2/cactus/Adzah_________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -2823,7 +2823,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/theodora______________________________________________________.png", "images/reports/term2/cactus/Adjei______________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/theodora______________________________________________________.png", "images/reports/term2/cactus/Adjei______________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -3024,7 +3024,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/vanessa_____________________________________________________________.png", "images/reports/term2/cactus/Andoh_____________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/vanessa_____________________________________________________________.png", "images/reports/term2/cactus/Andoh_____________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -3225,7 +3225,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/joycelyn___________________________________________________________.png", "images/reports/term2/cactus/Arthur___________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/joycelyn___________________________________________________________.png", "images/reports/term2/cactus/Arthur___________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -3426,7 +3426,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/erica_________________________________________________________.png", "images/reports/term2/cactus/Asomani_________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/erica_________________________________________________________.png", "images/reports/term2/cactus/Asomani_________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -3627,7 +3627,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/irene__________________________________________________________________.png", "images/reports/term2/cactus/Dzissu__________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/irene__________________________________________________________________.png", "images/reports/term2/cactus/Dzissu__________________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -3828,7 +3828,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/asentida____________________________________________________________.png", "images/reports/term2/cactus/Effah____________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/asentida____________________________________________________________.png", "images/reports/term2/cactus/Effah____________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -4028,7 +4028,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/abigail_____________________________________________________________.png", "images/reports/term2/cactus/Klutse_____________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/abigail_____________________________________________________________.png", "images/reports/term2/cactus/Klutse_____________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -4053,7 +4053,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/blessing_____________________________________________________.png", "images/reports/term2/cactus/Ntiamoah_____________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/blessing_____________________________________________________.png", "images/reports/term2/cactus/Ntiamoah_____________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -4254,7 +4254,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/peggy________________________________________________________________.png", "images/reports/term2/cactus/Sapak________________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/peggy________________________________________________________________.png", "images/reports/term2/cactus/Sapak________________________________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -4425,7 +4425,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/cactus/perpetual__________________________________________________________.png", "images/reports/term2/cactus/Nazarh__________________________________________________________.png"],
+      term2: ["images/bills/term2/cactus/perpetual__________________________________________________________.png", "images/reports/term2/cactus/Nazarh__________________________________________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -4636,7 +4636,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/sunflower/Marc_______________________________.png", "images/reports/term2/sunflower/Marc_______________________________.png"],
+      term2: ["images/bills/term2/sunflower/Marc_______________________________.png", "images/reports/term2/sunflower/Marc_______________________________.png"],
       term3: ["images/book list/cactus.png"]
     },
     customHTML: {
@@ -4803,4 +4803,5 @@ module.exports = {
       `
     }
   }
+
 }
