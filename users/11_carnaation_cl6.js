@@ -14,7 +14,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Carlin____________________________________________________________.png", "images/reports/term2/carnation/Carlin____________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Carlin____________________________________________________________.png", "images/reports/term2/carnation/Carlin____________________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -205,7 +205,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Phillip_____________________________________________________________.png", "images/reports/term2/carnation/Phillip_____________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Phillip_____________________________________________________________.png", "images/reports/term2/carnation/Phillip_____________________________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -366,7 +366,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Cadman_____________________________________________________.png", "images/reports/term2/carnation/Cadman_____________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Cadman_____________________________________________________.png", "images/reports/term2/carnation/Cadman_____________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -557,7 +557,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Ebenezer________________________________________________________________.png", "images/reports/term2/carnation/Ebenezer________________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Ebenezer________________________________________________________________.png", "images/reports/term2/carnation/Ebenezer________________________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -748,7 +748,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Annette__________________________________________________________.png", "images/reports/term2/carnation/Annette__________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Annette__________________________________________________________.png", "images/reports/term2/carnation/Annette__________________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -939,7 +939,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Osei_______________________________________________________.png", "images/reports/term2/carnation/Osei_______________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Osei_______________________________________________________.png", "images/reports/term2/carnation/Osei_______________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -1130,7 +1130,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Yvonne______________________________________________________________.png", "images/reports/term2/carnation/Yvonne______________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Yvonne______________________________________________________________.png", "images/reports/term2/carnation/Yvonne______________________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -1321,7 +1321,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Adzah____________________________________________________________.png", "images/reports/term2/carnation/Adzah____________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Adzah____________________________________________________________.png", "images/reports/term2/carnation/Adzah____________________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -1512,7 +1512,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Emmanuella__________________________________________________________.png", "images/reports/term2/carnation/Emmanuella__________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Emmanuella__________________________________________________________.png", "images/reports/term2/carnation/Emmanuella__________________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -1703,7 +1703,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Emmanuel____________________________________________________________.png", "images/reports/term2/carnation/Emmanuel____________________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Emmanuel____________________________________________________________.png", "images/reports/term2/carnation/Emmanuel____________________________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -1864,7 +1864,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Harpoch______________________________________________________.png", "images/reports/term2/carnation/Harpoch______________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Harpoch______________________________________________________.png", "images/reports/term2/carnation/Harpoch______________________________________________________.png"],
       term3: ["images/book list/carnation.png"]
     },
     customHTML: {
@@ -2055,7 +2055,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Kafui_______________________________________________________.png", "images/reports/term2/carnation/Kafui_______________________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Kafui_______________________________________________________.png", "images/reports/term2/carnation/Kafui_______________________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -2216,7 +2216,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/carnation/Patience_______________________________________________.png", "images/reports/term2/carnation/Patience_______________________________________________.png"],
+      term2: ["images/bills/term2/carnation/Patience_______________________________________________.png", "images/reports/term2/carnation/Patience_______________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -2362,4 +2362,5 @@ module.exports = {
       `
     }
   }
+
 }
