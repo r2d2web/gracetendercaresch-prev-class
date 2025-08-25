@@ -25,7 +25,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Jasper_________________________________.png", "images/reports/term2/lily/Jasper_________________________________.png"],
+      term2: ["images/bills/term2/lily/Jasper_________________________________.png", "images/reports/term2/lily/Jasper_________________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L01_NUIEWNE.png"]
     },
     customHTML: {
@@ -92,7 +92,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Jonel__________________________________.png", "images/reports/term2/lily/Jonel__________________________________.png"],
+      term2: ["images/bills/term2/lily/Jonel__________________________________.png", "images/reports/term2/lily/Jonel__________________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L02_BDWUA655.png"]
     },
     customHTML: {
@@ -158,7 +158,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Obrempong__________________________.png", "images/reports/term2/lily/Obrempong__________________________.png"],
+      term2: ["images/bills/term2/lily/Obrempong__________________________.png", "images/reports/term2/lily/Obrempong__________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L03_BUASX K.png"]
     },
     customHTML: {
@@ -224,7 +224,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Samue____________________________________l_.png", "images/reports/term2/lily/Samuel_____________________________________.png"],
+      term2: ["images/bills/term2/lily/Samue____________________________________l_.png", "images/reports/term2/lily/Samuel_____________________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L04_BEWBXAD.png"]
     },
     customHTML: {
@@ -290,7 +290,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Adom_______________________________.png", "images/reports/term2/lily/Adom_______________________________.png"],
+      term2: ["images/bills/term2/lily/Adom_______________________________.png", "images/reports/term2/lily/Adom_______________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L05_NIEWNA7A.png"]
     },
     customHTML: {
@@ -357,7 +357,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Sally____________________________.png", "images/reports/term2/lily/Sally____________________________.png"],
+      term2: ["images/bills/term2/lily/Sally____________________________.png", "images/reports/term2/lily/Sally____________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L06_HEWBAQ3.png"]
     },
     customHTML: {
@@ -423,7 +423,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Tenacious___________________________________.png", "images/reports/term2/lily/Tenacious___________________________________.png"],
+      term2: ["images/bills/term2/lily/Tenacious___________________________________.png", "images/reports/term2/lily/Tenacious___________________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L07_UER39NEW.png"]
     },
     customHTML: {
@@ -489,7 +489,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Blessing_________________________________.png", "images/reports/term2/lily/Blessing_________________________________.png"],
+      term2: ["images/bills/term2/lily/Blessing_________________________________.png", "images/reports/term2/lily/Blessing_________________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L08_BWY32WB.png"]
     },
     customHTML: {
@@ -555,7 +555,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/lily/Godfred_______________________________.png", "images/reports/term2/lily/Godfred_______________________________.png"],
+      term2: ["images/bills/term2/lily/Godfred_______________________________.png", "images/reports/term2/lily/Godfred_______________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/lily/L09_BIEWBDEW.png"]
     },
     customHTML: {
@@ -656,7 +656,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/tulip/Battongbie____________________________.png", "images/reports/term2/tulip/Battongbie____________________________.png"],
+      term2: ["images/bills/term2/tulip/Battongbie____________________________.png", "images/reports/term2/tulip/Battongbie____________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/tulip/T06_NDW232WE.png"]
     },
     customHTML: {
@@ -722,7 +722,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/tulip/Tahiru___________________________.png", "images/reports/term2/tulip/Tahiru___________________________.png"],
+      term2: ["images/bills/term2/tulip/Tahiru___________________________.png", "images/reports/term2/tulip/Tahiru___________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/tulip/T11_HFDEEWH.png"]
     },
     customHTML: {
@@ -788,7 +788,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/tulip/Williamson____________________________.png", "images/reports/term2/tulip/Williamson____________________________.png"],
+      term2: ["images/bills/term2/tulip/Williamson____________________________.png", "images/reports/term2/tulip/Williamson____________________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/tulip/T12_DHWDHIO.png"]
     },
     customHTML: {
@@ -854,7 +854,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/tulip/Shaibu____________________.png", "images/reports/term2/tulip/Shaibu____________________.png"],
+      term2: ["images/bills/term2/tulip/Shaibu____________________.png", "images/reports/term2/tulip/Shaibu____________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/tulip/T13_HREUINDD.png"]
     },
     customHTML: {
@@ -920,7 +920,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/tulip/Vorsah_____________________.png", "images/reports/term2/tulip/Vorsah_____________________.png"],
+      term2: ["images/bills/term2/tulip/Vorsah_____________________.png", "images/reports/term2/tulip/Vorsah_____________________.png"],
       term3: ["images/book list/lily.png","images/reports/term3/tulip/T23_HWIEWCS.png"]
     },
     customHTML: {
@@ -960,4 +960,5 @@ module.exports = {
       `
     }
   }
+
 }
