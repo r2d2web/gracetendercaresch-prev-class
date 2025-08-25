@@ -15,7 +15,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Nketiah_____________________________________________________________________.png", "images/reports/term2/daffodils/Nketiah_____________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Nketiah_____________________________________________________________________.png", "images/reports/term2/daffodils/Nketiah_____________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -207,7 +207,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Rachael______________________________________________________________________.png", "images/reports/term2/daffodils/Rachael______________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Rachael______________________________________________________________________.png", "images/reports/term2/daffodils/Rachael______________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -399,7 +399,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Iliham______________________________________________________________.png", "images/reports/term2/daffodils/Iliham______________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Iliham______________________________________________________________.png", "images/reports/term2/daffodils/Iliham______________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -591,7 +591,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Michelle_________________________________________________________________________.png", "images/reports/term2/daffodils/Michelle_________________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Michelle_________________________________________________________________________.png", "images/reports/term2/daffodils/Michelle_________________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -783,7 +783,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Sadia___________________________________________________________________.png", "images/reports/term2/daffodils/Sadia___________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Sadia___________________________________________________________________.png", "images/reports/term2/daffodils/Sadia___________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -974,7 +974,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Getrude________________________________________________________________.png", "images/reports/term2/daffodils/Getrude________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Getrude________________________________________________________________.png", "images/reports/term2/daffodils/Getrude________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -1166,7 +1166,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Anna_______________________________________________________________________.png", "images/reports/term2/daffodils/Anna_______________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Anna_______________________________________________________________________.png", "images/reports/term2/daffodils/Anna_______________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -1358,7 +1358,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Gyan_____________________________________________________________________.png", "images/reports/term2/daffodils/Gyan_____________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Gyan_____________________________________________________________________.png", "images/reports/term2/daffodils/Gyan_____________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -1550,7 +1550,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Theophilus___________________________________________________________________.png", "images/reports/term2/daffodils/Theophilus___________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Theophilus___________________________________________________________________.png", "images/reports/term2/daffodils/Theophilus___________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -1742,7 +1742,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Michael_____________________________________________________________________.png", "images/reports/term2/daffodils/Michael_____________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Michael_____________________________________________________________________.png", "images/reports/term2/daffodils/Michael_____________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -1934,7 +1934,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Isaac_______________________________________________________________.png", "images/reports/term2/daffodils/Isaac_______________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Isaac_______________________________________________________________.png", "images/reports/term2/daffodils/Isaac_______________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -2126,7 +2126,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Elvis________________________________________________________________.png", "images/reports/term2/daffodils/Elvis________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Elvis________________________________________________________________.png", "images/reports/term2/daffodils/Elvis________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -2318,7 +2318,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Beatrice________________________________________________________.png", "images/reports/term2/daffodils/Beatrice________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Beatrice________________________________________________________.png", "images/reports/term2/daffodils/Beatrice________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -2510,7 +2510,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Hannah___________________________________________________________________.png", "images/reports/term2/daffodils/Hannah___________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Hannah___________________________________________________________________.png", "images/reports/term2/daffodils/Hannah___________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -2702,7 +2702,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Eliana_____________________________________________________________.png", "images/reports/term2/daffodils/Eliana_____________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Eliana_____________________________________________________________.png", "images/reports/term2/daffodils/Eliana_____________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -2894,7 +2894,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Nhyira__________________________________________________________.png", "images/reports/term2/daffodils/Nhyira__________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Nhyira__________________________________________________________.png", "images/reports/term2/daffodils/Nhyira__________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -3086,7 +3086,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Chief_________________________________________________________________.png", "images/reports/term2/daffodils/Chief_________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Chief_________________________________________________________________.png", "images/reports/term2/daffodils/Chief_________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -3278,7 +3278,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Samuel_______________________________________________________________.png", "images/reports/term2/daffodils/Samuel_______________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Samuel_______________________________________________________________.png", "images/reports/term2/daffodils/Samuel_______________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -3470,7 +3470,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Mensah_____________________________________________________________.png", "images/reports/term2/daffodils/Mensah_____________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Mensah_____________________________________________________________.png", "images/reports/term2/daffodils/Mensah_____________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -3662,7 +3662,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Ali______________________________________________________________________.png", "images/reports/term2/daffodils/Ali______________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Ali______________________________________________________________________.png", "images/reports/term2/daffodils/Ali______________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -3855,7 +3855,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Calvert________________________________________________________________.png", "images/reports/term2/daffodils/Calvert________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Calvert________________________________________________________________.png", "images/reports/term2/daffodils/Calvert________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -4047,7 +4047,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Solaga_________________________________________________________________.png", "images/reports/term2/daffodils/Solaga_________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Solaga_________________________________________________________________.png", "images/reports/term2/daffodils/Solaga_________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -4239,7 +4239,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Ewurama_________________________________________________________.png", "images/reports/term2/daffodils/Ewurama_________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Ewurama_________________________________________________________.png", "images/reports/term2/daffodils/Ewurama_________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -4431,7 +4431,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/daffodils/Emmanuel____________________________________________________________________.png", "images/reports/term2/daffodils/Emmanuel____________________________________________________________________.png"],
+      term2: ["images/bills/term2/daffodils/Emmanuel____________________________________________________________________.png", "images/reports/term2/daffodils/Emmanuel____________________________________________________________________.png"],
       term3: ["images/book list/daffodils.png"]
     },
     customHTML: {
@@ -4800,4 +4800,5 @@ module.exports = {
       `
     }
   }
+
 }
