@@ -25,7 +25,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/camellia/David_________________________________________________________________.png", "images/reports/term2/camellia/1/David_________________________________________________________________.png", "images/reports/term2/camellia/2/David_________________________________________________________________.png"],
+      term2: ["images/bills/term2/camellia/David_________________________________________________________________.png", "images/reports/term2/camellia/1/David_________________________________________________________________.png", "images/reports/term2/camellia/2/David_________________________________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -216,7 +216,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/camellia/Andy_____________________________________________________________________.png", "images/reports/term2/camellia/1/Andy_____________________________________________________________________.png", "images/reports/term2/camellia/2/Andy_____________________________________________________________________.png"],
+      term2: ["images/bills/term2/camellia/Andy_____________________________________________________________________.png", "images/reports/term2/camellia/1/Andy_____________________________________________________________________.png", "images/reports/term2/camellia/2/Andy_____________________________________________________________________.png"],
       term3: []
     },
     customHTML: {
@@ -311,4 +311,5 @@ module.exports = {
       `
     }
   }
+
 }
