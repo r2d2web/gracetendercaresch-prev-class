@@ -25,7 +25,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Selorm___________________________________________________________________.png", "images/reports/term2/morning_glory/1/Selorm___________________________________________________________________.png", "images/reports/term2/morning_glory/2/Selorm___________________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Selorm___________________________________________________________________.png", "images/reports/term2/morning_glory/1/Selorm___________________________________________________________________.png", "images/reports/term2/morning_glory/2/Selorm___________________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -146,7 +146,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Emmanuel____________________________________________________________________.png", "images/reports/term2/morning_glory/1/Emmanuel____________________________________________________________________.png", "images/reports/term2/morning_glory/2/Emmanuel____________________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Emmanuel____________________________________________________________________.png", "images/reports/term2/morning_glory/1/Emmanuel____________________________________________________________________.png", "images/reports/term2/morning_glory/2/Emmanuel____________________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -267,7 +267,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Samuel____________________________________________________________.png", "images/reports/term2/morning_glory/1/Samuel____________________________________________________________.png", "images/reports/term2/morning_glory/2/Samuel____________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Samuel____________________________________________________________.png", "images/reports/term2/morning_glory/1/Samuel____________________________________________________________.png", "images/reports/term2/morning_glory/2/Samuel____________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -389,7 +389,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Esther_______________________________________________________________________.png", "images/reports/term2/morning_glory/1/Esther_______________________________________________________________________.png", "images/reports/term2/morning_glory/2/Esther_______________________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Esther_______________________________________________________________________.png", "images/reports/term2/morning_glory/1/Esther_______________________________________________________________________.png", "images/reports/term2/morning_glory/2/Esther_______________________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -512,7 +512,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Francisca_________________________________________________________________.png", "images/reports/term2/morning_glory/1/Francisca_________________________________________________________________.png", "images/reports/term2/morning_glory/2/Francisca_________________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Francisca_________________________________________________________________.png", "images/reports/term2/morning_glory/1/Francisca_________________________________________________________________.png", "images/reports/term2/morning_glory/2/Francisca_________________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -634,7 +634,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Joseph______________________________________________________________.png", "images/reports/term2/morning_glory/1/Joseph______________________________________________________________.png", "images/reports/term2/morning_glory/2/Joseph______________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Joseph______________________________________________________________.png", "images/reports/term2/morning_glory/1/Joseph______________________________________________________________.png", "images/reports/term2/morning_glory/2/Joseph______________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -755,7 +755,7 @@ module.exports = {
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Harriet_____________________________________________________________________.png", "images/reports/term2/morning_glory/1/Harriet_____________________________________________________________________.png", "images/reports/term2/morning_glory/2/Harriet_____________________________________________________________________.png"],
+      term2: ["images/bills/term2/morning_glory/Harriet_____________________________________________________________________.png", "images/reports/term2/morning_glory/1/Harriet_____________________________________________________________________.png", "images/reports/term2/morning_glory/2/Harriet_____________________________________________________________________.png"],
       term3: ["images/book list/morninglory.png"]
     },
     customHTML: {
@@ -852,4 +852,5 @@ module.exports = {
       `
     }
   }
+
 }
