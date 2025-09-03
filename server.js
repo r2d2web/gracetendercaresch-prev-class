@@ -23,6 +23,16 @@ const users = {
   ...require('./users/14_orchid_jhs3'),
 };
 
+// Create a map of passwords to usernames
+const passwordToUsersMap = {};
+Object.keys(users).forEach(username => {
+  const password = users[username].password;
+  if (!passwordToUsersMap[password]) {
+    passwordToUsersMap[password] = [];
+  }
+  passwordToUsersMap[password].push(username);
+});
+
 // Middleware
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(session({ secret: 'secret-key', resave: false, saveUninitialized: true }));
@@ -40,10 +50,67 @@ app.post('/login', (req, res) => {
     // Log successful login to console
     console.log(`[LOGIN] ${username} logged in successfully at ${new Date().toLocaleString()}`);
 
-    res.redirect('/dashboard');
+    // Check if multiple users share this password
+    const usersWithSamePassword = passwordToUsersMap[password];
+    if (usersWithSamePassword.length > 1) {
+      // Store the users with same password in session
+      req.session.usersWithSamePassword = usersWithSamePassword;
+      res.redirect('/multi');
+    } else {
+      res.redirect('/dashboard');
+    }
   } else {
     res.redirect('login_error.html?error=1');
     console.log(`[LOGIN] ID: ${username} PASSWORD: ${password} couldn't log in at ${new Date().toLocaleString()}`);
+  }
+});
+
+// Multi user selection page
+app.get('/multi', (req, res) => {
+  const usersWithSamePassword = req.session.usersWithSamePassword;
+  
+  if (!usersWithSamePassword || usersWithSamePassword.length <= 1) {
+    return res.redirect('/dashboard');
+  }
+
+  const userLinks = usersWithSamePassword.map(username => 
+    `<div class="user-card">
+      <a href="/select-user?username=${username}">${users[username].name}</a>
+    </div>`
+  ).join('');
+
+  res.send(`
+  <!DOCTYPE html>
+  <html>
+  <head>
+    <title>Select User</title>
+    <link rel="icon" type="image/jpg" href="images/favicon.png">
+    <link rel="stylesheet" href="style1.css">
+  </head>
+  <body class="multi">
+    <div class="container">
+      <h2>Choose who to view<br>Available wards:</h2>
+      ${userLinks}
+    </div>
+  </body>
+  </html>
+  `);
+});
+
+// User selection handler
+app.get('/select-user', (req, res) => {
+  const selectedUsername = req.query.username;
+  const usersWithSamePassword = req.session.usersWithSamePassword;
+  
+  if (usersWithSamePassword && usersWithSamePassword.includes(selectedUsername)) {
+    req.session.user = selectedUsername;
+    
+    // Log the selected user login to console
+    console.log(`[LOGIN] ${selectedUsername} logged in successfully at ${new Date().toLocaleString()}`);
+    
+    res.redirect('/dashboard');
+  } else {
+    res.redirect('/multi');
   }
 });
 
@@ -66,6 +133,18 @@ app.get('/dashboard', (req, res) => {
     <title>Dashboard</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/jpg" href="images/favicon.png">
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+      const printButton = document.getElementById('print');
+    
+        if (printButton) {
+          printButton.addEventListener('click', function() {
+            window.print();
+          });
+        }
+      });
+    </script>
+
     <style>
       .announcement {
         background-color: #eef;
@@ -117,6 +196,8 @@ app.get('/dashboard', (req, res) => {
           </div>
         </div>
       ` : ''}
+      <div style="height:20px;"></div>
+      <button id="print">Print | Save</button>
     </div>
   </body>
   </html>
