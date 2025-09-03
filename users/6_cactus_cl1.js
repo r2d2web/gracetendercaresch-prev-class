@@ -1206,7 +1206,7 @@ module.exports = {
   },
   "0107": {
     name: "Osei Ebenezer",
-    password: "0543543601",
+    password: "0549224142",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: true,
@@ -4805,3 +4805,4 @@ module.exports = {
   }
 
 }
+
