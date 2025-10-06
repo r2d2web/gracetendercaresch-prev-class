@@ -33,6 +33,15 @@ Object.keys(users).forEach(username => {
   passwordToUsersMap[password].push(username);
 });
 
+// Helper function to get client IP
+function getClientIP(req) {
+  return req.headers['x-forwarded-for']?.split(',')[0] || 
+         req.ip || 
+         req.connection.remoteAddress || 
+         req.socket.remoteAddress ||
+         (req.connection.socket ? req.connection.socket.remoteAddress : null);
+}
+
 // Middleware
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(session({ secret: 'secret-key', resave: false, saveUninitialized: true }));
@@ -43,12 +52,13 @@ app.post('/login', (req, res) => {
   const username = String(req.body.username).trim();
   const password = req.body.password;
   const user = users[username];
+  const ip = getClientIP(req);
 
   if (user && user.password === password) {
     req.session.user = username;
 
-    // Log successful login to console
-    console.log(`[LOGIN] ${username} logged in successfully at ${new Date().toLocaleString()}`);
+    // Log successful login to console with IP
+    console.log(`[LOGIN] ${username} logged in successfully from IP: ${ip} at ${new Date().toLocaleString()}`);
 
     // Check if multiple users share this password
     const usersWithSamePassword = passwordToUsersMap[password];
@@ -61,7 +71,7 @@ app.post('/login', (req, res) => {
     }
   } else {
     res.redirect('login_error.html?error=1');
-    console.log(`[LOGIN] ID: ${username} PASSWORD: ${password} couldn't log in at ${new Date().toLocaleString()}`);
+    console.log(`[LOGIN FAILED] ID: ${username} PASSWORD: ${password} from IP: ${ip} at ${new Date().toLocaleString()}`);
   }
 });
 
@@ -101,12 +111,13 @@ app.get('/multi', (req, res) => {
 app.get('/select-user', (req, res) => {
   const selectedUsername = req.query.username;
   const usersWithSamePassword = req.session.usersWithSamePassword;
+  const ip = getClientIP(req);
   
   if (usersWithSamePassword && usersWithSamePassword.includes(selectedUsername)) {
     req.session.user = selectedUsername;
     
-    // Log the selected user login to console
-    console.log(`[LOGIN] ${selectedUsername} logged in successfully at ${new Date().toLocaleString()}`);
+    // Log the selected user login to console with IP
+    console.log(`[LOGIN] ${selectedUsername} logged in successfully from IP: ${ip} at ${new Date().toLocaleString()}`);
     
     res.redirect('/dashboard');
   } else {
@@ -174,7 +185,7 @@ app.get('/dashboard', (req, res) => {
         ${
           termGallery.length > 0
             ? termGallery.map(img => `<img src="${img}" alt="Bill/Report/Booklist">`).join('')
-            : '<p style="font-size:30pt;">Bills✔</p>'
+            : '<p style="font-size:30pt;">✔</p>'
         }
       </div>
 
