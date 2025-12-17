@@ -192,7 +192,7 @@ module.exports = {
     }
   },
   "0502": {
-    name: "Okyere Akosua",
+    name: "Nana Akosua Kyerewaa Okyere",
     password: "0242549003",
     info: "",
     image: "images/profiles/no_image.png",
@@ -4002,4 +4002,5 @@ module.exports = {
       `
     }
   }
+
 }
