@@ -1,177 +1,70 @@
 module.exports = {
-  "0701": {
-    name: "Selorm Cosmos",
-    password: "0534307043",
+  "0603": {
+    name: "Cadman Tandoh",
+    password: "0246406744",
     info: "",
-    image: "images/profiles/0701_ewuibda.png",
+    image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
+      { label: "subject", url: "link" },
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Selorm___________________________________________________________________.png", "images/reports/term2/morning_glory/1/Selorm___________________________________________________________________.png", "images/reports/term2/morning_glory/2/Selorm___________________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
+      term2: [],
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-        <div class="candidate">
-        <h1>RESULT SLIP</h1>
-        <h2>Dzikunu Cosmos Selorm (_)</h2>
-        <table>
-          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
-          
-            <tr>
-              <td>English Language</td>
-              <td>80</td>
-              <td>2</td>
-            </tr>
-            <tr>
-              <td>Social Studies</td>
-              <td>72</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Integrated Science</td>
-              <td>78</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Mathematics</td>
-              <td>32</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Religious & Moral Education</td>
-              <td>78</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Computing</td>
-              <td>71</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Career Technology</td>
-              <td>75</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Twi</td>
-              <td>25</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Creative Arts</td>
-              <td>53</td>
-              <td>6</td>
-            </tr>
-        </table>
-        <p><strong>Aggregate:</strong> 17</p>
-        </div>
-      
-         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
           <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
+          <h3 class="red">SECOND TERM BILL FOR MORNING GLORY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Selorm Cosmos Dzikunu</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Cadman Tandoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 130.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 795.00</strong></h2>
+          <h2><strong>GH₵ 643.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
-      `
-    }
-  },
-  "0702": {
-    name: "Emmanuel Owusu",
-    password: "0241415750",
-    info: "",
-    image: "images/profiles/0702_NDASIAD.jpg",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/morning_glory/Emmanuel____________________________________________________________________.png", "images/reports/term2/morning_glory/1/Emmanuel____________________________________________________________________.png", "images/reports/term2/morning_glory/2/Emmanuel____________________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-        <div class="candidate">
+
+      <div class="candidate">
         <h1>RESULT SLIP</h1>
-        <h2>Owusu Ansah Emmanuel (_)</h2>
+        <h2>Cadman Ampoma Tandoh (_) — Position: 3</h2>
         <table>
           <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
           
             <tr>
               <td>English Language</td>
-              <td>86</td>
-              <td>2</td>
+              <td>50</td>
+              <td>6</td>
             </tr>
             <tr>
               <td>Social Studies</td>
-              <td>79</td>
-              <td>3</td>
+              <td>53</td>
+              <td>6</td>
             </tr>
             <tr>
               <td>Integrated Science</td>
-              <td>68</td>
+              <td>69</td>
               <td>4</td>
             </tr>
             <tr>
@@ -181,31 +74,143 @@ module.exports = {
             </tr>
             <tr>
               <td>Religious & Moral Education</td>
-              <td>85</td>
-              <td>2</td>
+              <td>64</td>
+              <td>4</td>
             </tr>
             <tr>
               <td>Computing</td>
-              <td>72</td>
-              <td>3</td>
+              <td>56</td>
+              <td>5</td>
             </tr>
             <tr>
               <td>Career Technology</td>
-              <td>82</td>
-              <td>2</td>
+              <td>58</td>
+              <td>5</td>
             </tr>
             <tr>
               <td>Twi</td>
+              <td>37</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>64</td>
+              <td>4</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 28</p>
+        </div>
+      
+        <div class="candidate">
+        <h1>MUN MOCK</h1>
+        <h2>Cadman Ampoma Tandoh (_) — Position: 2</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
               <td>65</td>
               <td>4</td>
             </tr>
             <tr>
+              <td>Social Studies</td>
+              <td>48</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>82</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>63</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>92</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>41</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
               <td>Creative Arts</td>
-              <td>62</td>
-              <td>4</td>
+              <td>46</td>
+              <td>8</td>
             </tr>
         </table>
-        <p><strong>Aggregate:</strong> 16</p>
+        <p><strong>Aggregate:</strong> 22</p>
+        </div>
+      
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Cadman Ampoma Tandoh (0603) — Position: 4</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>33</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>47</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>47</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>63</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>47</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>51</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>48</td>
+              <td>8</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 44</p>
         </div>
       
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
@@ -213,27 +218,114 @@ module.exports = {
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
           <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuel O. Ansah</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Cadman Tandoh</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 133.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 795.00</strong></h2>
+          <h2><strong>GH₵ 971.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Cadman Ampoma Tandoh (0603) — Position: 3</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>35</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>57</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>61</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>80</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>73</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>62</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>52</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>69</td>
+              <td>4</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 32</p>
+        </div>
+
+         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Cadman Tandoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 130.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 86.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 972.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
@@ -241,55 +333,1182 @@ module.exports = {
       `
     }
   },
-  "0703": {
-    name: "Samuel Ansah",
-    password: "0277698080",
+  "0605": {
+    name: "Antoinette Appiah",
+    password: "0544762108",
     info: "",
-    image: "images/profiles/0703_NADBWE.jpg",
+    image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
+      { label: "subject", url: "link" },
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Samuel____________________________________________________________.png", "images/reports/term2/morning_glory/1/Samuel____________________________________________________________.png", "images/reports/term2/morning_glory/2/Samuel____________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
+      term2: [],
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-          
-        <div class="candidate">
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Annette Appiah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      <div class="candidate">
         <h1>RESULT SLIP</h1>
-        <h2>Ansah Samuel (_)</h2>
+        <h2>Antoinette Appiah Mensah (_) — Position: 5</h2>
         <table>
           <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
           
             <tr>
               <td>English Language</td>
+              <td>50</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>48</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>39</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>22</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>0</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>34</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>48</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>39</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>90</td>
+              <td>1</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 38</p>
+        </div>
+      
+        <div class="candidate">
+        <h1>MUN MOCK</h1>
+        <h2>Antoinette Appiah Mensah (_) — Position: 5</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>41</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>81</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>20</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>41</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>35</td>
+              <td>9</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 30</p>
+        </div>
+      
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Annette Appiah Mensah (0605) — Position: 6</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>30</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>24</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>39</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>55</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>45</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>30</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 49</p>
+        </div>
+      
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Annette Appiah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Antoinette Appiah Mensah (0605) — Position: 5</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>37</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>34</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>23</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>60</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>55</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>67</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>42</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>58</td>
+              <td>6</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 44</p>
+        </div>
+
+         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Annette Appiah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1106.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `
+    }
+  },
+  "0607": {
+    name: "Yvonne Frimpong",
+    password: "0240118767",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "subject", url: "link" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yvonne Frimpong</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Yvonne Frimpong (_) — Position: 2</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>67</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>68</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>84</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>47</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>93</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>57</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>76</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>40</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>98</td>
+              <td>1</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 19</p>
+        </div>
+      
+        <div class="candidate">
+        <h1>MUN MOCK</h1>
+        <h2>Yvonne Frimpong (_) — Position: 3</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>60</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
               <td>72</td>
               <td>3</td>
             </tr>
             <tr>
+              <td>Integrated Science</td>
+              <td>86</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>37</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>84</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>33</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>42</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>47</td>
+              <td>8</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 22</p>
+        </div>
+      
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Yvonne Frimpong (0607) — Position: 2</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>45</td>
+              <td>8</td>
+            </tr>
+            <tr>
               <td>Social Studies</td>
-              <td>52</td>
+              <td>48</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>48</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>58</td>
               <td>6</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>37</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 42</p>
+        </div>
+      
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yvonne Frimpong</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Yvonne Frimpong (0607) — Position: 2</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>58</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>60</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>47</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>80</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>45</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>72</td>
+              <td>3</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 27</p>
+        </div>
+
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yvonne Frimpong</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1106.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `
+    }
+  },
+  "0609": {
+    name: "Emmanuella Ntiamoah",
+    password: "0244317568",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "subject", url: "link" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuella Ntiamoah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Emmanuella Ntiamoah (_) — Position: 4</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>60</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>40</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>71</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>27</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>40</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>51</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>40</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>39</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>94</td>
+              <td>1</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 30</p>
+        </div>
+      
+        <div class="candidate">
+        <h1>MUN MOCK</h1>
+        <h2>Emmanuella Ntiamoah (_) — Position: 4</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>57</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>66</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>84</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>72</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>28</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>51</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>36</td>
+              <td>9</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 25</p>
+        </div>
+  
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Emmanuella Ntiamoah (0609) — Position: 5</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>43</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>35</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>34</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>38</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>41</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>56</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>33</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 48</p>
+        </div>
+      
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuella Ntiamoah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Emmanuella Ntiamoah (0609) — Position: 6</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>37</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>36</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>27</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>56</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>58</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>61</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>30</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>72</td>
+              <td>3</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 41</p>
+        </div>
+
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuella Ntiamoah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1106.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `
+    }
+  },
+  "0610": {
+    name: "Emmanuel Afum",
+    password: "0591588271",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "subject", url: "link" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuel Afum</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Emmanuel Afum (_) — Position: 1</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>58</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>71</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>96</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>62</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>89</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>47</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>86</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>40</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>95</td>
+              <td>1</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 16</p>
+        </div>
+      
+        <div class="candidate">
+        <h1>MUN MOCK</h1>
+        <h2>Emmanuel Nana Afum (_) — Position: 1</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>69</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>72</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>83</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>95</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>54</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 16</p>
+        </div>
+      
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Emmanuel Nana Afum (0610) — Position: 1</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>41</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>63</td>
+              <td>5</td>
             </tr>
             <tr>
               <td>Integrated Science</td>
@@ -298,399 +1517,33 @@ module.exports = {
             </tr>
             <tr>
               <td>Mathematics</td>
-              <td>43</td>
-              <td>7</td>
-            </tr>
-            <tr>
-              <td>Religious & Moral Education</td>
-              <td>65</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Computing</td>
-              <td>39</td>
-              <td>8</td>
-            </tr>
-            <tr>
-              <td>Career Technology</td>
-              <td>63</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Twi</td>
-              <td>53</td>
+              <td>58</td>
               <td>6</td>
             </tr>
             <tr>
-              <td>Creative Arts</td>
+              <td>Religious & Moral Education</td>
+              <td>75</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
               <td>62</td>
-              <td>4</td>
-            </tr>
-        </table>
-        <p><strong>Aggregate:</strong> 25</p>
-        </div>
-
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Samuel Ansah</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 795.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "0704": {
-    name: "Esther Antiere",
-    password: "0243657307",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/morning_glory/Esther_______________________________________________________________________.png", "images/reports/term2/morning_glory/1/Esther_______________________________________________________________________.png", "images/reports/term2/morning_glory/2/Esther_______________________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div class="candidate">
-        <h1>RESULT SLIP</h1>
-        <h2>Antiere Gboli Esther</h2>
-        <table>
-          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
-          
-            <tr>
-              <td>English Language</td>
-              <td>65</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Social Studies</td>
-              <td>72</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Integrated Science</td>
-              <td>57</td>
-              <td>5</td>
-            </tr>
-            <tr>
-              <td>Mathematics</td>
-              <td>31</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Religious & Moral Education</td>
-              <td>82</td>
-              <td>2</td>
-            </tr>
-            <tr>
-              <td>Computing</td>
-              <td>58</td>
               <td>5</td>
             </tr>
             <tr>
               <td>Career Technology</td>
-              <td>93</td>
-              <td>1</td>
-            </tr>
-            <tr>
-              <td>Twi</td>
-              <td>25</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Creative Arts</td>
-              <td>60</td>
-              <td>4</td>
-            </tr>
-        </table>
-        <p><strong>Aggregate:</strong> 24</p>
-        </div>
-      
-
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Esther Antierie</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 795.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-
-      `
-    }
-  },
-  "0705": {
-    name: "Francisca Nyarko",
-    password: "0243906000",
-    info: "",
-    image: "images/profiles/0705_ieaopjre.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/morning_glory/Francisca_________________________________________________________________.png", "images/reports/term2/morning_glory/1/Francisca_________________________________________________________________.png", "images/reports/term2/morning_glory/2/Francisca_________________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div class="candidate">
-        <h1>RESULT SLIP</h1>
-        <h2>Nyarko Dufie Francisca</h2>
-        <table>
-          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
-          
-            <tr>
-              <td>English Language</td>
-              <td>69</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Social Studies</td>
-              <td>74</td>
+              <td>71</td>
               <td>3</td>
             </tr>
             <tr>
-              <td>Integrated Science</td>
-              <td>64</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Mathematics</td>
-              <td>59</td>
-              <td>5</td>
-            </tr>
-            <tr>
-              <td>Religious & Moral Education</td>
-              <td>87</td>
-              <td>2</td>
-            </tr>
-            <tr>
-              <td>Computing</td>
-              <td>58</td>
-              <td>5</td>
-            </tr>
-            <tr>
-              <td>Career Technology</td>
-              <td>80</td>
-              <td>2</td>
-            </tr>
-            <tr>
               <td>Twi</td>
-              <td>63</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Creative Arts</td>
-              <td>60</td>
-              <td>4</td>
-            </tr>
-        </table>
-        <p><strong>Aggregate:</strong> 20</p>
-        </div>
-      
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Francisca Nyarko</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 795.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-
-      `
-    }
-  },
-  "0706": {
-    name: "Joseph Osei",
-    password: "0242580593",
-    info: "",
-    image: "images/profiles/0706_iwyebda.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/morning_glory/Joseph______________________________________________________________.png", "images/reports/term2/morning_glory/1/Joseph______________________________________________________________.png", "images/reports/term2/morning_glory/2/Joseph______________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-        <div class="candidate">
-        <h1>RESULT SLIP</h1>
-        <h2>Asante Osei Joseph (_)</h2>
-        <table>
-          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
-          
-            <tr>
-              <td>English Language</td>
-              <td>65</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Social Studies</td>
-              <td>59</td>
-              <td>5</td>
-            </tr>
-            <tr>
-              <td>Integrated Science</td>
-              <td>51</td>
+              <td>58</td>
               <td>6</td>
-            </tr>
-            <tr>
-              <td>Mathematics</td>
-              <td>31</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Religious & Moral Education</td>
-              <td>60</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Computing</td>
-              <td>59</td>
-              <td>5</td>
-            </tr>
-            <tr>
-              <td>Career Technology</td>
-              <td>61</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Twi</td>
-              <td>25</td>
-              <td>9</td>
             </tr>
             <tr>
               <td>Creative Arts</td>
               <td>49</td>
-              <td>7</td>
+              <td>8</td>
             </tr>
         </table>
         <p><strong>Aggregate:</strong> 28</p>
@@ -701,27 +1554,114 @@ module.exports = {
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
           <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Joseph Asante</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuel Afum</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 60.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 855.00</strong></h2>
+          <h2><strong>GH₵ 838.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Emmanuel Nana Afum (0610) — Position: 1</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>52</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>64</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>67</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>84</td>
+              <td>1</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>74</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>71</td>
+              <td>3</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 24</p>
+        </div>
+
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuel Afum</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1106.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
@@ -729,126 +1669,708 @@ module.exports = {
       `
     }
   },
-  "0707": {
-    name: "Harriet Williamson",
-    password: "0244878582",
+  "0611": {
+    name: "Harpoch Aidoo",
+    password: "0545118686",
     info: "",
-    image: "images/profiles/0707_bheabue.png",
+    image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
+      { label: "subject", url: "link" },
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/morning_glory/Harriet_____________________________________________________________________.png", "images/reports/term2/morning_glory/1/Harriet_____________________________________________________________________.png", "images/reports/term2/morning_glory/2/Harriet_____________________________________________________________________.png"],
-      term3: ["images/book list/morninglory.png"]
+      term2: [],
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-
-      <div class="candidate">
-        <h1>RESULT SLIP</h1>
-        <h2>Williamson Aba Harriet</h2>
-        <table>
-          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
-          
-            <tr>
-              <td>English Language</td>
-              <td>66</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Social Studies</td>
-              <td>50</td>
-              <td>6</td>
-            </tr>
-            <tr>
-              <td>Integrated Science</td>
-              <td>50</td>
-              <td>6</td>
-            </tr>
-            <tr>
-              <td>Mathematics</td>
-              <td>18</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Religious & Moral Education</td>
-              <td>67</td>
-              <td>4</td>
-            </tr>
-            <tr>
-              <td>Computing</td>
-              <td>33</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Career Technology</td>
-              <td>78</td>
-              <td>3</td>
-            </tr>
-            <tr>
-              <td>Twi</td>
-              <td>25</td>
-              <td>9</td>
-            </tr>
-            <tr>
-              <td>Creative Arts</td>
-              <td>62</td>
-              <td>4</td>
-            </tr>
-        </table>
-        <p><strong>Aggregate:</strong> 32</p>
-        </div>
-      
+      term1: `
       <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
           <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR CAMELLIA</h3>
+          <h3 class="red">SECOND TERM BILL FOR MORNING GLORY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Harriet Aba Williamson</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Harpoch Aidoo</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 495.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 795.00</strong></h2>
+          <h2><strong>GH₵ 838.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+  
+
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Aidoo Hapouch (_) — Position: 6</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>41</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>35</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>39</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>29</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>35</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>34</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>27</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>30</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>78</td>
+              <td>3</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 43</p>
+        </div>
       
+        <div class="candidate">
+        <h1>MUN MOCK</h1>
+        <h2>Aidoo Hapouch (_) — Position: 6</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>46</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>56</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>38</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>77</td>
+              <td>2</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>70</td>
+              <td>3</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>27</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>20</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 35</p>
+        </div>
+      
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Aidoo Hapouch (0611) — Position: 7</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>20</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>28</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>31</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>54</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>45</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>48</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>20</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>24</td>
+              <td>9</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 50</p>
+        </div>
+      
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Harpoch Aidoo</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Aidoo Hapouch (0611) — Position: 7</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>22</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>40</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>27</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>39</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>55</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>58</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>24</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>61</td>
+              <td>5</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 47</p>
+        </div>
+
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Harpoch Aidoo</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1106.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `
+    }
+  },
+  "0514": {
+    name: "Appau Martin",
+    password: "0241415750",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "subject", url: "link" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <h1>Terminal Report</h1>
+        <h2>Appau Martin (Position: 1 out of 20)</h2>
+        <p>Class: Carnation</p>
+        <p>Vacation Date: 18th December, 2025</p>
+        <p>Reopen Date: 6th January, 2026</p>
+        <p>House: -, Attendance: - days out of 69</p>
+        <p>Cumulated Score: 1032</p>
+        <p>Best Grade: A, Worst Grade: D</p>
+        <p>Interest: -</p>
+        <p>Teacher's Comment: -</p>
+        <p>HOD's Comment: -</p>
+        <p>Promotion: -</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Subject</th>
+              <th>Class Score <br> 30%</th>
+              <th>Exam Score <br> 70%</th>
+              <th>Total <br> 100%</th>
+              <th>Grade</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>English</td>
+                <td>30</td>
+                <td>70</td>
+                <td>100</td>
+                <td>A</td>
+                <td>Excellent</td>
+              </tr>
+            
+              <tr>
+                <td>Maths</td>
+                <td>30</td>
+                <td>56</td>
+                <td>86</td>
+                <td>A</td>
+                <td>Excellent</td>
+              </tr>
+            
+              <tr>
+                <td>Twi</td>
+                <td>24</td>
+                <td>52</td>
+                <td>76</td>
+                <td>B</td>
+                <td>Very Good</td>
+              </tr>
+            
+              <tr>
+                <td>Career Tech</td>
+                <td>30</td>
+                <td>57</td>
+                <td>87</td>
+                <td>A</td>
+                <td>Excellent</td>
+              </tr>
+            
+              <tr>
+                <td>Science</td>
+                <td>30</td>
+                <td>69</td>
+                <td>99</td>
+                <td>A</td>
+                <td>Excellent</td>
+              </tr>
+            
+              <tr>
+                <td>RME</td>
+                <td>15</td>
+                <td>36</td>
+                <td>51</td>
+                <td>D</td>
+                <td>Average</td>
+              </tr>
+            
+              <tr>
+                <td>ICT</td>
+                <td>30</td>
+                <td>54</td>
+                <td>84</td>
+                <td>B</td>
+                <td>Very Good</td>
+              </tr>
+            
+              <tr>
+                <td>French</td>
+                <td>29</td>
+                <td>56</td>
+                <td>85</td>
+                <td>A</td>
+                <td>Excellent</td>
+              </tr>
+            
+              <tr>
+                <td>Creativity</td>
+                <td>29</td>
+                <td>35</td>
+                <td>64</td>
+                <td>C</td>
+                <td>Good</td>
+              </tr>
+            
+              <tr>
+                <td>History</td>
+                <td>20</td>
+                <td>31</td>
+                <td>51</td>
+                <td>D</td>
+                <td>Average</td>
+              </tr>
+            
+              <tr>
+                <td>Dictation</td>
+                <td>30</td>
+                <td>46</td>
+                <td>76</td>
+                <td>B</td>
+                <td>Very Good</td>
+              </tr>
+            
+              <tr>
+                <td>Mental</td>
+                <td>30</td>
+                <td>43</td>
+                <td>73</td>
+                <td>B</td>
+                <td>Very Good</td>
+              </tr>
+            
+              <tr>
+                <td>Reading</td>
+                <td>30</td>
+                <td>70</td>
+                <td>100</td>
+                <td>A</td>
+                <td>Excellent</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <hr>
+      
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR CARNATION</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Appau Martin</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Martin Adjei (0514) — Position: 3</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>43</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>32</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>46</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>61</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>50</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>65</td>
+              <td>4</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>35</td>
+              <td>9</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>48</td>
+              <td>8</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 42</p>
+        </div>
+  
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR MORNING GLORY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Appau Martin</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 513.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 838.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="candidate">
+        <h1>RESULT SLIP</h1>
+        <h2>Martin Adjei (0514) — Position: 4</h2>
+        <table>
+          <tr><th>Subject</th><th>Mark</th><th>Grade</th></tr>
+          
+            <tr>
+              <td>English Language</td>
+              <td>55</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Social Studies</td>
+              <td>53</td>
+              <td>7</td>
+            </tr>
+            <tr>
+              <td>Integrated Science</td>
+              <td>44</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Mathematics</td>
+              <td>46</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Religious & Moral Education</td>
+              <td>60</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Computing</td>
+              <td>59</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>Career Technology</td>
+              <td>60</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Twi</td>
+              <td>41</td>
+              <td>8</td>
+            </tr>
+            <tr>
+              <td>Creative Arts</td>
+              <td>62</td>
+              <td>5</td>
+            </tr>
+        </table>
+        <p><strong>Aggregate:</strong> 39</p>
+        </div>
+      
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR CAMELIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Appau Martin</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 756.00 / GHC 12 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1106.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+  
       `
     }
   }

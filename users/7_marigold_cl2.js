@@ -1,974 +1,563 @@
 module.exports = {
-  "0201": {
-    name: "Rayan Apoga",
-    password: "0242744036",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0201_creativity RAYAN.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0201_Marigold_english.html RAYAN.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0201_Marigold_history.html RAYAN.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0201_RAYAN.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0201_Marigold_science.html RAYAN.pdf" }      
+  "0101": {
+    "name": "Agyekum Kesse Yaw",
+    "password": "0244579145",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0101_AGYEKUM.pdf"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/Rayan__________________________________________________________________.png", "images/reports/term2/marigold/Rayan__________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>APOGAH RAYAN-0201 (Position: 23 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 54 days out of 67</p>
-        <p>Cumulated Score: 512</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must take studies serious</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must take studies serious</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>15</td>
-                <td>13</td>
-                <td>28</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>20</td>
-                <td>27</td>
-                <td>47</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>13</td>
-                <td>43</td>
-                <td>56</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>19</td>
-                <td>14</td>
-                <td>33</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>10</td>
-                <td>22</td>
-                <td>32</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>5</td>
-                <td>20</td>
-                <td>25</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>1</td>
-                <td>1</td>
-                <td>2</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>11</td>
-                <td>21</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>24</td>
-                <td>56</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>10</td>
-                <td>53</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>26</td>
-                <td>41</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>20</td>
-                <td>36</td>
-                <td>56</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>6</td>
-                <td>22</td>
-                <td>28</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Kesse Agyekum Y.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0101</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 6 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 895</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 59 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
         </div>
-
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Rayan Apoga</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yaw A. Kesse</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
-
         <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
         </div>
-
         <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
         </div>
-      </div>
-      `
-    }
-  },
-  "0202": {
-    name: "Abraham E. Solaga",
-    password: "0546897380",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0202_creativity SOLAGAH.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0202_Marigold_english.html SOLAGA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0202_Marigold_history.html SOLAGA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0202_SOLAGA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0202_Marigold_science.html SOLAGA.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/Abraham___________________________________________________________________.png", "images/reports/term2/marigold/Abraham___________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>SOLAGA ABRAHAM-0202 (Position: 10 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 54 days out of 67</p>
-        <p>Cumulated Score: 823</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: FRENCH</p>
-        <p>Teacher's Comment: MUST SIT UP</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>29</td>
-                <td>41</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>27</td>
-                <td>38</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>14</td>
-                <td>53</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>25</td>
-                <td>35</td>
-                <td>60</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>36</td>
-                <td>56</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>26</td>
-                <td>36</td>
-                <td>62</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>0</td>
-                <td>0</td>
-                <td>0</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>25</td>
-                <td>60</td>
-                <td>85</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>25</td>
-                <td>53</td>
-                <td>78</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>6</td>
-                <td>53</td>
-                <td>59</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>48</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>27</td>
-                <td>49</td>
-                <td>76</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>22</td>
-                <td>60</td>
-                <td>82</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-          </tbody>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Agyekum Kesse Yaw</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0101</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 7 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 907</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 57 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">84</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
         </div>
-
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Abraham Solaga</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Agyekum Kesse Yaw</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
-
         <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
         </div>
-
         <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
         </div>
-      </div>
-      `
-    }
-  },
-  "0203": {
-    name: "Godfred Sakpa",
-    password: "0559016877",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0203_creativity GODFRED.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0203_Marigold_english.html GODFRED.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0203_Marigold_history.html GODFRED.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0203_GODFRED.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0203_Marigold_science.html GODFRED.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/godfred___________________________________________________________.png", "images/reports/term2/marigold/Godfred___________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>SAKPA GODFRED-0203 (Position: 27 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 53 days out of 67</p>
-        <p>Cumulated Score: 447</p>
-        <p>Best Grade: C, Worst Grade: F</p>
-        <p>Interest: FRENCH</p>
-        <p>Teacher's Comment: Must take studies serious</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must take studies serious</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>15</td>
-                <td>23</td>
-                <td>38</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>20</td>
-                <td>16</td>
-                <td>36</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>5</td>
-                <td>27</td>
-                <td>32</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>16</td>
-                <td>4</td>
-                <td>20</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>10</td>
-                <td>28</td>
-                <td>38</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>5</td>
-                <td>15</td>
-                <td>20</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>1</td>
-                <td>1</td>
-                <td>2</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>14</td>
-                <td>24</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>16</td>
-                <td>49</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>8</td>
-                <td>35</td>
-                <td>43</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>27</td>
-                <td>42</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>16</td>
-                <td>17</td>
-                <td>33</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>16</td>
-                <td>38</td>
-                <td>54</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Agyekum Kesse Yaw</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0101</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 5 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 963</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
         </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
         </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Godfred Sakpa</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-
-      `
-    }
-  },
-  "0204": {
-    name: "Herbert Williamson",
-    password: "0244878582",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0204_creativity HERBERT.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0204_Marigold_english.html HERBERT.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0204_Marigold_history.html HERBERT.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0204_HERBERT.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0204_Marigold_science.html HERBERT.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/herbert______________________________________________________________________.png", "images/reports/term2/marigold/Herbert______________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>WILLIAMSON JOJO HERBERT-0204 (Position: 26 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 1, Attendance: 57 days out of 67</p>
-        <p>Cumulated Score: 452</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must take studies serious</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must take studies serious</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>12</td>
-                <td>24</td>
-                <td>36</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>5</td>
-                <td>11</td>
-                <td>16</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>17</td>
-                <td>36</td>
-                <td>53</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>10</td>
-                <td>11</td>
-                <td>21</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>0</td>
-                <td>25</td>
-                <td>25</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>13</td>
-                <td>15</td>
-                <td>28</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>1</td>
-                <td>1</td>
-                <td>2</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>4</td>
-                <td>14</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>19</td>
-                <td>63</td>
-                <td>82</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>20</td>
-                <td>46</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>31</td>
-                <td>41</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>21</td>
-                <td>20</td>
-                <td>41</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>0</td>
-                <td>27</td>
-                <td>27</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">92</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
         </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
         </div>
 
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Herbert Williamson</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
 
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
 
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
+    </ul>
     
-      `
-    }
-  },
-  "0205": {
-    name: "Jehoshaphat Norvor",
-    password: "0244906854",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0205_creativity JEHOSHAPHAT.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0205_Marigold_english.html JEHOSHAPHAT.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0205_Marigold_history.html JEHOSHAPHAT.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0205_JEHOSHAPHAT.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0205_Marigold_science.html JEHOSHAPHAT.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/Norvor________________________________________________________________.png", "images/reports/term2/marigold/Jehoshaphat________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>NORVOR JEHOSHAPHAT-0205 (Position: 4 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 51 days out of 67</p>
-        <p>Cumulated Score: 947</p>
-        <p>Best Grade: A, Worst Grade: E</p>
-        <p>Interest: HISTORY</p>
-        <p>Teacher's Comment: CAN DO MORE GOOD</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: CAN DO MUCH BETTER</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>27</td>
-                <td>45</td>
-                <td>72</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>21</td>
-                <td>45</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>25</td>
-                <td>53</td>
-                <td>78</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>30</td>
-                <td>21</td>
-                <td>51</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>30</td>
-                <td>39</td>
-                <td>69</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>24</td>
-                <td>43</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>28</td>
-                <td>70</td>
-                <td>98</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>70</td>
-                <td>100</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING </td>
-                <td>27</td>
-                <td>56</td>
-                <td>83</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>30</td>
-                <td>39</td>
-                <td>69</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>20</td>
-                <td>44</td>
-                <td>64</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>29</td>
-                <td>58</td>
-                <td>87</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>22</td>
-                <td>21</td>
-                <td>43</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-          </tbody>
-        </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -977,198 +566,3523 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jehoshaphat Norvor</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Agyekum Kesse Yaw</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1010.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0102": {
+    "name": "Afriyie Jesse",
+    "password": "0537820878",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0102_Asante.pdf"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Afriyie Jesse</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0102</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 14 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 620</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 66 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jesse Afriye</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Afriyie Jesse</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0102</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 11 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 826</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 56 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Mathematics</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Afriyie Jesse</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Afriyie Jesse</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0102</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 9 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 801</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Solving maths</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Afriyie Jesse</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1010.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0103": {
+    "name": "Debrah Abayie Samuel",
+    "password": "0543562486",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0103_SAMUEL.pdf"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Debrah Samuel A.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0103</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 22 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 333</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 68 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> D</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Samuel A. Debrah</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Debrah Abayie Samuel</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0103</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 20 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 420</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 57 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">4</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">11</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">4</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">23</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Debrah Abayie Samuel</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Debrah Abayie Samuel</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0103</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 19 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 399</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">4</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">11</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Debrah Abayie Samuel</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1010.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0105": {
+    "name": "Eklu Justice",
+    "password": "0240646041",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0105_Eklu.pdf"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Eklu Justice</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0105</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 13 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 660</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 62 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">16</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Justice Eklu</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Eklu Justice</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0105</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 16 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 586</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 56 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Eklu Justice</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Eklu Justice</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0105</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 21 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 335</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 36 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> C</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Eklu Justice</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1010.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0106": {
+    "name": "Oti Entsie Obed",
+    "password": "0543467521",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0106_Oti.pdf"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Oti Obed</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0106</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 7 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 860</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 63 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Obed O. Entsie</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Oti Entsie Obed</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0106</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 4 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 971</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 56 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">16</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">96</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Oti Entsie Obed</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Oti Entsie Obed</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0106</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 7 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 934</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">96</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Spelling / Reading</p>
+        <p><strong>Teacher's Comment:</strong> Very good</p>
+        <p><strong>HOD's Comment:</strong> Very good</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Oti Entsie Obed</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 104.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1114.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0107": {
+    "name": "Osei Ebenezer",
+    "password": "0543543601",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0107_Osei.pdf"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Osei Ebenezer</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0107</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 23 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 304</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 66 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">1</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> C</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Osei Ebenezer</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0107</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 21 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 300</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 52 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">4</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">11</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> C</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Osei Ebenezer</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Osei Ebenezer</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0107</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 20 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 398</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 57 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">23</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing </p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Osei Ebenezer</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 465.00</strong></h2>
+          <h2><strong>GH₵ 660.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0206": {
-    name: "Emmanuel Frimpong",
-    password: "0242580593",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0206_creativity EMMANUEL.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0206_Marigold_english.html EMMANUEL.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0206_Marigold_history.html EMMANUEL.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0206_EMMANUEL.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0206_Marigold_science.html EMMANUEL.pdf" }      
+  "0108": {
+    "name": "Sackey A. Jeromy",
+    "password": "0243921534",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "English",
+        "url": "exams/cactus/ENGLISH CACTUS/0108_JEROMY.pdf"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/emmanuel_____________________________________________________________.png", "images/reports/term2/marigold/Emmanuel_____________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>FRIMPONG A. EMMANUEL-0206 (Position: 25 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 48 days out of 67</p>
-        <p>Cumulated Score: 476</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: WRITING</p>
-        <p>Teacher's Comment: Must take studies serious</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must take studies serious</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>25</td>
-                <td>48</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>14</td>
-                <td>31</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>15</td>
-                <td>20</td>
-                <td>35</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>10</td>
-                <td>4</td>
-                <td>14</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>0</td>
-                <td>39</td>
-                <td>39</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>5</td>
-                <td>10</td>
-                <td>15</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>0</td>
-                <td>0</td>
-                <td>0</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>25</td>
-                <td>35</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>10</td>
-                <td>63</td>
-                <td>73</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>24</td>
-                <td>49</td>
-                <td>73</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>16</td>
-                <td>26</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>10</td>
-                <td>25</td>
-                <td>35</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>7</td>
-                <td>31</td>
-                <td>38</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Sackey Jerome A.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0108</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 4 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 920</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 64 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">92</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jeromy A. Sackey</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Sackey Jeromy</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0108</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 6 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 916</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 54 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">77</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sackey A. Jeromy</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Sackey A. Jeromy</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0108</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 6 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 960</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 56 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">84</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> Dictation / Mental</p>
+        <p><strong>Teacher's Comment:</strong> Very good</p>
+        <p><strong>HOD's Comment:</strong> Very good</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -1177,198 +4091,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Emmanuel Asante</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sackey A. Jeromy</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0207": {
-    name: "Benjamin Ennin",
-    password: "0242559295",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0207_creativityBENJAMIN.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0207_Marigold_english.html BENJAMIN.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0207_Marigold_history.html BENJAMIN.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0207_BENJAMIN.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0207_Marigold_science.html BENJAMIN.pdf" }      
+  "0109": {
+    "name": "Tahiru Sakiru",
+    "password": "0242770399",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0109_SAKIRU.pdf"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/benjamin____________________________________________________________________.png", "images/reports/term2/marigold/Benjamin____________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>ENNIN BENJAMIN-0207 (Position: 12 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 54 days out of 67</p>
-        <p>Cumulated Score: 739</p>
-        <p>Best Grade: A, Worst Grade: E</p>
-        <p>Interest: HISTORY</p>
-        <p>Teacher's Comment: MUST IMPROVE</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MUST IMPROVE</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>31</td>
-                <td>54</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>5</td>
-                <td>35</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>15</td>
-                <td>48</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>10</td>
-                <td>35</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>48</td>
-                <td>68</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>14</td>
-                <td>29</td>
-                <td>43</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>25</td>
-                <td>60</td>
-                <td>85</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>29</td>
-                <td>46</td>
-                <td>75</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>10</td>
-                <td>49</td>
-                <td>59</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>6</td>
-                <td>39</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>8</td>
-                <td>32</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>22</td>
-                <td>48</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>10</td>
-                <td>42</td>
-                <td>52</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Tahiru Sakiru</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0109</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 17 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 590</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 64 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sakiru Tahiru</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Tahiru Sakiru</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0109</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 12 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 799</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Mathematics</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Tahiru Sakiru</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Tahiru Sakiru</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0109</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 15 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 699</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 57 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Solving maths</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -1377,198 +4683,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Benjamin Ennin</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Tahiru Sakiru</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0208": {
-    name: "Jesse N. Osei",
-    password: "0242676182",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0208_creativity JESSE.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0208_Marigold_english.html JESSE.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0208_Marigold_history.html JESSE.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0208_JESSE.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0208_Marigold_science.html JESSE.pdf" }      
+  "0110": {
+    "name": "Vorsah Dean",
+    "password": "0554227373",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Creativity",
+        "url": "exams/cactus/CREATIVITY CACTUS/0110_Vorsah.pdf"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/jesse__________________________________________________________________.png", "images/reports/term2/marigold/Jesse__________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>OSEI NHYIRA JESSE-0208 (Position: 21 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 1, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 549</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must Back up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>22</td>
-                <td>14</td>
-                <td>36</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>19</td>
-                <td>21</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>21</td>
-                <td>43</td>
-                <td>64</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>23</td>
-                <td>0</td>
-                <td>23</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>30</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>12</td>
-                <td>28</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>1</td>
-                <td>1</td>
-                <td>2</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>16</td>
-                <td>25</td>
-                <td>41</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>20</td>
-                <td>49</td>
-                <td>69</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>18</td>
-                <td>53</td>
-                <td>71</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>29</td>
-                <td>39</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>18</td>
-                <td>25</td>
-                <td>43</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>17</td>
-                <td>14</td>
-                <td>31</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Vorsah Dean</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0110</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 16 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 592</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 69 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Dean G. Vorsah</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Vorsah Dean</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0110</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 17 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 562</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 48 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">11</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">11</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">4</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Vorsah Dean</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Vorsah Dean</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0110</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 16 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 589</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 54 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">23</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -1577,198 +5275,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jesse Osei</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Vorsah Dean</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 665.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0209": {
-    name: "Prince Asante",
-    password: "0249771485",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0209_creativity PRINCE ASANTE.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0209_Marigold_english.html PRINCE ASANTE.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0209_Marigold_history.html PRINCE ASANTE.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0209_PRINCE ASANTE.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0209_Marigold_science.html PRINCE ASANTE.pdf" }      
+  "0112": {
+    "name": "Abodzi Patience",
+    "password": "0547831028",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/prince________________________________________________________________.png", "images/reports/term2/marigold/Asante________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>Asnte Prince-0209 (Position: 22 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 54 days out of 67</p>
-        <p>Cumulated Score: 519</p>
-        <p>Best Grade: C, Worst Grade: F</p>
-        <p>Interest: Mathematics</p>
-        <p>Teacher's Comment: Must take studies serious</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must take studies serious</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>21</td>
-                <td>31</td>
-                <td>52</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>15</td>
-                <td>14</td>
-                <td>29</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>22</td>
-                <td>46</td>
-                <td>68</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>15</td>
-                <td>0</td>
-                <td>15</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>28</td>
-                <td>48</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>20</td>
-                <td>27</td>
-                <td>47</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>2</td>
-                <td>3</td>
-                <td>5</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>11</td>
-                <td>21</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>10</td>
-                <td>49</td>
-                <td>59</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>10</td>
-                <td>39</td>
-                <td>49</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>30</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>21</td>
-                <td>31</td>
-                <td>52</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>12</td>
-                <td>22</td>
-                <td>34</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Abodzi Patience</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0112</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 10 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 790</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 68 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> -</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">1</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> -</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Patience Agbodzi</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Abodzi Patience</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0112</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 10 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 834</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing & Writing</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Abodzi Patience</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Abodzi Patience</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0112</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 10 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 776</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 56 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">84</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing and reading</p>
+        <p><strong>Teacher's Comment:</strong> Very good</p>
+        <p><strong>HOD's Comment:</strong> Very good</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -1777,1600 +5867,1183 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Prince Asante</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Abodzi Patience</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 465.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0113": {
+    "name": "Acquaye Gloria",
+    "password": "0247336610",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Acquaye Gloria</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0113</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 19 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 462</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 65 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">2</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Gloria Acquaye</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 465.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 765.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Acquaye Gloria</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0113</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 13 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 761</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 51 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">77</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation & Reading</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Acquaye Gloria</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 5.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 786.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Acquaye Gloria</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0113</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 13 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 735</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation / Reading</p>
+        <p><strong>Teacher's Comment:</strong> Very good</p>
+        <p><strong>HOD's Comment:</strong> Very good</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Acquaye Gloria</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1010.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
     
+
       `
     }
   },
-  "0210": {
-    name: "Prince Nyarko",
-    password: "0599020869",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0210_creativity PRINCE NYARKO.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0210_Marigold_english.html PRINCE NYARKO.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0210_Marigold_history.html PRINCE NYARKO.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0210_PRINCE NYARKO.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0210_Marigold_science.html PRINCE NYARKO.pdf" }      
+  "0114": {
+    "name": "Adofoa Nyamedo",
+    "password": "0242828938",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/nyarko__________________________________________________________________.png", "images/reports/term2/marigold/Nyarko__________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>NYARKO PRINCE-0210 (Position: 15 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 56 days out of 67</p>
-        <p>Cumulated Score: 640</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: Mathematics</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must sit up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>19</td>
-                <td>28</td>
-                <td>47</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>22</td>
-                <td>30</td>
-                <td>52</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>22</td>
-                <td>52</td>
-                <td>74</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>25</td>
-                <td>11</td>
-                <td>36</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>28</td>
-                <td>48</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>13</td>
-                <td>25</td>
-                <td>38</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>1</td>
-                <td>1</td>
-                <td>2</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>25</td>
-                <td>35</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>29</td>
-                <td>70</td>
-                <td>99</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>22</td>
-                <td>35</td>
-                <td>57</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>34</td>
-                <td>49</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>26</td>
-                <td>38</td>
-                <td>64</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>0</td>
-                <td>39</td>
-                <td>39</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Nyamedo Adofoa</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0114</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 15 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 598</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 69 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
         </div>
-
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Prince Nyarko</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Adofoa Nyamedo</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
-
         <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 665.00</strong></h2>
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
         </div>
-
         <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
         </div>
-      </div>
-      `
-    }
-  },
-  "0211": {
-    name: "Reginald B. Oware",
-    password: "0244669051",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0211_creativity REGINALD.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0211_Marigold_english.html REGINALD.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0211_Marigold_history.html REGINALD.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0211_REGINALD.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0211_Marigold_science.html REGINALD.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/reginald____________________________________________________________.png", "images/reports/term2/marigold/Reginald____________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>OWARE B. REGINALD-0211 (Position: 24 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 1, Attendance: 57 days out of 67</p>
-        <p>Cumulated Score: 498</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must take studies serious</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must take studies serious</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>25</td>
-                <td>48</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>14</td>
-                <td>6</td>
-                <td>20</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>16</td>
-                <td>34</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>21</td>
-                <td>4</td>
-                <td>25</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>20</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>12</td>
-                <td>20</td>
-                <td>32</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>2</td>
-                <td>2</td>
-                <td>4</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>15</td>
-                <td>21</td>
-                <td>36</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>24</td>
-                <td>49</td>
-                <td>73</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>24</td>
-                <td>35</td>
-                <td>59</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>27</td>
-                <td>37</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>22</td>
-                <td>22</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>6</td>
-                <td>24</td>
-                <td>30</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-          </tbody>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Adofoa Nyamedo</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0114</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 18 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 512</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 49 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> -</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
         </div>
-
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Reginald Oware</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Adofoa Nyamedo</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
-
         <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
         </div>
-
         <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
         </div>
-      </div>
-      `
-    }
-  },
-  "0212": {
-    name: "Isaac Owusu",
-    password: "0540887547",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0212_creativity ISAAC.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0212_Marigold_english.html ISAAC.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0212_Marigold_history.html ISAAC.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0212_ISAAC.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0212_Marigold_science.html ISAAC.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/isaac_____________________________________________________________.png", "images/reports/term2/marigold/Isaac_____________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>OWUSU ISAAC (Position: 17 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 1, Attendance: 48 days out of 67</p>
-        <p>Cumulated Score: 616</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must Back up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>16</td>
-                <td>21</td>
-                <td>37</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>16</td>
-                <td>27</td>
-                <td>43</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>11</td>
-                <td>32</td>
-                <td>43</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>10</td>
-                <td>11</td>
-                <td>21</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>0</td>
-                <td>39</td>
-                <td>39</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>14</td>
-                <td>32</td>
-                <td>46</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>10</td>
-                <td>10</td>
-                <td>20</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>10</td>
-                <td>39</td>
-                <td>49</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>10</td>
-                <td>56</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>24</td>
-                <td>49</td>
-                <td>73</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>43</td>
-                <td>58</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>19</td>
-                <td>39</td>
-                <td>58</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>10</td>
-                <td>53</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-          </tbody>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Adofoa Nyamedo</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0114</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 17 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 504</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 54 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
         </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
         </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Isaac Owusu</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "0213": {
-    name: "Sumaiya Mohammed",
-    password: "0596800640",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0213_creativity SUMAIYA.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0213_Marigold_english.html SUMAIYA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0213_Marigold_history.html SUMAIYA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0213_SUMAIYA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0213_Marigold_science.html SUMAIYA.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/sumaiya_____________________________________________________.png", "images/reports/term2/marigold/Sumaiya_____________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>MOHAMMED SUMAIYA-0213 (Position: 2 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 53 days out of 67</p>
-        <p>Cumulated Score: 952</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: CAN DO MORE GOOD</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: CAN DO MUCH BETTER</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>30</td>
-                <td>36</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>26</td>
-                <td>55</td>
-                <td>81</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>25</td>
-                <td>62</td>
-                <td>87</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>12</td>
-                <td>14</td>
-                <td>26</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>30</td>
-                <td>60</td>
-                <td>90</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>13</td>
-                <td>57</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>25</td>
-                <td>60</td>
-                <td>85</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>56</td>
-                <td>86</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>15</td>
-                <td>63</td>
-                <td>78</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>24</td>
-                <td>67</td>
-                <td>91</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>56</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>24</td>
-                <td>57</td>
-                <td>81</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>0</td>
-                <td>45</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-          </tbody>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">16</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">16</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
         </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation / Mental</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
         </div>
 
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sumaya Mohammed</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
 
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
 
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "0214": {
-    name: "Mary Kposu",
-    password: "0599457910",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0214_creativity MARY.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0214_Marigold_english.html MARY.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0214_Marigold_history.html MARY.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0214_MARY.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0214_Marigold_science.html MARY.pdf" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/mary________________________________________________________________.png", "images/reports/term2/marigold/Mary________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>KPOSU MARY-0214 (Position: 19 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 580</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must Back up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>21</td>
-                <td>18</td>
-                <td>39</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>19</td>
-                <td>11</td>
-                <td>30</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>17</td>
-                <td>34</td>
-                <td>51</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>17</td>
-                <td>4</td>
-                <td>21</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>10</td>
-                <td>17</td>
-                <td>27</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>21</td>
-                <td>29</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>10</td>
-                <td>15</td>
-                <td>25</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>17</td>
-                <td>46</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>17</td>
-                <td>60</td>
-                <td>77</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>18</td>
-                <td>39</td>
-                <td>57</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>32</td>
-                <td>42</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>20</td>
-                <td>26</td>
-                <td>46</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>16</td>
-                <td>36</td>
-                <td>52</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
-        </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Mary Kponsu</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "0215": {
-    name: "Martha Kposu",
-    password: "0599457910",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0215_creativity MARTHA.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0215_Marigold_english.html MARTHA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0215_Marigold_history.html MARTHA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0215_MARTHA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0215_Marigold_science.html MARTHA.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/martha__________________________________________________________.png", "images/reports/term2/marigold/Martha__________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>KPOSU MARTHA-0215 (Position: 6 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 867</p>
-        <p>Best Grade: A, Worst Grade: E</p>
-        <p>Interest: Mathematics</p>
-        <p>Teacher's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>26</td>
-                <td>49</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>24</td>
-                <td>36</td>
-                <td>60</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>26</td>
-                <td>54</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>21</td>
-                <td>21</td>
-                <td>42</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>49</td>
-                <td>69</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>19</td>
-                <td>35</td>
-                <td>54</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>20</td>
-                <td>50</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>70</td>
-                <td>100</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>29</td>
-                <td>67</td>
-                <td>96</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>24</td>
-                <td>56</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>29</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>24</td>
-                <td>44</td>
-                <td>68</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>16</td>
-                <td>39</td>
-                <td>55</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
-        </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Martha Kponsu</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 665.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "0216": {
-    name: "Albright Darkwaa",
-    password: "0536260163",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0216_creativity ALBRIGTH.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0216_Marigold_english.html ALBRIGTH.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0216_Marigold_history.html ALBRIGTH.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0216_ALBRIGTH.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0216_Marigold_science.html ALBRIGTH.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/albright_______________________________________________________.png", "images/reports/term2/marigold/Albright_______________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>DARKOWAA ALBRIGHT-0216 (Position: 18 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 55 days out of 67</p>
-        <p>Cumulated Score: 613</p>
-        <p>Best Grade: C, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must Back up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>23</td>
-                <td>46</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>15</td>
-                <td>22</td>
-                <td>37</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>16</td>
-                <td>48</td>
-                <td>64</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>12</td>
-                <td>0</td>
-                <td>12</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>43</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>10</td>
-                <td>34</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>10</td>
-                <td>30</td>
-                <td>40</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>14</td>
-                <td>25</td>
-                <td>39</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>19</td>
-                <td>49</td>
-                <td>68</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>16</td>
-                <td>49</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>27</td>
-                <td>37</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>16</td>
-                <td>33</td>
-                <td>49</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>15</td>
-                <td>34</td>
-                <td>49</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-          </tbody>
-        </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Albright Darkoaa</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
+    </ul>
     
-      `
-    }
-  },
-  "0217": {
-    name: "Spendilove S. D. Owusu",
-    password: "0243567731",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0217_creativity SPENDILOVE.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0217_Marigold_english.html SPENDILOVE.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0217_Marigold_history.html SPENDILOVE.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0217_SPENDILOVE.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0217_Marigold_science.html SPENDILOVE.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/spendilove______________________________________________________________.png", "images/reports/term2/marigold/Spendilove______________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>OWUSU SPENDILOVE-0217 (Position: 9 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 54 days out of 67</p>
-        <p>Cumulated Score: 832</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: RME</p>
-        <p>Teacher's Comment: MUST SIT UP</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>27</td>
-                <td>32</td>
-                <td>59</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>18</td>
-                <td>20</td>
-                <td>38</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>29</td>
-                <td>53</td>
-                <td>82</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>23</td>
-                <td>4</td>
-                <td>27</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>67</td>
-                <td>87</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>14</td>
-                <td>32</td>
-                <td>46</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>20</td>
-                <td>50</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>28</td>
-                <td>67</td>
-                <td>95</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>25</td>
-                <td>67</td>
-                <td>92</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>26</td>
-                <td>35</td>
-                <td>61</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>34</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>26</td>
-                <td>41</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>22</td>
-                <td>42</td>
-                <td>64</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-          </tbody>
-        </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -3379,799 +7052,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Spendilove Dansowaa</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Adofoa Nyamedo</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0218": {
-    name: "Abena Pokua Okyere",
-    password: "0553787819",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0218_creativity POKUA.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0218_Marigold_english.html POKUA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0218_Marigold_history.html POKUA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0218_POKUA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0218_Marigold_science.html POKUA.pdf" }      
+  "0115": {
+    "name": "Adzah Elorm Havilla",
+    "password": "0548423130",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/abena____________________________________________________________.png", "images/reports/term2/marigold/Abena____________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>OKYERE ABENA POKUAA-0218 (Position: 16 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 1, Attendance: 57 days out of 67</p>
-        <p>Cumulated Score: 640</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: Mathematics</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must sit up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>28</td>
-                <td>18</td>
-                <td>46</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>22</td>
-                <td>20</td>
-                <td>42</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>26</td>
-                <td>53</td>
-                <td>79</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>10</td>
-                <td>7</td>
-                <td>17</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>10</td>
-                <td>52</td>
-                <td>62</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>24</td>
-                <td>13</td>
-                <td>37</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>2</td>
-                <td>2</td>
-                <td>4</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>19</td>
-                <td>25</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>24</td>
-                <td>63</td>
-                <td>87</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>20</td>
-                <td>46</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>37</td>
-                <td>47</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>24</td>
-                <td>23</td>
-                <td>47</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>26</td>
-                <td>36</td>
-                <td>62</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Adzah Havila E.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0115</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 21 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 337</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 61 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">11</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">16</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">1</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
         </div>
-
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Pokua Okyere</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Havila Adzah</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
-
         <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
         </div>
-
         <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
         </div>
-      </div>
-      `
-    }
-  },
-  "0219": {
-    name: "Maud K. Agbenyo",
-    password: "0246973816",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0219_creativity MAUD.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0219_Marigold_english.html MAUD.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0219_Marigold_history.html MAUD.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0219_MAUD.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0219_Marigold_science.html MAUD.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/maud__________________________________________________________.png", "images/reports/term2/marigold/Maud__________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>AGBENYO KAFUI MAUD (Position: 1 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 4, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 1041</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: CAN DO MUCH BETTER</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: CAN DO MORE GOOD</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>29</td>
-                <td>54</td>
-                <td>83</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>22</td>
-                <td>50</td>
-                <td>72</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>26</td>
-                <td>53</td>
-                <td>79</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>22</td>
-                <td>11</td>
-                <td>33</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>30</td>
-                <td>62</td>
-                <td>92</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>25</td>
-                <td>57</td>
-                <td>82</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>28</td>
-                <td>68</td>
-                <td>96</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>70</td>
-                <td>100</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>27</td>
-                <td>53</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>26</td>
-                <td>67</td>
-                <td>93</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>20</td>
-                <td>55</td>
-                <td>75</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>26</td>
-                <td>55</td>
-                <td>81</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>16</td>
-                <td>59</td>
-                <td>75</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-          </tbody>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Adzah Elorm Havilla</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0115</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 19 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 481</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 45 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Mathematics</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
         </div>
-
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Maud Agbenyo</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Adzah Elorm Havilla</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
-
         <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
         </div>
-
         <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
         </div>
-      </div>
-      `
-    }
-  },
-  "0220": {
-    name: "Abdul Salam Gbati",
-    password: "0242268663",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0220_creativity SALAM.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0220_Marigold_english.html SALAM.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0220_Marigold_history.html SALAM.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0220_SALAM.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0220_Marigold_science.html SALAM.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: [],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>ABDUL SALAM-0220 (Position: 20 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 30 days out of 67</p>
-        <p>Cumulated Score: 571</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: RME</p>
-        <p>Teacher's Comment: Must Learn Harder</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must Back up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>21</td>
-                <td>23</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>10</td>
-                <td>27</td>
-                <td>37</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>0</td>
-                <td>44</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>15</td>
-                <td>4</td>
-                <td>19</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>0</td>
-                <td>50</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>10</td>
-                <td>20</td>
-                <td>30</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>20</td>
-                <td>50</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>13</td>
-                <td>18</td>
-                <td>31</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>14</td>
-                <td>49</td>
-                <td>63</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>6</td>
-                <td>42</td>
-                <td>48</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>5</td>
-                <td>39</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>12</td>
-                <td>34</td>
-                <td>46</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>0</td>
-                <td>45</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-          </tbody>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Adzah Elorm Havilla</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0115</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 18 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 500</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 54 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
         </table>
-
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">5</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">23</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Drawing / Mental</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
         </div>
 
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Abdul Salam Gbati</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
 
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
-        </div>
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
 
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
+    </ul>
     
-      `
-    }
-  },
-  "0221": {
-    name: "Neria Opoku",
-    password: "0242647485",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0221_creativity NERIA.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0221_Marigold_english.html NERIA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0221_Marigold_history.html NERIA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0221_NERIA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0221_Marigold_science.html NERIA.pdf" }      
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/neria_____________________________________________________________.png", "images/reports/term2/marigold/Neria_____________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>OPOKU NERIA-0221 (Position: 14 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 50 days out of 67</p>
-        <p>Cumulated Score: 696</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: MUST IMPROVE</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must sit up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>24</td>
-                <td>27</td>
-                <td>51</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>22</td>
-                <td>47</td>
-                <td>69</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>10</td>
-                <td>43</td>
-                <td>53</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>22</td>
-                <td>14</td>
-                <td>36</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>0</td>
-                <td>20</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>15</td>
-                <td>38</td>
-                <td>53</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>0</td>
-                <td>0</td>
-                <td>0</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>70</td>
-                <td>100</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>20</td>
-                <td>46</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>28</td>
-                <td>49</td>
-                <td>77</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>30</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>23</td>
-                <td>44</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>20</td>
-                <td>39</td>
-                <td>59</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
-        </table>
-        
-        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -4180,198 +7644,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Neria Opoku</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Adzah Elorm Havilla</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0222": {
-    name: "Wilhelmina Mawutor Kpogo",
-    password: "0531442644",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0222_creativity WILHELMINA.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0222_Marigold_english.html WELHELMINA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0222_Marigold_history.html WILHEMINA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0222_WILHELMINA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0222_Marigold_science.html WILHELMINA.pdf" }      
+  "0117": {
+    "name": "Andoh Paintsil Vanessa",
+    "password": "0249067129",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/wilhemina______________________________________________________________.png", "images/reports/term2/marigold/Wilhelmina______________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>KPOGO WILHELMINA-0222 (Position: 5 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 905</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: Mathematics</p>
-        <p>Teacher's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: CAN DO MUCH BETTER</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>51</td>
-                <td>74</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>20</td>
-                <td>37</td>
-                <td>57</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>25</td>
-                <td>57</td>
-                <td>82</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>23</td>
-                <td>11</td>
-                <td>34</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>57</td>
-                <td>77</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>25</td>
-                <td>48</td>
-                <td>73</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>25</td>
-                <td>68</td>
-                <td>93</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>67</td>
-                <td>97</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>24</td>
-                <td>49</td>
-                <td>73</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>20</td>
-                <td>37</td>
-                <td>57</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>20</td>
-                <td>46</td>
-                <td>66</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>23</td>
-                <td>41</td>
-                <td>64</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>16</td>
-                <td>42</td>
-                <td>58</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Paintsil Vanessa</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0117</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 12 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 677</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 67 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">77</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Vanessa A. Paintsil</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Andoh Paintsil Vanessa</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0117</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 14 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 713</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 51 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Andoh Paintsil Vanessa</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Andoh Paintsil Vanessa</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0117</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 14 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 714</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 49 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading / Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Very good</p>
+        <p><strong>HOD's Comment:</strong> Very good</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -4380,198 +8236,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Wilhelmina Kpogo</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Andoh Paintsil Vanessa</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 465.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0223": {
-    name: "Gifty Y. Okyere",
-    password: "0247937993",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0223_creativity GIFTY.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0223_Marigold_english.html GIFTY.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0223_Marigold_history.html GIFTY.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0223_GIFTY.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0223_Marigold_science.html GIFTY.pdf" }      
+  "0118": {
+    "name": "Arthur G. Joycelyn",
+    "password": "0249408475",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/gifty______________________________________________________.png", "images/reports/term2/marigold/Gifty______________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>YEBOAH O. GIFTY-0223 (Position: 13 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 727</p>
-        <p>Best Grade: A, Worst Grade: F</p>
-        <p>Interest: RME</p>
-        <p>Teacher's Comment: MUST IMPROVE</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: Must sit up</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>23</td>
-                <td>25</td>
-                <td>48</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>22</td>
-                <td>23</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>22</td>
-                <td>48</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>27</td>
-                <td>0</td>
-                <td>27</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>30</td>
-                <td>41</td>
-                <td>71</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>18</td>
-                <td>35</td>
-                <td>53</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>10</td>
-                <td>20</td>
-                <td>30</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>29</td>
-                <td>56</td>
-                <td>85</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>23</td>
-                <td>60</td>
-                <td>83</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>22</td>
-                <td>35</td>
-                <td>57</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>29</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>22</td>
-                <td>34</td>
-                <td>56</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>19</td>
-                <td>39</td>
-                <td>58</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Arthur Joycelyn G.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0118</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 5 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 902</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 53 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">8</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">98</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Joycelyn G. Arthur</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Arthur G. Joycelyn</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0118</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 2 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 1101</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 59 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> D</p>
+        <p><strong>Student Interest:</strong> Reading & Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Excellent work done</p>
+        <p><strong>HOD's Comment:</strong> Excellent work done</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Arthur G. Joycelyn</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Arthur G. Joycelyn</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0118</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 2 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 1012</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">77</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading / Dictation / Drawing</p>
+        <p><strong>Teacher's Comment:</strong> Excellent</p>
+        <p><strong>HOD's Comment:</strong> Excellent</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -4580,198 +8828,590 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Gifty Konadu Yeboah</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Arthur G. Joycelyn</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0224": {
-    name: "Vicentia Alordzi",
-    password: "0551836497",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0224_creativity VICENTIA.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0224_Marigold_english.html VICENTIA.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0224_Marigold_history.html VICENTIA.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0224_VICENTIA.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0224_Marigold_science.html VICENTIA.pdf" }      
+  "0119": {
+    "name": "Asomani A. Erica",
+    "password": "0549482502",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/vicentia_________________________________________________________________.png", "images/reports/term2/marigold/Vicentia_________________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>ALORDZI VICENTIA-0224 (Position: 8 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 850</p>
-        <p>Best Grade: A, Worst Grade: E</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: MUST SIT UP</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>24</td>
-                <td>26</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>15</td>
-                <td>35</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>20</td>
-                <td>48</td>
-                <td>68</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>24</td>
-                <td>21</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>42</td>
-                <td>62</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>18</td>
-                <td>42</td>
-                <td>60</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>25</td>
-                <td>65</td>
-                <td>90</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>27</td>
-                <td>53</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>18</td>
-                <td>63</td>
-                <td>81</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>26</td>
-                <td>46</td>
-                <td>72</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>10</td>
-                <td>50</td>
-                <td>60</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>27</td>
-                <td>40</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>20</td>
-                <td>45</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Asomani Erica A.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0119</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 9 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 822</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 69 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">13</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">1</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">84</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Erica A. Asomani</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Asomani A. Erica</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0119</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 8 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 884</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 59 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">96</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Asomani A. Erica</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Asomani A. Erica</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0119</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 8 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 858</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -4780,198 +9420,1182 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Vicentia Alordzi</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Asomani A. Erica</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 764.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1774.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "0120": {
+    "name": "Dzissu Irene",
+    "password": "0533361751",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Dzissu Irene</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0120</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 18 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 467</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 67 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> -</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">3</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">58</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">23</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">17</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> B</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Irene Dzisu</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Dzissu Irene</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0120</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 15 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 702</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 55 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 4</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">14</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Dzissu Irene</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Dzissu Irene</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0120</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 11 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 774</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 4</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">16</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">57</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading / Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Excellent</p>
+        <p><strong>HOD's Comment:</strong> Excellent</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Dzissu Irene</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0225": {
-    name: "Phylis Asorgba",
-    password: "0256876950",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0225_creativity PHYLIS.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0225_Marigold_english.html PHYLIS.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0225_Marigold_history.html PHYLIS.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0225_PHYLIS.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0225_Marigold_science.html PHYLIS.pdf" }      
+  "0121": {
+    "name": "Effah A. Asenteda",
+    "password": "0241772176",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/phyllis___________________________________________________________.png", "images/reports/term2/marigold/Phylis___________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>ASORGBA PHYLIS-0225 (Position: 7 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 4, Attendance: 54 days out of 67</p>
-        <p>Cumulated Score: 863</p>
-        <p>Best Grade: B, Worst Grade: F</p>
-        <p>Interest: HISTORY</p>
-        <p>Teacher's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MORE ROOM FOR IMPROVEMENT</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>27</td>
-                <td>40</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>17</td>
-                <td>38</td>
-                <td>55</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>21</td>
-                <td>55</td>
-                <td>76</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>19</td>
-                <td>4</td>
-                <td>23</td>
-                <td>F</td>
-                <td>Weak</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>57</td>
-                <td>77</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>27</td>
-                <td>49</td>
-                <td>76</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>20</td>
-                <td>50</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>28</td>
-                <td>56</td>
-                <td>84</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>20</td>
-                <td>49</td>
-                <td>69</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>18</td>
-                <td>49</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>18</td>
-                <td>49</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>25</td>
-                <td>55</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>10</td>
-                <td>42</td>
-                <td>52</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Effah Asenteda</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0121</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 1 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 977</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 69 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">39</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">54</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">23</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">74</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">83</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">47</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Asentida Effah</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Effah A. Asenteda</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0121</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 1 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 1140</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 59 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">81</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> B</p>
+        <p><strong>Student Interest:</strong> Reading, Dictation & Maths</p>
+        <p><strong>Teacher's Comment:</strong> Excellent work done</p>
+        <p><strong>HOD's Comment:</strong> Excellent work done</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Effah A. Asenteda</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">CLASSES</span> = 102.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 883.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Effah A. Asenteda</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0121</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 1 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 1130</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 2</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">77</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> C</p>
+        <p><strong>Student Interest:</strong> Reading / Mental / Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Excellent</p>
+        <p><strong>HOD's Comment:</strong> Excellent</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -4980,198 +10604,592 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Phyllis Asorgba</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Effah A. Asenteda</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">CLASSES</span> = 183.00</p>
+
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 785.00</strong></h2>
+          <h2><strong>GH₵ 1193.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "0226": {
-    name: "Bridget Adubofour",
-    password: "0242150146",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0226_creativity BRIDGET.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0226_Marigold_english.html BRIDGET.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0226_Marigold_history.html BRIDGET.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0226_BRIDGET.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0226_Marigold_science.html BRIDGET.pdf" }      
+  "0123": {
+    "name": "Ntiamoah Blessing",
+    "password": "0244317568",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/bridget________________________________________________________.png", "images/reports/term2/marigold/Bridget________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>ADUBOFOUR BRIDGET-0226 (Position: 3 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 3, Attendance: 58 days out of 67</p>
-        <p>Cumulated Score: 948</p>
-        <p>Best Grade: A, Worst Grade: E</p>
-        <p>Interest: TWI</p>
-        <p>Teacher's Comment: CAN DO MORE GOOD</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: CAN DO MUCH BETTER</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>30</td>
-                <td>27</td>
-                <td>57</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>29</td>
-                <td>36</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>29</td>
-                <td>45</td>
-                <td>74</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>26</td>
-                <td>18</td>
-                <td>44</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>60</td>
-                <td>80</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>19</td>
-                <td>41</td>
-                <td>60</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>28</td>
-                <td>68</td>
-                <td>96</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>30</td>
-                <td>70</td>
-                <td>100</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>28</td>
-                <td>67</td>
-                <td>95</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>28</td>
-                <td>56</td>
-                <td>84</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>30</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>28</td>
-                <td>39</td>
-                <td>67</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>14</td>
-                <td>67</td>
-                <td>81</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Ntiamoah Blessing</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0123</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 11 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 709</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 69 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 1</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">7</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">44</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">31</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">95</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Blessing Ntiamoah</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 681.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Ntiamoah Blessing</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0123</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 9 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 867</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 59 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 4</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">32</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">22</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">46</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">71</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">92</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Can do better</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ntiamoah Blessing</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Ntiamoah Blessing</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0123</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 12 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 766</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 4</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">36</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">21</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">29</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">61</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> I.C.T. / Dictation / Mental</p>
+        <p><strong>Teacher's Comment:</strong> More room for improvement</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -5180,23 +11198,23 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Bridget Adubofour</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ntiamoah Blessing</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 910.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
@@ -5204,174 +11222,565 @@ module.exports = {
       `
     }
   },
-  "0227": {
-    name: "Getrude N. T. Kessewaa",
-    password: "0597527425",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: true,
-    links: [
-      { label: "Creativity", url: "exams/marigold/CREATIVITY MARIGOLD/0227_creativity GETRUDE.html.pdf" },
-      { label: "English", url: "exams/marigold/ENGLISH MARIGOLD/0227_Marigold_english.html GETRUDE.pdf" },
-      { label: "History", url: "exams/marigold/HISTORY MARIGOLD/0227_Marigold_history.html GETRUDE.pdf" },
-      { label: "ICT", url: "exams/marigold/ICT MARIGOLD/0227_GETRUDE.pdf" },
-      { label: "Science", url: "exams/marigold/SCIENCE MARIGOLD/0227_Marigold_science.html GETRUDE.pdf" }      
+  "0125": {
+    "name": "Nazarh Perpetual",
+    "password": "0246922027",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
     ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/marigold/Getrude_______________________________________________________________.png", "images/reports/term2/marigold/Getrude_______________________________________________________________.png"],
-      term3: ["images/book list/marigold.png"]
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
     },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <h1>Terminal Report</h1>
-        <h2>KESSEWAA N. GETRUDE (Position: 11 out of 27)</h2>
-        <p>Class: Marigold</p>
-        <p>Vacation Date: 31st July 2025</p>
-        <p>Reopen Date: 9th September 2025</p>
-        <p>House: 2, Attendance: 53 days out of 67</p>
-        <p>Cumulated Score: 804</p>
-        <p>Best Grade: A, Worst Grade: E</p>
-        <p>Interest: FRENCH</p>
-        <p>Teacher's Comment: MUST SIT UP</p>
-        <p>Promotion: ROSEMARY</p>
-        <p>HOD's Comment: MUST IMPROVE</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Class Score</th>
-              <th>Exam Score</th>
-              <th>Total</th>
-              <th>Grade</th>
-              <th>Remarks</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-              <tr>
-                <td>CREATIVITY</td>
-                <td>26</td>
-                <td>27</td>
-                <td>53</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>SCIENCE</td>
-                <td>23</td>
-                <td>27</td>
-                <td>50</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>MATHEMATICS</td>
-                <td>22</td>
-                <td>46</td>
-                <td>68</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>MENTAL</td>
-                <td>30</td>
-                <td>35</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>RME</td>
-                <td>20</td>
-                <td>50</td>
-                <td>70</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-              <tr>
-                <td>ENGLISH</td>
-                <td>19</td>
-                <td>34</td>
-                <td>53</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>READING</td>
-                <td>15</td>
-                <td>30</td>
-                <td>45</td>
-                <td>E</td>
-                <td>Below Average</td>
-              </tr>
-            
-              <tr>
-                <td>DICTATION</td>
-                <td>23</td>
-                <td>35</td>
-                <td>58</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>WRITING</td>
-                <td>25</td>
-                <td>60</td>
-                <td>85</td>
-                <td>A</td>
-                <td>Excellent</td>
-              </tr>
-            
-              <tr>
-                <td>TWI</td>
-                <td>14</td>
-                <td>42</td>
-                <td>56</td>
-                <td>D</td>
-                <td>Average</td>
-              </tr>
-            
-              <tr>
-                <td>ICT</td>
-                <td>15</td>
-                <td>46</td>
-                <td>61</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>HISTORY</td>
-                <td>23</td>
-                <td>42</td>
-                <td>65</td>
-                <td>C</td>
-                <td>Good</td>
-              </tr>
-            
-              <tr>
-                <td>FRENCH</td>
-                <td>18</td>
-                <td>57</td>
-                <td>75</td>
-                <td>B</td>
-                <td>Very Good</td>
-              </tr>
-            
-          </tbody>
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Nazarh Pepertual K.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0125</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 2 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 973</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 68 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
         </table>
-        
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">84</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">75</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">84</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">88</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">96</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> Can do better</p>
+        </div>
+        </div>
         <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Perpetual Nazarh</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Nazarh Perpetual</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0125</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 3 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 1071</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">73</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">66</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">91</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">90</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">92</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">86</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> D</p>
+        <p><strong>Student Interest:</strong> Reading, Dictation & Maths</p>
+        <p><strong>Teacher's Comment:</strong> Excellent work done</p>
+        <p><strong>HOD's Comment:</strong> Excellent work done</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Nazarh Perpetual</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Nazarh Perpetual</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> 0125</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 4 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 985</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">0</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">62</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">26</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">52</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">82</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">94</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Reading / Mental / Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Excellent</p>
+        <p><strong>HOD's Comment:</strong> Excellent</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
@@ -5380,28 +11789,623 @@ module.exports = {
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Getrude Kesewaa</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 440.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sapak Peggy</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 765.00</strong></h2>
+          <h2><strong>GH₵ 1010.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
+      `
+    }
+  },
+  "S09": {
+    "name": "Tiekora Marc-Enel",
+    "password": "0540944609",
+    "info": "",
+    "image": "images/profiles/no_image.png",
+    "showExtraDiv": false,
+    "links": [
+      {
+        "label": "Subject",
+        "url": "link"
+      }
+    ],
+    "gallery": {
+      "term1": [],
+      "term2": [],
+      "term3": []
+    },
+    "customHTML": {
+      "term1": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Tiekora Gnante Marc-E.</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> S09</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 8 out of 23</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 827</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 65 days out of 69</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 18th December, 2025</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 6th January, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">37</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">6</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">55</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">12</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">38</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">33</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">19</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">43</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> E</p>
+        <p><strong>Student Interest:</strong> -</p>
+        <p><strong>Teacher's Comment:</strong> -</p>
+        <p><strong>HOD's Comment:</strong> More room for improvement</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">SECOND TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Marc-Enael Tiekora</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 781.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 18th of January, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term2": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Tiekora Marc-Enel</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> S09</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 5 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 930</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 57 days out of 59</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> -</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 9th April, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 28th April, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">35</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">F</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Weak</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">15</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">E</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Below Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">10</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">41</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">51</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">45</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">34</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">64</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">49</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">79</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">76</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">53</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">69</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">99</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">27</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">87</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">59</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">89</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> F</p>
+        <p><strong>Student Interest:</strong> Dictation & Mental</p>
+        <p><strong>Teacher's Comment:</strong> Keep it up</p>
+        <p><strong>HOD's Comment:</strong> Keep it up</p>
+        </div>
+        </div>
+        <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+        <img src="images/logo1.png" style="height: 80px; float: left;">
+        <img src="images/logo1.png" style="height: 80px; float: right;">
+        <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+        <h3 class="red">THIRD TERM BILL FOR MARIGOLD</h3>
+        </div>
+        <div style="margin-top: 40px;">
+        <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Tiekora Marc-Enel</p>
+        <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+        <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 456.00</p>
+        <p style="text-align:left;"><span class="bold">EXAMS</span> = 25.00</p>
+        <p style="text-align:left;"><span class="bold">CLASSES</span> = 102.00</p>
+        </div>
+        <div class="bill-box">
+        <p><h2 class="bold">TOTAL</h2></p>
+        <h2><strong>GH₵ 883.00</strong></h2>
+        </div>
+        <div style="clear: both; margin-top: 50px;">
+        <p><strong>NOTE:</strong></p>
+        <ol>
+        <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+        <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+        </ol>
+        <p>Thank you.</p>
+        </div>
+        </div>
+      `,
+      "term3": `
+        <div class="terminal-report">
+        <div style="text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px;">
+        <h2 style="margin: 10px 0; color: #555;">TERMINAL REPORT</h2>
+        <h3 style="margin: 5px 0; color: #777;">MARIGOLD CL2</h3>
+        </div>
+        <div style="margin-bottom: 30px;">
+        <h2 style="color: #333; margin-bottom: 15px;">Tiekora Marc-Enel</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px; border: 1px solid #333;">
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Student ID:</strong> S09</td>
+        <td style="border: 1px solid #333; padding: 8px; width: 50%;"><strong>Position:</strong> 3 out of 21</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Total Score:</strong> 1006</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Attendance:</strong> 58 days out of 58</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>House:</strong> 3</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Promoted to:</strong> Class 3</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Vacation Date:</strong> 23rd July, 2026</td>
+        <td style="border: 1px solid #333; padding: 8px;"><strong>Reopen Date:</strong> 8th September, 2026</td>
+        </tr>
+        </table>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+        <tr style="background-color: #f2f2f2;">
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Subject</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Class Score<br>30%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Exam Score<br>70%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Total<br>100%</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Grade</th>
+        <th style="border: 1px solid #333; padding: 10px; text-align: center;">Remarks</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Reading</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">20</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">D</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Average</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Religious & Moral Education</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">28</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">40</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">English Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">68</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Science</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">9</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">56</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">65</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">C</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Information & Communication Technology</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Twi Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">18</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">78</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">French Language</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">42</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mathematics</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">50</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">80</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Creative Arts</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">24</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">48</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">72</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">B</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Very Good</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Mental</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">63</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">93</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">History</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">67</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">97</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Writing</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">25</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">60</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">85</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        <tr>
+        <td style="border: 1px solid #333; padding: 8px; text-align: left;">Dictation</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">30</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">70</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">100</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center; font-weight: bold;">A</td>
+        <td style="border: 1px solid #333; padding: 8px; text-align: center;">Excellent</td>
+        </tr>
+        </tbody>
+        </table>
+        <div style="margin-bottom: 30px;">
+        <p><strong>Best Grade:</strong> A</p>
+        <p><strong>Worst Grade:</strong> D</p>
+        <p><strong>Student Interest:</strong> Mental / Dictation</p>
+        <p><strong>Teacher's Comment:</strong> Very good</p>
+        <p><strong>HOD's Comment:</strong> Very good</p>
+        </div>
+        </div>
+
+        <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Don series Science workbook 3</li>
+        <li>Don series computing workbook3</li>
+        <li>Creative Arts Excellence series book 3</li>
+        <li>Enrich your grammar book 4</li>
+        <li>Golden English book4</li>
+        <li>Best Brain Mathematics book 4</li>
+        <li>History (to be bought in the school)</li>
+        <li>Twi(to be bought in the school)</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>Note1 =20</li>
+        <li>Sketch book =1</li>
+        <li>Teachers Note =9</li>
+        <li>Board Marker = 1box</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR ROSEMARY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Tiekora Marc-Enel</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 350.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 630.00 / GHC 10 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 30.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">CLASSES</span> = 183.00</p>
+
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1193.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
       `
     }
   }
-}
+};

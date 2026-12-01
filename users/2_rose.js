@@ -1,1190 +1,7228 @@
 module.exports = {
-  "R01": {
-    name: "Kelvin Asante",
-    password: "0242580593",
+  "LD01": {
+    name: "Ernestina Boahemaa Antwi",
+    password: "0243871401",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
     ],
     gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Asante_________________________________.png", "images/reports/term2/rose/Asante_________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R01_BEWIUBDE.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Kelvin Asante</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R02": {
-    name: "Manasseh Cann",
-    password: "0532717130",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Manasseh__________________________________.png", "images/reports/term2/rose/Manasseh__________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R02_N82N1NDS.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Mannasseh Cann</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R03": {
-    name: "Ezra Boateng",
-    password: "0246796827",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Ezra__________________________.png", "images/reports/term2/rose/Ezra__________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R03_NWAVEWW.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ezra Boateng</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R04": {
-    name: "Kelvin Obeng",
-    password: "0542838878",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Obeng_____________________________________.png", "images/reports/term2/rose/Obeng_____________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R04_74BEDB3W.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Kelvin Obeng</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-
-      `
-    }
-  },
-  "R05": {
-    name: "Demian Sapak",
-    password: "0553399612",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Demian_______________________________.png", "images/reports/term2/rose/Demian_______________________________.png"],
-      term3: ["images/reports/term3/rose/R05_UYBSDJ28A.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: ``
-    }
-  },
-  "R06": {
-    name: "Nora Asabea Agyei",
-    password: "0247631058",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Nora____________________________.png", "images/reports/term2/rose/Nora____________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R06_IDI32HAD.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: ``
-    }
-  },
-  "R07": {
-    name: "Elijah Gbologah",
-    password: "0548725933",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Elijah___________________________________.png", "images/reports/term2/rose/Elijah___________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R07_BWEU1A.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Elijah Gbologah</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R08": {
-    name: "Amen Tsikata",
-    password: "0246949804",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/reports/term2/rose/Amen_________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R08_JNIEAAFS.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Amen Tsikata</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R09": {
-    name: "Rayden A. Paintsil",
-    password: "0249067129",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
+      term1: ["images/reports/term1/rose/ernestina.png"],
       term2: [],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R09_HUEWB.png"]
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
+      term1: `
       <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Reydan Paintsil</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ernestina Boahemaa AntwI</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
+          <h2><strong>GH₵ 669.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
-      `
-    }
-  },
-  "R10": {
-    name: "Kezia Atingah",
-    password: "0549329144 ",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Kezia_________________________________.png", "images/reports/term2/rose/Kezia_________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R10_JH2QW.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Ernestina Boahemaa Antwi</span>
+              <span class="student-index">Index: LD01</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Very good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 51 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Kezia Atingah</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R11": {
-    name: "Catherine Agudey",
-    password: "0257837111",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Catherine___________________________.png", "images/reports/term2/rose/Catherine___________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R11_NUIE238.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Catherine Agudey</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ernestina Boahemaa Antwi</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
+          <h2><strong>GH₵ 669.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
-      `
-    }
-  },
-  "R12": {
-    name: "Sherifa Apoga",
-    password: "0533225086",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Sherifa____________________________.png", "images/reports/term2/rose/Sherifa____________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R12_JREINE3SS.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
+      `,
       term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Ernestina Boahemaa Antwi</span>
+              <span class="student-index">Index: LD01</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+<div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
           <h3 class="red">FIRST TERM BILL FOR LILY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sherifa Apogah</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 0.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ernestina Boahemaa Antwi</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 405.00</strong></h2>
+          <h2><strong>GH₵ 824.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+          
       `
     }
   },
-  "R13": {
-    name: "Sherif Apoga",
-    password: "0533225086",
+  "LD02": {
+    name: "Patrick Adu-Twum",
+    password: "0535828974",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
     ],
     gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Sherif____________________.png", "images/reports/term2/rose/Sherif____________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R13_JSJS7EWJE.png"]
+      term1: ["images/reports/term1/rose/patrick.png"],
+      term2: [],
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
+      term1: `
       <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Patrick Adu Twum</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Patrick Adu Twum Asante</span>
+              <span class="student-index">Index: LD02</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 49 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Patrick Adu Twum</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 50.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 719.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Patrick Adu Twum Asante</span>
+              <span class="student-index">Index: LD02</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
           <h3 class="red">FIRST TERM BILL FOR LILY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sherif Apoga</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Patrick Adu-Twum</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD03": {
+    name: "Jephthah M. Amuzu",
+    password: "0591588144",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/!!jephtha.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jephthah Amuzu</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Jephthah Amuzu</span>
+              <span class="student-index">Index: LD03</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong>  out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jephthah M. Amuzu</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Jephthah Amuzu</span>
+              <span class="student-index">Index: LD03</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> More room for improvement
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Jephthah M. Amuzu</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD04": {
+    name: "Benita Awine",
+    password: "0244195200",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/!!jephtha.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Benita Awine</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
+          <h2><strong>GH₵ 569.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
-      `
-    }
-  },
-  "R14": {
-    name: "Joana Sackey",
-    password: "0243921534",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Joana_______________________________.png", "images/reports/term2/rose/Joana_______________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R14_UIEN CE.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Benita Awine</span>
+              <span class="student-index">Index: LD04</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 52 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Benita Awine</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 569.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Benita Awine</span>
+              <span class="student-index">Index: LD04</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
           <h3 class="red">FIRST TERM BILL FOR LILY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Joana Sackey</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Benita Awine</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
+          <h2><strong>GH₵ 724.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "R15": {
-    name: "Perfect Nazarh",
-    password: "0246922027",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Perfect_________________________.png", "images/reports/term2/rose/Perfect_________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R15_NDIWEI2.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Perfect Nazarh</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R16": {
-    name: "Owusua Antwi",
+  "LD06": {
+    name: "Yaw Owusu Antwi",
     password: "0534795556",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
     ],
     gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Owusua______________________.png", "images/reports/term2/rose/Owusua______________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R16_NJIWEA.png"]
+      term1: ["images/reports/term1/rose/yaw owusu.png"],
+      term2: [],
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
+      term1: `
       <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Akua Owusua Atwi</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yaw O. Poku</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
+          <h2><strong>GH₵ 569.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
-      `
-    }
-  },
-  "R17": {
-    name: "Miracle Eyram Doe",
-    password: "0243564438",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Miracle_____________________________.png", "images/reports/term2/rose/Miracle_____________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R17_JIAWNFWE.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Yaw Owusu Antwi</span>
+              <span class="student-index">Index: LD06</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong>  out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Miracle Doe</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yaw Antwi</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 805.00</strong></h2>
+          <h2><strong>GH₵ 569.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Yaw Owusu Antwi</span>
+              <span class="student-index">Index: LD06</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> More room for improvement
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yaw Owusu Antwi</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 724.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
       `
     }
   },
-  "R18": {
-    name: "Manger Ahedor",
-    password: "0556258635",
+  "LD07": {
+    name: "Bravery Agbodzi",
+    password: "0547831028",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/bravery.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Bravery Abodzi</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 569.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Bravery Agbodzi</span>
+              <span class="student-index">Index: LD07</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong>  out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Bravery Agbodzi</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Bravery Agbodzi</span>
+              <span class="student-index">Index: LD07</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> She has improved
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Bravery Agbodzi</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 290.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 1014.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD08": {
+    name: "Nathan Baffour Andoh",
+    password: "0502761534",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/nathan.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Nathan Andoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+    
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Nathan Baffour Andoh</span>
+              <span class="student-index">Index: LD08</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good and active.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 48 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Nathan Baffour Andoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Nathan Baffour Andoh</span>
+              <span class="student-index">Index: LD08</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Nathan Baffour Andoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD09": {
+    name: "Ethan Barimah Andoh",
+    password: "0502761534",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/ethan.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ethan Andoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Ethan Berima Andoh</span>
+              <span class="student-index">Index: LD09</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good and active.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 48 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ethan Barimah Andoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Ethan Berimah Andoh</span>
+              <span class="student-index">Index: LD09</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Ethan Barimah Andoh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD10": {
+    name: "Mirabel Adwoa Yeboah",
+    password: "0537327922",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
     ],
     gallery: {
       term1: [],
       term2: [],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R18_JIAEBEWA.png"]
+      term3: []
     },
     customHTML: {
       term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Mirabel Adwoa Yeboah</span>
+              <span class="student-index">Index: LD10</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 27 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 45.76271186440678%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-04-09</p>
+                <p><strong>Reopening Date:</strong> 2026-04-28</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Manger Ahedor</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Mirabel Adwoa Yeboah</p>
           <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
+          <h2><strong>GH₵ 669.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Mirabel Adwoa Yeboah</span>
+              <span class="student-index">Index: LD10</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Mirabel Adwoa Yeboah</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
       `
     }
   },
-  "R19": {
-    name: "Majesty Kponsu",
-    password: "0532894665",
+  "LD11": {
+    name: "Elodie Ama Owusua Essien",
+    password: "0241772176",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/elordy.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Elordy A. O. Essien</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 569.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Elordy Ama Owusua Essien</span>
+              <span class="student-index">Index: LD11</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 59 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Elordy Essien</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 569.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Elordy Ama Owusua Essien</span>
+              <span class="student-index">Index: LD11</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Very good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Elordy Ama Owusua Essien</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD12": {
+    name: "Keshlyn Doe Tetteh",
+    password: "0244784795",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: ["images/reports/term1/rose/keshlyn.png"],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Keshlyn D. Tetteh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Keshlyn Doe Tetteh</span>
+              <span class="student-index">Index: LD12</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Very good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 47 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-01-01</p>
+                <p><strong>Reopening Date:</strong> 2026-01-01</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Keshlyn Doe Tetteh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Keshlyn Doe Tetteh</span>
+              <span class="student-index">Index: LD12</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Keshlyn Doe Tetteh</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD13": {
+    name: "Edwina Aidoo",
+    password: "0558452860",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rose/Majesty_________________________.png", "images/reports/term2/rose/Majesty_________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R19_IWEBXADE.png"]
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: ``,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Adwina Aidoo</span>
+              <span class="student-index">Index: 0000</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 45 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 76.27118644067797%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-04-09</p>
+                <p><strong>Reopening Date:</strong> 2026-04-28</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Edwina Aidoo</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Adwina Aidoo</span>
+              <span class="student-index">Index: LD13</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Edwina Aidoo</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD14": {
+    name: "Abrafi Bosompem",
+    password: "0542035119",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: ``,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Abrefi Bosompem Okyere</span>
+              <span class="student-index">Index: 0000</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 41 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 69.49152542372882%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-04-09</p>
+                <p><strong>Reopening Date:</strong> 2026-04-28</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Abrafi Bosompem</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Abrefi Bosompem Okyere</span>
+              <span class="student-index">Index: LD14</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Abrafi Bosompem</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD15": {
+    name: "Sylvester Oppong",
+    password: "0599739775",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: ``,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Sylvester Opoku</span>
+              <span class="student-index">Index: 0000</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 33 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 55.932203389830505%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-04-09</p>
+                <p><strong>Reopening Date:</strong> 2026-04-28</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sylvester Oppong</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Sylvester Oppong</span>
+              <span class="student-index">Index: LD15</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Sylvester Oppong</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD16": {
+    name: "Tavina Destiny",
+    password: "0536099084",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: ``,
+      term2: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Tavina Destiny</span>
+              <span class="student-index">Index: 0000</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Good. Keep it up
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 59 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-04-09</p>
+                <p><strong>Reopening Date:</strong> 2026-04-28</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Destiny Tavina</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 0.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 170.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Tavina Destiny</span>
+              <span class="student-index">Index: LD16</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Very good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Tavina Destiny</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 200.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 20.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 744.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD17": {
+    name: "Michael Allotey",
+    password: "0249797540",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
     },
     customHTML: {
       term1: ``,
       term2: ``,
       term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Michael C. B. Allotey</span>
+              <span class="student-index">Index: LD17</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Very good. Keep it up.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
           <h3 class="red">FIRST TERM BILL FOR LILY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Majesty Kponsu</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Michael Allotey</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
+          <h2><strong>GH₵ 824.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
@@ -1193,369 +7231,775 @@ module.exports = {
       `
     }
   },
-  "R20": {
-    name: "Yaw Adom Okyere",
-    password: "0553787819",
+  "LD18": {
+    name: "Robert Sackey",
+    password: "0244023634",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
     ],
     gallery: {
       term1: [],
-      term2: ["images/Bills/term2/rose/Yaw__________________________________.png", "images/reports/term2/rose/Yaw__________________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R20_NFE843DW.png"]
+      term2: [],
+      term3: []
+    },
+    customHTML: {
+      term1: ``,
+      term2: `
+        <h1>Early Childhood Development Assessment Report</h1>
+        
+          <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Robert Sackey</span>
+              <span class="student-index">Index: LD18</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> Can do better
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> 48 out of 59</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 81.35593220338984%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 2026-04-09</p>
+                <p><strong>Reopening Date:</strong> 2026-04-28</p>
+              </div>
+            </div>
+
+            <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR CAMELLIA</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Robert Sackey</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 11th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
+      term3: `
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Robert Amotey Sackey</span>
+              <span class="student-index">Index: LD18</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> More room for improvement.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Robert Sackey</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 824.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+
+      `
+    }
+  },
+  "LD20": {
+    name: "Michael Nii Dromo Dugbatey",
+    password: "0205886306",
+    info: "",
+    image: "images/profiles/no_image.png",
+    showExtraDiv: false,
+    links: [
+      { label: "My Profile", url: "https://example.com/1" },
+    ],
+    gallery: {
+      term1: [],
+      term2: [],
+      term3: []
     },
     customHTML: {
       term1: ``,
       term2: ``,
       term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+      <div class="student-report">
+            <div class="student-header">
+              <span class="student-name">Michael Nii Dubatey</span>
+              <span class="student-index">Index: LD20</span>
+            </div>
+
+            <h2>Developmental Assessment</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th style="width: 120px;">Rating</th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                  <tr>
+                    <td>Keeps self clean and follows rules of cleanliness. Eg. Washing hands</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is the child active</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen participation in group activities</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Understand and speak English</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Listen to stories and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Play with other children and willing to share</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sing songs</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can retain rhymes and recite them</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can name and recognize colours and shapes</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Keen attitude towards lessons</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can sound letters from 'a' to 'z'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can count from '0' to '30'</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Can trace a pattern</td>
+                    <td>
+                      <span class="rating-badge rating-S">
+                        S - Sometimes
+                      </span>
+                    </td>
+                  </tr>
+                
+                  <tr>
+                    <td>Is child well-adjusted to start school</td>
+                    <td>
+                      <span class="rating-badge rating-A">
+                        A - Always
+                      </span>
+                    </td>
+                  </tr>
+                
+              </tbody>
+            </table>
+
+            <div class="remarks">
+              <strong>Class Teacher's Remarks:</strong> More room for improvement.
+            </div>
+
+            <div class="info-section">
+              <div class="info-box">
+                <h3>Attendance</h3>
+                <p><strong>Days Present:</strong> - out of 58</p>
+                <div class="attendance-bar">
+                  <div class="attendance-fill" style="width: 100%;"></div>
+                </div>
+                
+              </div>
+
+              <div class="info-box">
+                <h3>Term Dates</h3>
+                <p><strong>Vacation Date:</strong> 23rd July, 2026</p>
+                <p><strong>Reopening Date:</strong> 8th September, 2026</p>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="booklist">
+    <h2>Book List</h2>
+    <ol>
+        <li>Fun language literacy skills for nursery 2</li>
+        <li>Fun Numeracy Book for nursery 2</li>
+        <li>Essential Montessori Natural Science skills for nursery 2</li>
+        <li>Copy colour 4</li>
+        <li>Fun colouring Book for nursery 2</li>
+
+    </ol>
+    <ul>
+        <li>Exercise Books</li>
+        <li>G = 8(big size)</li>
+        <li>A1 =2(big size)</li>
+        <li>D1 =2(big size)</li>
+        <li>Pencil = 1pack (nataraj)</li>
+        <li>Eraser = 6piece (nataraj)</li>
+        <li>Crayola crayons = 1pack </li>
+        <li>Marker = 3</li>
+
+    </ul>
+    
+</div>
+
+<div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
           <h3 class="red">FIRST TERM BILL FOR LILY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Yaw Adom Okyere</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Michael Nii Dromo Dugbatey</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 300.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 504.00 / GHC 8 per day</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
+          <h2><strong>GH₵ 824.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 20th of September, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
+
       `
     }
   },
-  "R21": {
-    name: "Kofi Owusu Poku",
-    password: "0552050193",
+  "R22": {
+    name: "Aidah Mohammed",
+    password: "0596800640",
     info: "",
     image: "images/profiles/no_image.png",
     showExtraDiv: false,
     links: [
       { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
     ],
     gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Kofi____________________________.png", "images/reports/term2/rose/Kofi____________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R21_NWEIU34A.png"]
+      term1: ["images/reports/term1/rose/mohammed.png"],
+      term2: [],
+      term3: []
     },
     customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
+      term1: `
       <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
         <div class="center">
           <img src="images/logo1.png" style="height: 80px; float: left;">
           <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">SECOND TERM BILL FOR LILY</h3>
         </div>
 
         <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Kofi Poku Owusu</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Aida Mohammed</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
           <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
           <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
         </div>
 
         <div class="bill-box">
           <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
+          <h2><strong>GH₵ 669.00</strong></h2>
         </div>
 
         <div style="clear: both; margin-top: 50px;">
           <p><strong>NOTE:</strong></p>
           <ol>
             <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
           </ol>
           <p>Thank you.</p>
         </div>
       </div>
-      `
-    }
-  },
-  "R23": {
-    name: "Pearl Ama Aseye Aduna",
-    password: "0247419242",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/rose/Pearl_____________________.png", "images/reports/term2/rose/Pearl_____________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R23_NIEWD.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
+      `,
+      term2: `
+      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
+        <div class="center">
+          <img src="images/logo1.png" style="height: 80px; float: left;">
+          <img src="images/logo1.png" style="height: 80px; float: right;">
+          <h2 class="red">GRACE TENDER CARE SCHOOL NSUMIA</h2>
+          <h3 class="red">THIRD TERM BILL FOR ROSE</h3>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Aidah Mohammed</p>
+          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
+          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 399.00</p>
+          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
+          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
+        </div>
+
+        <div class="bill-box">
+          <p><h2 class="bold">TOTAL</h2></p>
+          <h2><strong>GH₵ 669.00</strong></h2>
+        </div>
+
+        <div style="clear: both; margin-top: 50px;">
+          <p><strong>NOTE:</strong></p>
+          <ol>
+            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
+            <li>This terms P.T.A. comes off on the 10th of May, 2026, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
+          </ol>
+          <p>Thank you.</p>
+        </div>
+      </div>
+      `,
       term3: ``
-    }
-  },
-  "R24": {
-    name: "Justine Ama Kwah",
-    password: "0541259345",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: [],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R24_NJIW2BA.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Justine Kwah</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "R25": {
-    name: "Christabel Adonssu",
-    password: "0598438520",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: [],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/R25_84FSIF.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Christabel Adonssou</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 250.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 655.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
-    }
-  },
-  "LD05": {
-    name: "Nashera Taheru",
-    password: "0242770399",
-    info: "",
-    image: "images/profiles/no_image.png",
-    showExtraDiv: false,
-    links: [
-      { label: "My Profile", url: "https://example.com/1" },
-      { label: "Grades", url: "https://example.com/2" },
-      { label: "Timetable", url: "https://example.com/3" },
-      { label: "Assignments", url: "https://example.com/4" },
-      { label: "Library", url: "https://example.com/5" },
-      { label: "Course Materials", url: "https://example.com/6" },
-      { label: "Past Questions", url: "https://example.com/7" },
-      { label: "Forum", url: "https://example.com/8" },
-      { label: "Notice Board", url: "https://example.com/9" },
-      { label: "Results", url: "https://example.com/10" },
-      { label: "Payments", url: "https://example.com/11" },
-      { label: "Help Center", url: "https://example.com/12" },
-      { label: "Settings", url: "https://example.com/13" },
-      { label: "Feedback", url: "https://example.com/14" },
-      { label: "Logout", url: "https://example.com/15" },
-      { label: "Dondo", url: "https://example.com/15" }
-    ],
-    gallery: {
-      term1: [],
-      term2: ["images/Bills/term2/little_daisy/Nashera_______________________________.png", "images/reports/term2/little_daisy/Nashera_______________________________.png"],
-      term3: ["images/book list/rose.png","images/reports/term3/rose/LD05_U432UAW.png"]
-    },
-    customHTML: {
-      term1: ``,
-      term2: ``,
-      term3: `
-      <div style="page-break-after: always; margin-bottom: 50px; background-color:white; border-radius:20px; padding: 13px">
-        <div class="center">
-          <img src="images/logo1.png" style="height: 80px; float: left;">
-          <img src="images/logo1.png" style="height: 80px; float: right;">
-          <h2 class="red">GRACE TENDER CARE SCHOOL – NSUMIA</h2>
-          <h3 class="red">FIRST TERM BILL FOR LILY</h3>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p style="text-align:left;"><span class="bold">NAME OF CHILD:</span> Nashira Tahiru</p>
-          <p style="text-align:left;"><span class="bold">SCHOOL FEES</span> = 150.00</p>
-          <p style="text-align:left;"><span class="bold">FEEDING FEE</span> = 385.00</p>
-          <p style="text-align:left;"><span class="bold">EXAMS</span> = 20.00</p>
-          <p style="text-align:left;"><span class="bold">ARREARS</span> = 0.00</p>
-        </div>
-
-        <div class="bill-box">
-          <p><h2 class="bold">TOTAL</h2></p>
-          <h2><strong>GH₵ 555.00</strong></h2>
-        </div>
-
-        <div style="clear: both; margin-top: 50px;">
-          <p><strong>NOTE:</strong></p>
-          <ol>
-            <li>Parents are reminded to pay at least half of the fees before or on reopening of school.</li>
-            <li>This terms P.T.A. comes off on the 28th of September, 2025, at 2:00 o'clock at the school's premises. Failure to attend will cost you a fine.</li>
-          </ol>
-          <p>Thank you.</p>
-        </div>
-      </div>
-      `
     }
   }
 }
