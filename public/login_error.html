@@ -5,27 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Error</title>
     <link rel="icon" type="image/jpg" href="images/favicon.png">
+    <link rel="stylesheet" href="style1.css">
     <style>
-        body {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
+        .container h2 { margin-bottom: 22px; }
+        .container .retry {
+            display: flex; align-items: center; justify-content: center;
+            height: 54px; border-radius: var(--radius-md);
+            background: linear-gradient(180deg, var(--red-500) 0%, var(--red-800) 100%);
+            color: var(--white); text-decoration: none; font-weight: 600; letter-spacing: 0.06em;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 10px 22px rgba(143, 0, 20, 0.42), inset 0 1px 0 rgba(255,255,255,0.35), inset 0 -10px 16px -6px rgba(74, 0, 9, 0.5);
         }
-        a {
-            font-size: 20pt;
-            text-decoration: none;
-            img {
-                position: absolute;
-                left: -50px;
-            }
-        }
+        .container .retry:active { transform: translateY(1px); }
     </style>
 </head>
 <body>
-    <div>
-        <h1>Invalid ID or Password❌</h1>
-        <a href="https://gracetendercaresch-prev-class-anjp.onrender.com/"> <img src="images/icons/back-arrow.png" alt=""> Try again</a>
+    <div class="container">
+        <h2>Invalid ID or Password ❌</h2>
+        <a href="https://gracetendercaresch-prev-class-anjp.onrender.com/" class="retry">&larr; Try again</a>
     </div>
 </body>
 </html>
