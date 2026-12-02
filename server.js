@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 // Load all users including admin
 const users = loadUsers();
@@ -4688,7 +4688,7 @@ app.use((req, res) => {
   sendErrorPage(req, res, 404, 'The page you asked for does not exist.', 'Page not found');
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server running on http://localhost:${PORT}`);
   console.log(`Loaded ${Object.keys(users).length} users from files`);
   cleanupTempFiles();
