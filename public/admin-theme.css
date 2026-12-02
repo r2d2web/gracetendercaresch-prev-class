@@ -1,0 +1,88 @@
+/* ══════════ Greyed-out look (carried over from the old version) ══════════ */
+html { filter: grayscale(70%); }
+@media print { html { filter: none; } }
+
+/* Admin & teacher pages: the same white and dark-red glass look as the student portal, kept light.
+   Loaded after each page's own styles, so it only softens surfaces and never changes how a page works. */
+:root {
+  --white: #ffffff; --off-white: #fffafa; --ink: #3a0810;
+  --red-950: #4a0009; --red-900: #6e000f; --red-800: #8f0014; --red-700: #b3001e; --red-500: #d81f3e;
+  --glass-card: linear-gradient(155deg, rgba(255,255,255,0.82), rgba(255,255,255,0.55));
+  --glass-line: rgba(255,255,255,0.9);
+  --glass-shadow: 0 8px 24px rgba(74,0,9,0.10), inset 0 1px 0 rgba(255,255,255,0.9);
+}
+
+body {
+  background-color: var(--off-white);
+  background-image:
+    radial-gradient(55vw 40vh at -4% -6%, rgba(179,0,30,0.12), transparent 60%),
+    radial-gradient(60vw 46vh at 110% 12%, rgba(255,92,114,0.10), transparent 60%),
+    radial-gradient(70vw 55vh at 30% 118%, rgba(110,0,15,0.08), transparent 65%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* page headers: soft red glass */
+.header {
+  background: linear-gradient(180deg, var(--red-700) 0%, var(--red-800) 100%);
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 10px 24px rgba(143,0,20,0.25), inset 0 1px 0 rgba(255,255,255,0.28);
+}
+
+/* surfaces: light frosted white */
+.card, .panel, .term-panel, .menu-item, .class-selection, .summary-box, .container,
+.student-row, .subject-row, .tablewrap, .sticky-bar, .t-card {
+  background: var(--glass-card);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  backdrop-filter: blur(12px) saturate(160%);
+  border: 1px solid var(--glass-line);
+  box-shadow: var(--glass-shadow);
+}
+.t-card { border-color: rgba(179,0,30,0.18); }
+.menu-item h3, .panel h3, .card h3, .term-panel h3 { color: var(--red-800); }
+
+/* pop-ups */
+.overlay { background: rgba(74,0,9,0.32); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.modal {
+  background: linear-gradient(155deg, rgba(255,255,255,0.94), rgba(255,255,255,0.8));
+  -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%);
+  border: 1px solid var(--glass-line);
+  box-shadow: 0 24px 56px rgba(74,0,9,0.28), inset 0 1px 0 rgba(255,255,255,0.95);
+}
+
+/* main red buttons: a gentle gloss (ghost / outline / dark / success / secondary buttons are left as they are) */
+.btn:not(.ghost):not(.outline):not(.dark):not(.red):not(.btn-secondary):not(.btn-success),
+.btn-submit, .term-choices button.on {
+  background: linear-gradient(180deg, var(--red-500) 0%, var(--red-800) 100%);
+  box-shadow: 0 6px 14px rgba(143,0,20,0.28), inset 0 1px 0 rgba(255,255,255,0.28);
+}
+.btn:not(.ghost):not(.outline):not(.dark):not(.red):not(.btn-secondary):not(.btn-success):hover,
+.btn-submit:hover { background: linear-gradient(180deg, #e63a58 0%, #a3001a 100%); }
+.btn:disabled { box-shadow: none; }
+
+/* back button: light glass pill, red edge so it stays easy to see */
+.page-back {
+  background: linear-gradient(155deg, rgba(255,255,255,0.85), rgba(255,255,255,0.5));
+  -webkit-backdrop-filter: blur(12px) saturate(170%); backdrop-filter: blur(12px) saturate(170%);
+  color: var(--red-800);
+  border: 1.5px solid rgba(179,0,30,0.5);
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(74,0,9,0.14), inset 0 1px 0 rgba(255,255,255,0.95);
+}
+.page-back:hover, .page-back:focus-visible {
+  background: linear-gradient(180deg, var(--red-500) 0%, var(--red-800) 100%);
+  color: #fff; border-color: transparent;
+}
+.page-back.solid { background: linear-gradient(180deg, var(--red-500) 0%, var(--red-800) 100%); color: #fff; border-color: transparent; }
+
+@media print {
+  body { background: #fff !important; }
+  .card, .panel, .container, .summary-box { background: #fff !important; box-shadow: none !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+
+/* phones: a bigger, easier-to-tap back button */
+@media (max-width: 640px) {
+  .page-back { font-size: 1.15rem; padding: 14px 26px; min-height: 54px; gap: 10px; margin-bottom: 20px; }
+  .page-back span { font-size: 1.3em; line-height: 1; }
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Update User Bills</title>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; max-width: 960px; margin: 0 auto; padding: 20px; background: #f5f5f5; color: #333; }
+  .header { background: #c62828; color: #fff; padding: 20px; border-radius: 10px; margin-bottom: 20px; text-align: center; }
+  .header h1 { margin: 0 0 4px; font-size: 26px; }
+  .header p { margin: 0; opacity: .9; }
+  .page-back { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 10px 18px; background: #fff; color: #c62828; border: 2px solid #c62828; border-radius: 8px; font-size: 15px; font-weight: bold; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.12); transition: background .15s, color .15s; }
+  .page-back:hover, .page-back:focus-visible { background: #c62828; color: #fff; outline: none; }
+  @media print { .page-back { display: none; } }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.1); padding: 18px; margin-bottom: 18px; }
+  .card h3 { margin: 0 0 6px; color: #c62828; }
+  .hint { font-size: 13px; color: #777; margin: 0 0 12px; }
+  .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+  .field label { font-size: 13px; font-weight: bold; color: #555; }
+  input[type=password], input[type=text], select { width: 100%; height: 42px; padding: 0 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; background: #fff; }
+  input:focus, select:focus { outline: 2px solid #c6282855; border-color: #c62828; }
+  .drop { display: block; border: 2px dashed #e57373; border-radius: 12px; padding: 26px 14px; text-align: center; cursor: pointer; background: #fff5f5; color: #a31f1f; font-weight: bold; }
+  .drop.over, .drop:hover { background: #fdecec; border-color: #c62828; }
+  .drop small { display: block; margin-top: 4px; font-weight: normal; color: #777; }
+  .drop input { display: none; }
+  .pw-wrap { position: relative; }
+  .pw-wrap input { padding-right: 60px; }
+  .pw-wrap button { position: absolute; right: 4px; top: 5px; height: 32px; border: 0; background: none; color: #c62828; font-weight: bold; cursor: pointer; }
+  .btn { height: 42px; padding: 0 20px; border: 0; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; color: #fff; background: #c62828; }
+  .btn:hover { background: #a31f1f; }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn.ghost { background: #fdecec; color: #a31f1f; } .btn.ghost:hover { background: #f8d4d4; }
+  .err { color: #a31f1f; font-size: 14px; min-height: 18px; margin-top: 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+  .chip { background: #fdecec; color: #a31f1f; border-radius: 10px; padding: 8px 14px; font-size: 14px; }
+  .chip b { font-size: 18px; display: block; }
+  .chip.muted { background: #f1f1f1; color: #555; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 12px; }
+  .toolbar .field { margin: 0; flex: 1 1 220px; }
+  .note { background: #fff5f5; border-left: 4px solid #c62828; border-radius: 6px; padding: 10px 12px; font-size: 14px; margin-bottom: 14px; }
+  .tablewrap { overflow-x: auto; max-height: 420px; overflow-y: auto; border: 1px solid #f3c9c9; border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #888; padding: 8px 10px; border-bottom: 2px solid #f3c9c9; position: sticky; top: 0; background: #fff; }
+  td { padding: 8px 10px; border-bottom: 1px solid #f6e5e5; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  tr.skip td { color: #aaa; }
+  .tag { font-size: 12px; color: #a31f1f; background: #fdecec; border-radius: 6px; padding: 2px 8px; }
+  details { margin-top: 12px; font-size: 14px; }
+  summary { cursor: pointer; color: #a31f1f; font-weight: bold; }
+  details ul { margin: 8px 0 0; padding-left: 20px; max-height: 200px; overflow-y: auto; color: #666; }
+  .done { text-align: center; padding: 10px 0; }
+  .done .big { font-size: 40px; color: #c62828; }
+  .hidden { display: none; }
+  #toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(30px); background: #333; color: #fff; padding: 12px 20px; border-radius: 8px; opacity: 0; pointer-events: none; transition: all .25s; z-index: 100; max-width: 90vw; text-align: center; }
+  #toast.show { opacity: 1; transform: translateX(-50%); }
+  #toast.bad { background: #a31f1f; }
+  @media (max-width: 640px) { body { padding: 12px; } }
+</style>
+<link rel="stylesheet" href="/admin-theme.css">
+</head>
+<body>
+  <a class="page-back" href="/admin/dashboard"><span aria-hidden="true">←</span> Back to Dashboard</a>
+  <div class="header">
+    <h1>🧾 Update User Bills</h1>
+    <p>Bring each student's payments from the Ledger into their portal</p>
+  </div>
+
+  <!-- Step 1: choose the backup -->
+  <div class="card" id="step1">
+    <h3>1. Choose the Ledger backup</h3>
+    <p class="hint">In the Ledger app, download a backup (a <b>.lbak</b> file). Only student IDs, names and the amounts paid this term are read. The file and passphrase are not kept.</p>
+    <label class="drop" id="drop">
+      <span id="dropText">Tap here to choose a .lbak file<small>or drag and drop it onto this box</small></span>
+      <input type="file" id="file" accept=".lbak">
+    </label>
+    <div class="field" style="margin-top:14px;">
+      <label for="pass">Backup passphrase</label>
+      <div class="pw-wrap">
+        <input type="password" id="pass" autocomplete="off" placeholder="The passphrase you set when you downloaded the backup">
+        <button type="button" id="pwToggle">Show</button>
+      </div>
+    </div>
+    <button class="btn" id="readBtn" type="button" disabled>Read backup</button>
+    <div class="err" id="err1"></div>
+  </div>
+
+  <!-- Step 2: review -->
+  <div class="card hidden" id="step2">
+    <h3>2. Review and update</h3>
+    <div class="chips" id="chips"></div>
+    <div class="toolbar">
+      <div class="field">
+        <label for="term">Update the bills for</label>
+        <select id="term">
+          <option value="">Choose a term…</option>
+          <option value="term1">Term 1</option>
+          <option value="term2">Term 2</option>
+          <option value="term3">Term 3</option>
+        </select>
+      </div>
+      <button class="btn" id="applyBtn" type="button" disabled>Update bills</button>
+      <button class="btn ghost" id="restartBtn" type="button">← Back to file selection</button>
+    </div>
+    <div class="note" id="termNote"></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th class="num">Bill total</th><th class="num">Paid</th><th class="num">Remaining</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <details id="missing" class="hidden"><summary id="missingSum"></summary><ul id="missingList"></ul></details>
+    <div class="err" id="err2"></div>
+  </div>
+
+  <!-- Step 3: done -->
+  <div class="card hidden" id="step3">
+    <div class="done">
+      <div class="big">✓</div>
+      <h3 id="doneTitle"></h3>
+      <p id="doneText" class="hint"></p>
+      <a class="btn" style="display:inline-flex;align-items:center;text-decoration:none;" href="/admin/dashboard">Back to dashboard</a>
+      <button class="btn ghost" id="againBtn" type="button">Import another backup</button>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  var fileData = null, preview = null, toastTimer;
+
+  function toast(msg, bad) {
+    var t = $('toast'); t.textContent = msg; t.className = 'show' + (bad ? ' bad' : '');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.className = ''; }, 3500);
+  }
+  function api(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) {
+      if (r.status === 401) { location.href = '/login.html'; throw new Error('Session expired'); }
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Something went wrong.'); return j; });
+    });
+  }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function money(n) { return n == null ? '—' : n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function show(id) { ['step1', 'step2', 'step3'].forEach(function (s) { $(s).classList.toggle('hidden', s !== id); }); window.scrollTo(0, 0); }
+  var TERM_NAMES = { term1: 'Term 1', term2: 'Term 2', term3: 'Term 3' };
+
+  // ----- step 1 -----
+  function setFile(f) {
+    $('err1').textContent = '';
+    if (!f) return;
+    if (!/\.lbak$/i.test(f.name)) { $('err1').textContent = 'Please choose a .lbak file from the Ledger.'; return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      fileData = String(reader.result).split(',')[1] || '';
+      $('dropText').innerHTML = '';
+      $('dropText').appendChild(document.createTextNode('📄 ' + f.name));
+      var s = el('small', '', Math.max(1, Math.round(f.size / 1024)) + ' KB · tap to choose a different file'); $('dropText').appendChild(s);
+      refreshReady();
+    };
+    reader.onerror = function () { $('err1').textContent = 'Could not read that file.'; };
+    reader.readAsDataURL(f);
+  }
+  function refreshReady() { $('readBtn').disabled = !(fileData && $('pass').value); }
+  $('file').addEventListener('change', function () { setFile(this.files[0]); });
+  $('pass').addEventListener('input', refreshReady);
+  $('pass').addEventListener('keydown', function (e) { if (e.key === 'Enter' && !$('readBtn').disabled) $('readBtn').click(); });
+  $('pwToggle').onclick = function () { var p = $('pass'); var s = p.type === 'password'; p.type = s ? 'text' : 'password'; this.textContent = s ? 'Hide' : 'Show'; };
+  ['dragover', 'dragenter'].forEach(function (ev) { $('drop').addEventListener(ev, function (e) { e.preventDefault(); $('drop').classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function (ev) { $('drop').addEventListener(ev, function (e) { e.preventDefault(); $('drop').classList.remove('over'); }); });
+  $('drop').addEventListener('drop', function (e) { if (e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]); });
+
+  $('readBtn').onclick = function () {
+    var btn = this; btn.disabled = true; btn.textContent = 'Reading…'; $('err1').textContent = '';
+    api('/admin/api/bills/preview', { data: fileData, passphrase: $('pass').value })
+      .then(function (d) { preview = d; $('pass').value = ''; showReview(); })
+      .catch(function (e) { $('err1').textContent = e.message; })
+      .then(function () { btn.textContent = 'Read backup'; refreshReady(); });
+  };
+
+  // ----- step 2 -----
+  function showReview() {
+    var d = preview;
+    var chips = $('chips'); chips.innerHTML = '';
+    [['Students in backup', d.inBackup], ['Matching IDs', d.matched.length], ['Not in this system', d.notInSystemCount]].forEach(function (c, i) {
+      var chip = el('div', 'chip' + (i === 2 ? ' muted' : '')); chip.appendChild(el('b', '', c[1])); chip.appendChild(document.createTextNode(c[0])); chips.appendChild(chip);
+    });
+    $('term').value = d.detectedTerm || d.currentTerm || '';
+    $('termNote').textContent = d.ledgerTerm
+      ? 'The Ledger says its current term is “' + d.ledgerTerm + '”.' + (d.detectedTerm ? ' ' + TERM_NAMES[d.detectedTerm] + ' has been selected for you. Change it if that is wrong.' : ' Please choose the matching term.')
+      : 'The backup does not say which term it is for, so the portal’s current term (' + TERM_NAMES[d.currentTerm] + ') has been selected. Change it if that is wrong.';
+    if (d.detectedTerm && d.currentTerm && d.detectedTerm !== d.currentTerm) $('termNote').textContent += ' (The portal’s current term is ' + TERM_NAMES[d.currentTerm] + '.)';
+    $('termNote').textContent += ' Amounts paid replace any earlier figure for that term, so importing a newer backup later is safe.';
+
+    var miss = $('missing');
+    if (d.notInSystemCount) {
+      miss.classList.remove('hidden');
+      $('missingSum').textContent = d.notInSystemCount + ' student' + (d.notInSystemCount === 1 ? '' : 's') + ' in the backup ' + (d.notInSystemCount === 1 ? 'was' : 'were') + ' not found here and will be ignored';
+      var ul = $('missingList'); ul.innerHTML = '';
+      d.notInSystem.forEach(function (m) { ul.appendChild(el('li', '', m.id + (m.name ? ' · ' + m.name : ''))); });
+    } else miss.classList.add('hidden');
+    renderRows(); show('step2');
+  }
+
+  function renderRows() {
+    var term = $('term').value, body = $('rows'), ready = 0, noBill = 0;
+    body.innerHTML = '';
+    preview.matched.forEach(function (m) {
+      var total = term ? m.totals[term] : null;
+      var tr = el('tr', term && total == null ? 'skip' : '');
+      tr.appendChild(el('td', '', m.id)); tr.appendChild(el('td', '', m.name));
+      if (!term) { tr.appendChild(el('td', 'num', '—')); tr.appendChild(el('td', 'num', money(m.paid))); tr.appendChild(el('td', 'num', '—')); }
+      else if (total == null) {
+        noBill++;
+        var td = el('td', 'num'); td.colSpan = 1; td.appendChild(el('span', 'tag', 'No bill')); tr.appendChild(td);
+        tr.appendChild(el('td', 'num', money(m.paid))); tr.appendChild(el('td', 'num', '—'));
+      } else {
+        ready++;
+        tr.appendChild(el('td', 'num', money(total))); tr.appendChild(el('td', 'num', money(m.paid)));
+        tr.appendChild(el('td', 'num', money(Math.max(0, total - m.paid))));
+      }
+      body.appendChild(tr);
+    });
+    if (!preview.matched.length) { var e = el('tr'); var c = el('td', '', 'No student IDs in the backup match students in this system.'); c.colSpan = 5; e.appendChild(c); body.appendChild(e); }
+    var btn = $('applyBtn');
+    btn.disabled = !term || !ready;
+    btn.textContent = term && ready ? 'Update ' + ready + ' bill' + (ready === 1 ? '' : 's') : 'Update bills';
+    $('err2').textContent = term && noBill ? noBill + ' matching student' + (noBill === 1 ? ' has' : 's have') + ' no ' + TERM_NAMES[term] + ' bill saved yet and will be skipped.' : '';
+  }
+  $('term').addEventListener('change', renderRows);
+  $('restartBtn').onclick = reset; $('againBtn').onclick = reset;
+  function reset() { fileData = null; preview = null; $('file').value = ''; $('pass').value = ''; $('dropText').innerHTML = 'Tap here to choose a .lbak file<small>or drag and drop it onto this box</small>'; $('err1').textContent = ''; refreshReady(); show('step1'); }
+
+  $('applyBtn').onclick = function () {
+    var btn = this, term = $('term').value; btn.disabled = true; btn.textContent = 'Updating…';
+    api('/admin/api/bills/apply', { term: term })
+      .then(function (r) {
+        $('doneTitle').textContent = r.updated + ' bill' + (r.updated === 1 ? '' : 's') + ' updated';
+        $('doneText').textContent = 'Parents will now see the amount paid and the amount remaining on the ' + TERM_NAMES[term] + ' bill.' + (r.noBill ? ' ' + r.noBill + ' matching student' + (r.noBill === 1 ? ' was' : 's were') + ' skipped because ' + (r.noBill === 1 ? 'they have' : 'they have') + ' no bill for that term.' : '');
+        show('step3');
+      })
+      .catch(function (e) { $('err2').textContent = e.message; renderRows(); toast(e.message, true); });
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Users</title>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; max-width: 960px; margin: 0 auto; padding: 20px; background: #f5f5f5; color: #333; }
+  .header { background: #c62828; color: #fff; padding: 20px; border-radius: 10px; margin-bottom: 20px; text-align: center; }
+  .header h1 { margin: 0 0 4px; font-size: 26px; }
+  .header p { margin: 0; opacity: .9; }
+  .page-back { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 10px 18px; background: #fff; color: #c62828; border: 2px solid #c62828; border-radius: 8px; font-size: 15px; font-weight: bold; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.12); transition: background .15s, color .15s; }
+  .page-back:hover, .page-back:focus-visible { background: #c62828; color: #fff; outline: none; }
+  @media print { .page-back { display: none; } }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.1); padding: 18px; margin-bottom: 18px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+  .field { display: flex; flex-direction: column; gap: 4px; flex: 1 1 200px; min-width: 0; }
+  .field label { font-size: 13px; font-weight: bold; color: #555; }
+  input[type=text], input[type=password], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; background: #fff; }
+  input:focus, select:focus { outline: 2px solid #c6282855; border-color: #c62828; }
+  .btn { height: 40px; padding: 0 18px; border: 0; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; color: #fff; background: #c62828; }
+  .btn:hover { background: #a31f1f; }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn.green { background: #c62828; } .btn.green:hover { background: #a31f1f; }
+  .btn.red { background: #7f1616; } .btn.red:hover { background: #5f1010; }
+  .btn.ghost { background: #fdecec; color: #a31f1f; } .btn.ghost:hover { background: #f8d4d4; }
+  .btn.outline { background: #fff; color: #c62828; border: 1.5px solid #c62828; } .btn.outline:hover { background: #fdecec; }
+  .btn.outline:disabled { color: #bbb; border-color: #ddd; background: #fff; }
+  .btn.small { height: 32px; padding: 0 12px; font-size: 13px; }
+  .add-panel { display: none; border-left: 5px solid #c62828; }
+  .add-panel.open { display: block; }
+  .add-panel h3 { margin: 0 0 4px; color: #c62828; }
+  .hint { font-size: 13px; color: #777; margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; align-items: end; }
+  .pw-wrap { position: relative; }
+  .pw-wrap input { padding-right: 56px; }
+  .pw-wrap button { position: absolute; right: 4px; top: 4px; height: 32px; border: 0; background: none; color: #c62828; font-weight: bold; cursor: pointer; }
+  .summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 14px; color: #666; }
+  .summary label { cursor: pointer; user-select: none; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: #888; padding: 8px 10px; border-bottom: 2px solid #f3c9c9; }
+  td { padding: 10px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+  tr.flash td { animation: flash 1.8s ease-out; }
+  @keyframes flash { from { background: #fff6bf; } to { background: transparent; } }
+  td.num { color: #aaa; width: 36px; }
+  td.id { font-family: Consolas, monospace; font-weight: bold; }
+  td.pw { font-family: Consolas, monospace; }
+  td.act { text-align: right; white-space: nowrap; }
+  td.act .btn { margin-left: 6px; }
+  .pw-toggle { border: 0; background: none; color: #c62828; cursor: pointer; font-size: 12px; margin-left: 8px; font-weight: bold; }
+  .empty { text-align: center; color: #888; padding: 36px 10px; }
+  .badge { display: inline-block; font-size: 11px; background: #fdecec; color: #a31f1f; border-radius: 10px; padding: 2px 8px; margin-left: 8px; font-weight: normal; font-family: Arial, sans-serif; }
+
+  .promote-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; border-left: 5px solid #c62828; }
+  .promote-bar p { margin: 0; font-size: 14px; color: #555; flex: 1 1 280px; }
+  .promote-bar b { color: #a31f1f; }
+  .flow { list-style: none; margin: 0 0 12px; padding: 0; max-height: 260px; overflow-y: auto; border: 1px solid #f3c9c9; border-radius: 8px; }
+  .flow li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 12px; font-size: 14px; border-bottom: 1px solid #f9e3e3; }
+  .flow li:last-child { border-bottom: 0; }
+  .flow li span.arrow { color: #c62828; font-weight: bold; }
+  .flow li.none { color: #aaa; }
+  .modal.wide { max-width: 520px; }
+
+  tr.clickable { cursor: pointer; }
+  tr.clickable:hover td { background: #fff5f5; }
+  .open-link { color: #1a1a1a; text-decoration: none; font-weight: 600; }
+  .open-link:hover { color: #c62828; text-decoration: underline; }
+  .open-link::after { content: ' ↗'; color: #c62828; font-size: 12px; }
+  .tap-hint { margin: 0 0 8px; font-size: 13px; color: #888; }
+
+  /* modal */
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+  .overlay.open { display: flex; }
+  .modal { background: #fff; border-radius: 12px; padding: 22px; width: 100%; max-width: 440px; max-height: 92vh; overflow-y: auto; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+  .modal h3 { margin: 0 0 14px; }
+  .modal .field { margin-bottom: 12px; }
+  .modal .actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; }
+  .check { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; color: #555; background: #fff5f5; padding: 10px; border-radius: 8px; }
+  .check input { margin-top: 2px; }
+  .warn { background: #fff0f0; border-left: 4px solid #c62828; padding: 10px 12px; border-radius: 6px; font-size: 14px; margin: 10px 0 0; }
+  .err { color: #a31f1f; font-size: 14px; margin-top: 10px; min-height: 18px; }
+
+  #toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(30px); background: #333; color: #fff; padding: 12px 20px; border-radius: 8px; opacity: 0; pointer-events: none; transition: all .25s; z-index: 100; max-width: 90vw; text-align: center; }
+  #toast.show { opacity: 1; transform: translateX(-50%); }
+  #toast.bad { background: #a31f1f; }
+
+  @media (max-width: 640px) {
+    body { padding: 12px; }
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr.row { border: 1px solid #eee; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+    td { border: 0; padding: 3px 0; }
+    td.num { display: none; }
+    td.act { text-align: left; margin-top: 8px; }
+    td.act .btn { margin: 0 8px 0 0; }
+    td.pw::before { content: 'Password: '; font-family: Arial, sans-serif; color: #888; }
+  }
+</style>
+<link rel="stylesheet" href="/admin-theme.css">
+</head>
+<body>
+  <a class="page-back" href="/admin/dashboard"><span aria-hidden="true">←</span> Back to Dashboard</a>
+  <div class="header">
+    <h1>👥 Manage Users</h1>
+    <p>Add, edit and remove student accounts</p>
+  </div>
+
+  <div class="card promote-bar">
+    <p><b>End of year?</b> Move every student up to the next class in one go. The top class moves to <b>Graduates</b>. To hold a student back, open their class and press <b>Repeat</b> next to their name.</p>
+    <button class="btn" id="promoteBtn" type="button">⬆ Promote All Students</button>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="field" style="flex:2 1 240px;">
+        <label for="classSel">Class</label>
+        <select id="classSel"></select>
+      </div>
+      <div class="field" style="flex:2 1 200px;">
+        <label for="search">Search</label>
+        <input type="text" id="search" placeholder="Search by name or ID" autocomplete="off">
+      </div>
+      <button class="btn green" id="toggleAdd" type="button">＋ Add Student</button>
+    </div>
+  </div>
+
+  <div class="card add-panel" id="addPanel">
+    <h3>Add a student to <span id="addClassName"></span></h3>
+    <p class="hint">New students get the default profile picture. Brothers and sisters can share one password &mdash; they will pick who to view when they log in.</p>
+    <div class="grid">
+      <div class="field"><label for="addId">Student ID</label><input type="text" id="addId" autocomplete="off" maxlength="30"></div>
+      <div class="field"><label for="addName">Full name</label><input type="text" id="addName" autocomplete="off" maxlength="80"></div>
+      <div class="field"><label for="addPw">Password</label>
+        <div class="pw-wrap"><input type="password" id="addPw" autocomplete="new-password" maxlength="50"><button type="button" data-eye="addPw">Show</button></div>
+      </div>
+      <button class="btn green" id="addBtn" type="button">Add Student</button>
+    </div>
+    <div class="err" id="addErr"></div>
+  </div>
+
+  <div class="card">
+    <div class="summary">
+      <span id="count"></span>
+      <label><input type="checkbox" id="showAll"> Show all passwords</label>
+    </div>
+    <p class="tap-hint">Tap or click a student to open their portal.</p>
+    <table>
+      <thead><tr><th></th><th>Student ID</th><th>Name</th><th>Password</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <!-- Edit modal -->
+  <div class="overlay" id="editOv">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Edit student</h3>
+      <div class="field"><label for="edId">Student ID</label><input type="text" id="edId" autocomplete="off" maxlength="30"></div>
+      <div class="field"><label for="edName">Full name</label><input type="text" id="edName" autocomplete="off" maxlength="80"></div>
+      <div class="field"><label for="edPw">Password</label>
+        <div class="pw-wrap"><input type="text" id="edPw" autocomplete="off" maxlength="50"></div>
+      </div>
+      <label class="check"><input type="checkbox" id="edSaved" checked>
+        <span>Also update the name and ID shown on this student's already-saved reports and bills.</span></label>
+      <div class="err" id="edErr"></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="edCancel">Cancel</button>
+        <button class="btn" type="button" id="edSave">Save changes</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete modal -->
+  <div class="overlay" id="delOv">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Remove student?</h3>
+      <p id="delText" style="margin:0;"></p>
+      <div class="warn">This permanently removes the account and every report and bill saved on it. A backup copy of the class file is kept in the <b>backups</b> folder.</div>
+      <div class="err" id="delErr"></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="delCancel">Cancel</button>
+        <button class="btn red" type="button" id="delGo">Yes, remove</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promote modal -->
+  <div class="overlay" id="promOv">
+    <div class="modal wide" role="dialog" aria-modal="true">
+      <h3>Promote all students?</h3>
+      <p class="hint" style="margin-bottom:8px;">Every student will move up one class:</p>
+      <ul class="flow" id="promFlow"></ul>
+      <label class="check"><input type="checkbox" id="promClear">
+        <span>Also clear last year's saved reports and bills, so everyone starts the new year with empty term pages. (Leave unticked to keep them. Graduates always keep theirs.)</span></label>
+      <div class="warn">This changes every class at once. A backup of each class file is kept in the <b>backups</b> folder. Do not run it twice by accident &mdash; type <b>PROMOTE</b> to confirm.</div>
+      <div class="field" style="margin-top:12px;"><input type="text" id="promType" placeholder="Type PROMOTE" autocomplete="off"></div>
+      <div class="err" id="promErr"></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="promCancel">Cancel</button>
+        <button class="btn" type="button" id="promGo" disabled>Promote everyone</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promote one student modal -->
+  <div class="overlay" id="pOneOv">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Promote this student?</h3>
+      <p id="pOneText" style="margin:0;"></p>
+      <div class="warn" style="background:#fff5f5;">Their saved reports and bills go with them. If this was a mistake, use <b>Repeat</b> in their new class to send them back.</div>
+      <div class="err" id="pOneErr"></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="pOneCancel">Cancel</button>
+        <button class="btn" type="button" id="pOneGo">Yes, promote</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Repeat modal -->
+  <div class="overlay" id="repOv">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h3>Send back to repeat?</h3>
+      <p id="repText" style="margin:0;"></p>
+      <div class="warn" style="background:#fff5f5;">Their saved reports and bills stay with them. There is no one-click undo, so check the name before confirming.</div>
+      <div class="err" id="repErr"></div>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="repCancel">Cancel</button>
+        <button class="btn" type="button" id="repGo">Yes, send back</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var classSel = $('classSel'), rowsEl = $('rows'), searchEl = $('search');
+  var students = [], classes = [], currentCls = '', editing = null, deleting = null, repeating = null, promoting = null, flashId = null;
+
+  // ---------- helpers ----------
+  function api(url, body) {
+    var opts = body === undefined ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
+    return fetch(url, opts).then(function (r) {
+      if (r.status === 401) { location.href = '/login.html'; throw new Error('Session expired'); }
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Something went wrong.'); return j; });
+    });
+  }
+  var toastTimer;
+  function toast(msg, bad) {
+    var t = $('toast'); t.textContent = msg; t.className = 'show' + (bad ? ' bad' : '');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.className = ''; }, 3200);
+  }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function currentMeta() { return classes.filter(function (c) { return c.cls === currentCls; })[0] || {}; }
+  function className() { var o = classSel.options[classSel.selectedIndex]; return o ? o.getAttribute('data-name') : ''; }
+  function collator(a, b) { return a.id.localeCompare(b.id, undefined, { numeric: true, sensitivity: 'base' }); }
+
+  // ---------- classes & students ----------
+  function loadClasses(keep) {
+    return api('/admin/api/classes').then(function (d) {
+      var prev = keep || currentCls || safeGet('mu_class');
+      classes = d.classes;
+      classSel.innerHTML = '';
+      d.classes.forEach(function (c) {
+        var o = el('option', '', c.name + ' (' + c.count + ')');
+        o.value = c.cls; o.setAttribute('data-name', c.name); classSel.appendChild(o);
+      });
+      if (prev && d.classes.some(function (c) { return c.cls === prev; })) classSel.value = prev;
+      currentCls = classSel.value;
+      $('addClassName').textContent = className();
+    });
+  }
+  function loadStudents() {
+    if (!currentCls) return Promise.resolve();
+    return api('/admin/api/students?cls=' + encodeURIComponent(currentCls)).then(function (d) {
+      students = d.students.sort(collator); render();
+    });
+  }
+  function refreshAll() { return loadClasses(currentCls).then(loadStudents); }
+  function safeGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function safeSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+
+  // ---------- rendering ----------
+  function render() {
+    var q = searchEl.value.trim().toLowerCase();
+    var list = students.filter(function (s) { return !q || s.id.toLowerCase().indexOf(q) > -1 || s.name.toLowerCase().indexOf(q) > -1; });
+    var showAll = $('showAll').checked;
+    rowsEl.innerHTML = '';
+    $('count').textContent = students.length + ' student' + (students.length === 1 ? '' : 's') + ' in ' + className() +
+      (q ? ' · ' + list.length + ' match' + (list.length === 1 ? '' : 'es') : '');
+
+    if (!list.length) {
+      var tr = el('tr'), td = el('td', 'empty', students.length ? 'No students match your search.' : 'No students in this class yet. Click “Add Student” to create the first one.');
+      td.colSpan = 5; tr.appendChild(td); rowsEl.appendChild(tr); return;
+    }
+    list.forEach(function (s, i) {
+      var tr = el('tr', 'row' + (s.id === flashId ? ' flash' : ''));
+      tr.appendChild(el('td', 'num', i + 1));
+      tr.appendChild(el('td', 'id', s.id));
+      var portalUrl = '/admin/view-student?id=' + encodeURIComponent(s.id);
+      var nameTd = el('td', 'nm'), nameLink = el('a', 'open-link', s.name);
+      nameLink.href = portalUrl; nameLink.title = 'Open ' + s.name + '’s portal'; nameTd.appendChild(nameLink); tr.appendChild(nameTd);
+      tr.classList.add('clickable');
+      tr.addEventListener('click', function (e) { if (!e.target.closest('button, a, input')) location.href = portalUrl; });
+
+      var pwTd = el('td', 'pw'), pwSpan = el('span', '', showAll ? s.password : '••••••');
+      var shown = showAll;
+      var tg = el('button', 'pw-toggle', shown ? 'Hide' : 'Show'); tg.type = 'button';
+      tg.onclick = function () { shown = !shown; pwSpan.textContent = shown ? s.password : '••••••'; tg.textContent = shown ? 'Hide' : 'Show'; };
+      pwTd.appendChild(pwSpan); pwTd.appendChild(tg); tr.appendChild(pwTd);
+
+      var act = el('td', 'act');
+      var eb = el('button', 'btn small', 'Edit'); eb.type = 'button'; eb.onclick = function () { openEdit(s); };
+      var meta = currentMeta();
+      var pb = el('button', 'btn small', '↑ Promote'); pb.type = 'button';
+      if (meta.next) { pb.title = 'Move to ' + meta.nextName; pb.onclick = function () { openPromoteOne(s); }; }
+      else { pb.disabled = true; pb.title = 'Already graduated'; }
+      var rb = el('button', 'btn small outline', '↩ Repeat'); rb.type = 'button';
+      if (meta.prev) { rb.title = 'Send back to ' + meta.prevName; rb.onclick = function () { openRepeat(s); }; }
+      else { rb.disabled = true; rb.title = 'This is the lowest class'; }
+      var db = el('button', 'btn small red', 'Remove'); db.type = 'button'; db.onclick = function () { openDelete(s); };
+      act.appendChild(eb); act.appendChild(pb); act.appendChild(rb); act.appendChild(db); tr.appendChild(act);
+      rowsEl.appendChild(tr);
+    });
+    flashId = null;
+  }
+
+  // ---------- add ----------
+  $('toggleAdd').onclick = function () {
+    var p = $('addPanel'); p.classList.toggle('open');
+    if (p.classList.contains('open')) $('addId').focus();
+  };
+  document.addEventListener('click', function (e) {
+    var id = e.target && e.target.getAttribute && e.target.getAttribute('data-eye');
+    if (!id) return;
+    var inp = $(id), show = inp.type === 'password'; inp.type = show ? 'text' : 'password'; e.target.textContent = show ? 'Hide' : 'Show';
+  });
+  function doAdd() {
+    var btn = $('addBtn'); $('addErr').textContent = '';
+    btn.disabled = true;
+    api('/admin/api/students/add', { cls: currentCls, id: $('addId').value, name: $('addName').value, password: $('addPw').value })
+      .then(function (d) {
+        toast('Added ' + d.student.name + ' (' + d.student.id + ')');
+        $('addId').value = ''; $('addName').value = ''; $('addPw').value = '';
+        flashId = d.student.id; searchEl.value = '';
+        return refreshAll().then(function () { $('addId').focus(); });
+      })
+      .catch(function (e) { $('addErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  }
+  $('addBtn').onclick = doAdd;
+  ['addId', 'addName', 'addPw'].forEach(function (id) { $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') doAdd(); }); });
+
+  // ---------- edit ----------
+  function openEdit(s) {
+    editing = s; $('edErr').textContent = '';
+    $('edId').value = s.id; $('edName').value = s.name; $('edPw').value = s.password; $('edSaved').checked = true;
+    $('editOv').classList.add('open'); $('edName').focus();
+  }
+  function closeModals() { ['editOv', 'delOv', 'promOv', 'repOv', 'pOneOv'].forEach(function (id) { $(id).classList.remove('open'); }); editing = null; deleting = null; repeating = null; promoting = null; }
+  $('edCancel').onclick = closeModals; $('delCancel').onclick = closeModals;
+  function doEdit() {
+    if (!editing) return;
+    var btn = $('edSave'); btn.disabled = true; $('edErr').textContent = '';
+    var oldId = editing.id;
+    api('/admin/api/students/update', { cls: currentCls, originalId: oldId, id: $('edId').value, name: $('edName').value, password: $('edPw').value, updateSaved: $('edSaved').checked })
+      .then(function (d) {
+        var msg = 'Saved changes for ' + d.student.name;
+        if (d.replaced) msg += ' · updated ' + d.replaced + ' place' + (d.replaced === 1 ? '' : 's') + ' on saved reports/bills';
+        toast(msg); flashId = d.student.id; closeModals(); return refreshAll();
+      })
+      .catch(function (e) { $('edErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  }
+  $('edSave').onclick = doEdit;
+  ['edId', 'edName', 'edPw'].forEach(function (id) { $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') doEdit(); }); });
+
+  // ---------- delete ----------
+  function openDelete(s) {
+    deleting = s; $('delErr').textContent = '';
+    $('delText').textContent = 'Remove ' + s.name + ' (ID ' + s.id + ') from ' + className() + '?';
+    $('delOv').classList.add('open'); $('delGo').focus();
+  }
+  $('delGo').onclick = function () {
+    if (!deleting) return;
+    var btn = $('delGo'), s = deleting; btn.disabled = true; $('delErr').textContent = '';
+    api('/admin/api/students/delete', { cls: currentCls, id: s.id })
+      .then(function () { toast('Removed ' + s.name); closeModals(); return refreshAll(); })
+      .catch(function (e) { $('delErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+  // ---------- repeat (send one student back a class) ----------
+  function openRepeat(s) {
+    var meta = currentMeta(); if (!meta.prev) return;
+    repeating = s; $('repErr').textContent = '';
+    $('repText').textContent = 'Send ' + s.name + ' (ID ' + s.id + ') back from ' + className() + ' to ' + meta.prevName + ' to repeat the class?';
+    $('repOv').classList.add('open'); $('repGo').focus();
+  }
+  $('repCancel').onclick = closeModals;
+  $('repGo').onclick = function () {
+    if (!repeating) return;
+    var btn = $('repGo'), s = repeating; btn.disabled = true; $('repErr').textContent = '';
+    api('/admin/api/students/repeat', { cls: currentCls, id: s.id })
+      .then(function (d) { toast(d.name + ' sent back to ' + d.toName + ' to repeat'); closeModals(); return refreshAll(); })
+      .catch(function (e) { $('repErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+
+  // ---------- promote one student ----------
+  function openPromoteOne(s) {
+    var meta = currentMeta(); if (!meta.next) return;
+    promoting = s; $('pOneErr').textContent = '';
+    $('pOneText').textContent = 'Promote ' + s.name + ' (ID ' + s.id + ') from ' + className() + ' to ' + meta.nextName + '?';
+    $('pOneOv').classList.add('open'); $('pOneGo').focus();
+  }
+  $('pOneCancel').onclick = closeModals;
+  $('pOneGo').onclick = function () {
+    if (!promoting) return;
+    var btn = $('pOneGo'), s = promoting; btn.disabled = true; $('pOneErr').textContent = '';
+    api('/admin/api/students/promote', { cls: currentCls, id: s.id })
+      .then(function (d) { toast(d.name + ' promoted to ' + d.toName); closeModals(); return refreshAll(); })
+      .catch(function (e) { $('pOneErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+
+  // ---------- mass promotion ----------
+  function openPromote() {
+    var list = $('promFlow'); list.innerHTML = '';
+    var chain = classes.filter(function (c) { return !c.isGraduates; });
+    var total = 0;
+    chain.forEach(function (c) {
+      var li = el('li', c.count ? '' : 'none');
+      li.appendChild(el('span', '', c.name + ' (' + c.count + ')'));
+      li.appendChild(el('span', 'arrow', '→ ' + c.nextName));
+      list.appendChild(li); total += c.count;
+    });
+    $('promClear').checked = false; $('promType').value = ''; $('promGo').disabled = true; $('promErr').textContent = '';
+    if (!total) { toast('There are no students to promote.', true); return; }
+    $('promGo').textContent = 'Promote ' + total + ' student' + (total === 1 ? '' : 's');
+    $('promOv').classList.add('open'); $('promType').focus();
+  }
+  $('promoteBtn').onclick = openPromote;
+  $('promCancel').onclick = closeModals;
+  $('promType').addEventListener('input', function () { $('promGo').disabled = this.value.trim().toUpperCase() !== 'PROMOTE'; });
+  $('promGo').onclick = function () {
+    var btn = $('promGo'); btn.disabled = true; $('promErr').textContent = '';
+    api('/admin/api/students/promote-all', { confirm: true, clearReports: $('promClear').checked })
+      .then(function (d) {
+        toast('Promoted ' + d.promoted + ' student' + (d.promoted === 1 ? '' : 's') + (d.graduated ? ' · ' + d.graduated + ' moved to Graduates' : ''));
+        closeModals(); searchEl.value = ''; return refreshAll();
+      })
+      .catch(function (e) { $('promErr').textContent = e.message; btn.disabled = false; });
+  };
+
+  [$('editOv'), $('delOv'), $('promOv'), $('repOv'), $('pOneOv')].forEach(function (ov) { ov.addEventListener('mousedown', function (e) { if (e.target === ov) closeModals(); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModals(); });
+
+  // ---------- wiring ----------
+  classSel.onchange = function () { currentCls = classSel.value; safeSet('mu_class', currentCls); searchEl.value = ''; $('addClassName').textContent = className(); loadStudents(); };
+  searchEl.addEventListener('input', render);
+  $('showAll').onchange = render;
+
+  loadClasses().then(loadStudents).catch(function (e) { toast(e.message, true); });
+})();
+</script>
+</body>
+</html>

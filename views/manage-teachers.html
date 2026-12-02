@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage Teachers</title>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; max-width: 960px; margin: 0 auto; padding: 20px; background: #f5f5f5; color: #333; }
+  .header { background: #c62828; color: #fff; padding: 20px; border-radius: 10px; margin-bottom: 20px; text-align: center; }
+  .header h1 { margin: 0 0 4px; font-size: 26px; }
+  .header p { margin: 0; opacity: .9; }
+  .page-back { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 10px 18px; background: #fff; color: #c62828; border: 2px solid #c62828; border-radius: 8px; font-size: 15px; font-weight: bold; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.12); transition: background .15s, color .15s; }
+  .page-back:hover, .page-back:focus-visible { background: #c62828; color: #fff; outline: none; }
+  @media print { .page-back { display: none; } }
+  .card { background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.1); padding: 18px; margin-bottom: 18px; }
+  .card h3 { margin: 0 0 6px; color: #c62828; }
+  .hint { font-size: 13px; color: #777; margin: 0 0 12px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+  .bar p { margin: 0; font-size: 14px; color: #555; flex: 1 1 260px; }
+  .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; min-width: 0; }
+  .field label { font-size: 13px; font-weight: bold; color: #555; }
+  input[type=text], input[type=password] { width: 100%; height: 42px; padding: 0 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; background: #fff; }
+  input:focus { outline: 2px solid #c6282855; border-color: #c62828; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .pw-wrap { position: relative; }
+  .pw-wrap input { padding-right: 60px; }
+  .pw-wrap button { position: absolute; right: 4px; top: 5px; height: 32px; border: 0; background: none; color: #c62828; font-weight: bold; cursor: pointer; }
+  .btn { height: 40px; padding: 0 18px; border: 0; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; color: #fff; background: #c62828; }
+  .btn:hover { background: #a31f1f; }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn.ghost { background: #fdecec; color: #a31f1f; } .btn.ghost:hover { background: #f8d4d4; }
+  .btn.outline { background: #fff; color: #c62828; border: 1.5px solid #c62828; } .btn.outline:hover { background: #fdecec; }
+  .btn.dark { background: #7f1616; } .btn.dark:hover { background: #5f1010; }
+  .btn.small { height: 32px; padding: 0 12px; font-size: 13px; }
+  .add-panel { display: none; border-left: 5px solid #c62828; }
+  .add-panel.open { display: block; }
+  .classes-box { border: 1px solid #f3c9c9; border-radius: 8px; padding: 8px; max-height: 230px; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 10px; }
+  .classes-box label { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+  .classes-box label:hover { background: #fff5f5; }
+  .classes-box input { width: 18px; height: 18px; accent-color: #c62828; flex: none; }
+  .classes-box small { color: #888; }
+  .t-card { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; border: 1px solid #f3c9c9; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+  .t-info { flex: 1 1 260px; min-width: 0; }
+  .t-name { font-weight: bold; font-size: 16px; }
+  .t-user { color: #888; font-size: 13px; margin-bottom: 6px; }
+  .chip { display: inline-block; background: #fdecec; color: #a31f1f; border-radius: 14px; padding: 3px 10px; font-size: 13px; margin: 2px 4px 2px 0; }
+  .chip.none { background: #f1f1f1; color: #777; }
+  .t-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .empty { text-align: center; color: #888; padding: 22px 0; }
+  .warnbox { background: #fff5f5; border-left: 4px solid #c62828; border-radius: 6px; padding: 10px 12px; font-size: 14px; margin-top: 4px; }
+  .err { color: #a31f1f; font-size: 14px; min-height: 18px; margin-top: 8px; }
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+  .overlay.open { display: flex; }
+  .modal { background: #fff; border-radius: 12px; padding: 20px; width: 100%; max-width: 480px; max-height: 92vh; overflow-y: auto; }
+  .modal h3 { margin: 0 0 12px; color: #c62828; }
+  .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; }
+  #toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(30px); background: #333; color: #fff; padding: 12px 20px; border-radius: 8px; opacity: 0; pointer-events: none; transition: all .25s; z-index: 100; max-width: 90vw; text-align: center; }
+  #toast.show { opacity: 1; transform: translateX(-50%); }
+  #toast.bad { background: #a31f1f; }
+  @media (max-width: 640px) { body { padding: 12px; } .t-actions { width: 100%; } .t-actions .btn { flex: 1; } }
+</style>
+<link rel="stylesheet" href="/admin-theme.css">
+</head>
+<body>
+  <a class="page-back" href="/admin/dashboard"><span aria-hidden="true">←</span> Back to Dashboard</a>
+  <div class="header">
+    <h1>🧑‍🏫 Manage Teachers</h1>
+    <p>Teachers can only enter reports, and only for the classes you assign</p>
+  </div>
+
+  <div class="card bar">
+    <p id="unassigned">Loading…</p>
+    <button class="btn" id="addToggle" type="button">+ Add Teacher</button>
+  </div>
+
+  <div class="card add-panel" id="addPanel">
+    <h3>Add a teacher</h3>
+    <p class="hint">Give the teacher their username and password. They log in on the normal login page.</p>
+    <div class="grid2">
+      <div class="field"><label for="aName">Full name</label><input type="text" id="aName" autocomplete="off" placeholder="e.g. Mrs. Abena Mensah"></div>
+      <div class="field"><label for="aUser">Username</label><input type="text" id="aUser" autocomplete="off" autocapitalize="off" placeholder="e.g. abena.mensah"></div>
+    </div>
+    <div class="field"><label for="aPass">Password (at least 6 characters)</label>
+      <div class="pw-wrap"><input type="password" id="aPass" autocomplete="new-password"><button type="button" class="pwt" data-for="aPass">Show</button></div>
+    </div>
+    <div class="field"><label>Classes this teacher can enter reports for</label><div class="classes-box" id="aClasses"></div></div>
+    <div class="actions" style="justify-content:flex-start;">
+      <button class="btn" id="aSave" type="button">Add teacher</button>
+      <button class="btn ghost" id="aCancel" type="button">Cancel</button>
+    </div>
+    <div class="err" id="aErr"></div>
+  </div>
+
+  <div class="card">
+    <div id="list"><div class="empty">Loading…</div></div>
+  </div>
+
+  <!-- Edit -->
+  <div class="overlay" id="eOv"><div class="modal" role="dialog" aria-modal="true">
+    <h3>Edit teacher</h3>
+    <div class="field"><label for="eName">Full name</label><input type="text" id="eName" autocomplete="off"></div>
+    <div class="field"><label for="eUser">Username</label><input type="text" id="eUser" autocomplete="off" autocapitalize="off"></div>
+    <div class="field"><label>Classes (tick to add a class, untick to remove it)</label><div class="classes-box" id="eClasses"></div></div>
+    <div class="warnbox" id="eWarn" style="display:none;">Changing the username signs the teacher out. Tell them their new username.</div>
+    <div class="err" id="eErr"></div>
+    <div class="actions"><button class="btn ghost" id="eCancel" type="button">Cancel</button><button class="btn" id="eSave" type="button">Save changes</button></div>
+  </div></div>
+
+  <!-- Password -->
+  <div class="overlay" id="pOv"><div class="modal" role="dialog" aria-modal="true">
+    <h3>Change password</h3>
+    <p id="pFor" style="margin:0 0 12px;"></p>
+    <div class="field"><label for="pPass">New password (at least 6 characters)</label>
+      <div class="pw-wrap"><input type="password" id="pPass" autocomplete="new-password"><button type="button" class="pwt" data-for="pPass">Show</button></div>
+    </div>
+    <div class="warnbox">The teacher will be signed out and must log in with the new password. Passwords are stored scrambled, so you cannot view a teacher's password later, only set a new one.</div>
+    <div class="err" id="pErr"></div>
+    <div class="actions"><button class="btn ghost" id="pCancel" type="button">Cancel</button><button class="btn" id="pSave" type="button">Change password</button></div>
+  </div></div>
+
+  <!-- Remove -->
+  <div class="overlay" id="dOv"><div class="modal" role="dialog" aria-modal="true">
+    <h3>Remove teacher?</h3>
+    <p id="dText" style="margin:0;"></p>
+    <div class="warnbox">They lose access straight away. Reports they already entered are not affected.</div>
+    <div class="err" id="dErr"></div>
+    <div class="actions"><button class="btn ghost" id="dCancel" type="button">Cancel</button><button class="btn dark" id="dGo" type="button">Yes, remove</button></div>
+  </div></div>
+
+  <div id="toast"></div>
+
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  var teachers = [], classes = [], editing = null, pwFor = null, removing = null, toastTimer;
+
+  function toast(msg, bad) { var t = $('toast'); t.textContent = msg; t.className = 'show' + (bad ? ' bad' : ''); clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.className = ''; }, 3200); }
+  function api(url, body) {
+    var opts = body === undefined ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
+    return fetch(url, opts).then(function (r) {
+      if (r.status === 401) { location.href = '/login.html'; throw new Error('Session expired'); }
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Something went wrong.'); return j; });
+    });
+  }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function className(cls) { var c = classes.filter(function (x) { return x.cls === cls; })[0]; return c ? c.name : cls; }
+
+  function load() {
+    return api('/admin/api/teachers').then(function (d) { teachers = d.teachers; classes = d.classes; render(); })
+      .catch(function (e) { $('list').innerHTML = ''; $('list').appendChild(el('div', 'empty', e.message)); });
+  }
+
+  function render() {
+    var none = classes.filter(function (c) { return !c.teachers.length; });
+    $('unassigned').textContent = none.length
+      ? 'Classes with no teacher yet: ' + none.map(function (c) { return c.name; }).join(', ')
+      : (classes.length ? 'Every class has a teacher assigned.' : 'There are no classes yet.');
+
+    var list = $('list'); list.innerHTML = '';
+    if (!teachers.length) { list.appendChild(el('div', 'empty', 'No teachers yet. Tap “Add Teacher” to create the first one.')); return; }
+    teachers.forEach(function (t) {
+      var card = el('div', 't-card'), info = el('div', 't-info');
+      info.appendChild(el('div', 't-name', t.name));
+      info.appendChild(el('div', 't-user', 'Username: ' + t.username));
+      if (t.classes.length) t.classes.forEach(function (c) { info.appendChild(el('span', 'chip', className(c))); });
+      else info.appendChild(el('span', 'chip none', 'No class assigned'));
+      var act = el('div', 't-actions');
+      var e = el('button', 'btn small outline', 'Edit / Classes'); e.type = 'button'; e.onclick = function () { openEdit(t); };
+      var p = el('button', 'btn small ghost', 'Password'); p.type = 'button'; p.onclick = function () { openPassword(t); };
+      var d = el('button', 'btn small dark', 'Remove'); d.type = 'button'; d.onclick = function () { openRemove(t); };
+      act.appendChild(e); act.appendChild(p); act.appendChild(d);
+      card.appendChild(info); card.appendChild(act); list.appendChild(card);
+    });
+  }
+
+  function fillClasses(box, selected) {
+    box.innerHTML = '';
+    if (!classes.length) { box.appendChild(el('small', '', 'No classes found.')); return; }
+    classes.forEach(function (c) {
+      var lab = el('label'), cb = el('input'); cb.type = 'checkbox'; cb.value = c.cls; cb.checked = selected.indexOf(c.cls) >= 0;
+      lab.appendChild(cb);
+      var span = el('span', '', c.name + ' '); span.appendChild(el('small', '', '(' + c.count + ')'));
+      lab.appendChild(span); box.appendChild(lab);
+    });
+  }
+  function picked(box) { return Array.prototype.map.call(box.querySelectorAll('input:checked'), function (i) { return i.value; }); }
+
+  // password show/hide
+  Array.prototype.forEach.call(document.querySelectorAll('.pwt'), function (b) {
+    b.onclick = function () { var i = $(b.getAttribute('data-for')); var s = i.type === 'password'; i.type = s ? 'text' : 'password'; b.textContent = s ? 'Hide' : 'Show'; };
+  });
+
+  // add
+  $('addToggle').onclick = function () {
+    var open = $('addPanel').classList.toggle('open');
+    if (open) { $('aName').value = ''; $('aUser').value = ''; $('aPass').value = ''; $('aErr').textContent = ''; fillClasses($('aClasses'), []); $('aName').focus(); }
+  };
+  $('aCancel').onclick = function () { $('addPanel').classList.remove('open'); };
+  $('aSave').onclick = function () {
+    var btn = this; btn.disabled = true; $('aErr').textContent = '';
+    api('/admin/api/teachers/add', { name: $('aName').value, username: $('aUser').value, password: $('aPass').value, classes: picked($('aClasses')) })
+      .then(function (d) { toast(d.teacher.name + ' added'); $('addPanel').classList.remove('open'); return load(); })
+      .catch(function (e) { $('aErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+
+  // overlays
+  function closeAll() { ['eOv', 'pOv', 'dOv'].forEach(function (id) { $(id).classList.remove('open'); }); editing = pwFor = removing = null; }
+  ['eOv', 'pOv', 'dOv'].forEach(function (id) { $(id).addEventListener('click', function (e) { if (e.target === this) closeAll(); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(); });
+  ['eCancel', 'pCancel', 'dCancel'].forEach(function (id) { $(id).onclick = closeAll; });
+
+  // edit
+  function openEdit(t) {
+    editing = t; $('eName').value = t.name; $('eUser').value = t.username; $('eErr').textContent = ''; $('eWarn').style.display = 'none';
+    fillClasses($('eClasses'), t.classes); $('eOv').classList.add('open');
+  }
+  $('eUser').addEventListener('input', function () { $('eWarn').style.display = editing && this.value.trim() !== editing.username ? 'block' : 'none'; });
+  $('eSave').onclick = function () {
+    if (!editing) return; var btn = this; btn.disabled = true; $('eErr').textContent = '';
+    api('/admin/api/teachers/update', { originalUsername: editing.username, name: $('eName').value, username: $('eUser').value, classes: picked($('eClasses')) })
+      .then(function (d) { toast('Saved ' + d.teacher.name); closeAll(); return load(); })
+      .catch(function (e) { $('eErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+
+  // password
+  function openPassword(t) { pwFor = t; $('pFor').textContent = 'Set a new password for ' + t.name + ' (' + t.username + ').'; $('pPass').value = ''; $('pPass').type = 'password'; $('pErr').textContent = ''; $('pOv').classList.add('open'); $('pPass').focus(); }
+  $('pSave').onclick = function () {
+    if (!pwFor) return; var btn = this, t = pwFor; btn.disabled = true; $('pErr').textContent = '';
+    api('/admin/api/teachers/password', { username: t.username, password: $('pPass').value })
+      .then(function () { toast('Password changed for ' + t.name); closeAll(); })
+      .catch(function (e) { $('pErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+
+  // remove
+  function openRemove(t) { removing = t; $('dText').textContent = 'Remove ' + t.name + ' (' + t.username + ') from the system?'; $('dErr').textContent = ''; $('dOv').classList.add('open'); }
+  $('dGo').onclick = function () {
+    if (!removing) return; var btn = this, t = removing; btn.disabled = true; $('dErr').textContent = '';
+    api('/admin/api/teachers/delete', { username: t.username })
+      .then(function () { toast(t.name + ' removed'); closeAll(); return load(); })
+      .catch(function (e) { $('dErr').textContent = e.message; })
+      .then(function () { btn.disabled = false; });
+  };
+
+  load();
+})();
+</script>
+</body>
+</html>
