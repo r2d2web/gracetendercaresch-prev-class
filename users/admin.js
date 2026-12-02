@@ -1,6 +1,6 @@
 module.exports = {
   'admin': {
-    password: '123',  // Change this to a secure password
+    password: '02447930',  // Change this to a secure password
     name: 'David Ansong Kwakye',
     image: 'images/profiles/no_image.png',  // Add an admin image
     info: 'School Administration Dashboard',

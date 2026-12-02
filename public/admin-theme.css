@@ -1,3 +1,7 @@
+/* ══════════ Greyed-out look (carried over from the old version) ══════════ */
+html { filter: grayscale(70%); }
+@media print { html { filter: none; } }
+
 /* Admin & teacher pages: the same white and dark-red glass look as the student portal, kept light.
    Loaded after each page's own styles, so it only softens surfaces and never changes how a page works. */
 :root {

@@ -1,3 +1,7 @@
+/* ══════════ Greyed-out look (carried over from the old version) ══════════ */
+html { filter: grayscale(70%); }
+@media print { html { filter: none; } }
+
 :root {
   /* Liquid glass — white & dark red */
   --white:        #ffffff;
@@ -43,7 +47,7 @@ body {
     radial-gradient(52vw 40vh at 12% -6%, rgba(179, 0, 30, 0.16), transparent 60%),
     radial-gradient(60vw 46vh at 108% 18%, rgba(255, 92, 114, 0.14), transparent 60%),
     radial-gradient(70vw 60vh at 30% 118%, rgba(110, 0, 15, 0.12), transparent 65%),
-    url("images/wallpaper.png");
+    url("images/wallpapergrey.png");
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
@@ -445,7 +449,7 @@ body.multi .user-card a:hover { color: var(--red-700); }
     radial-gradient(52vw 40vh at 12% -6%, rgba(179, 0, 30, 0.16), transparent 60%),
     radial-gradient(60vw 46vh at 108% 18%, rgba(255, 92, 114, 0.14), transparent 60%),
     radial-gradient(70vw 60vh at 30% 118%, rgba(110, 0, 15, 0.12), transparent 65%),
-    url('images/wallpaper.png');
+    url('images/wallpapergrey.png');
   }
 }
 

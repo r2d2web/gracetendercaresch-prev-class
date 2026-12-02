@@ -1,3 +1,7 @@
+/* ══════════ Greyed-out look (carried over from the old version) ══════════ */
+html { filter: grayscale(70%); }
+@media print { html { filter: none; } }
+
 body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     background-color: #f3f4f6;
